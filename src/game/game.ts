@@ -19,7 +19,6 @@ import { World } from '../world/world';
 import { ACTIONS, ACTION_BY_ID, SPOIL_ORDER, spoilFrom, TEACHES_NOTHING, TRY_LEARN, WEAR_PER_GO, type ActionDef, type Target } from './actions';
 import { needsText } from './buildActions';
 import { feedable, feedFill, riposte } from './creatureActions';
-import { aimPin, BELT_MAX, loopsFor, pinLabel, type BeltPin } from './belt';
 import { bodyForward } from '../net/felt';
 import type { IslandCrate, IslandGround } from '../contract/ground';
 import { packed, type Aged } from '../net/packed';
@@ -417,7 +416,7 @@ export interface GameInit {
   hoards?: Hoard[];
   player?: { x: number; y: number; name: string; stats: Player['stats']; level?: number; equipped?: Record<string, number | null>; rested?: number; boons?: Boon[]; knacks?: Record<string, number>; nutrition?: Record<Nutrient, number>;
   /** What knacks were called before they were called knacks. */
-  affinities?: Record<string, number>; titles?: string[]; title?: string | null; wounds?: Wound[]; nextWound?: number; favour?: number; prayedAt?: number; way?: PathId | null; satAt?: number; usedAt?: Record<string, number>; belt?: Array<BeltPin | null>; look?: Look };
+  affinities?: Record<string, number>; titles?: string[]; title?: string | null; wounds?: Wound[]; nextWound?: number; favour?: number; prayedAt?: number; way?: PathId | null; satAt?: number; usedAt?: Record<string, number>; look?: Look };
   inventory?: Item[];
   nextUid?: number;
   ground?: Record<string, Item[]>;
@@ -3061,68 +3060,6 @@ export class Game {
     if (item) this.logMsg(`Equipped: ${itemName(item).toLowerCase()}.`, 'info');
     else if (before) this.logMsg(`Unequipped: ${itemName(before).toLowerCase()}.`, 'info');
     this.events.emit('inventory');
-  }
-
-  /**
-   * How many loops the belt you are wearing has: one for every ten points of
-   * how well it was made, and none at all when you are not wearing one. A belt
-   * worn to pieces is still a belt, so damage does not take loops away.
-   */
-  beltLoops(): number {
-    const belt = this.worn('belt');
-    return belt ? loopsFor(belt.ql) : 0;
-  }
-
-  /** Hang a job on a loop. */
-  pinToBelt(loop: number, pin: BeltPin): void {
-    if (loop < 0 || loop >= BELT_MAX) return;
-    this.player.belt[loop] = pin;
-    const def = ACTION_BY_ID.get(pin.action);
-    this.logMsg(`Loop ${loop + 1}: ${pinLabel(pin, def)}.`, 'info');
-    this.events.emit('inventory');
-  }
-
-  /** The first empty loop within reach, or -1 when they are all full. */
-  freeLoop(): number {
-    const loops = this.beltLoops();
-    for (let i = 0; i < loops; i += 1) if (!this.player.belt[i]) return i;
-    return -1;
-  }
-
-  /** Take a job off a loop. */
-  clearLoop(loop: number): void {
-    if (loop < 0 || loop >= BELT_MAX || !this.player.belt[loop]) return;
-    this.player.belt[loop] = null;
-    this.events.emit('inventory');
-  }
-
-  /** What a loop would do right now, for drawing the bar and for pressing it. */
-  aimLoop(loop: number, where: Target | null): { pin: BeltPin; def: ActionDef; target: Target; reason: string | null } | null {
-    const pin = this.player.belt[loop];
-    if (!pin || loop >= this.beltLoops()) return null;
-    const def = ACTION_BY_ID.get(pin.action);
-    if (!def) return null;
-    const aim = aimPin(this, pin, def, where);
-    if (!aim) return { pin, def, target: { kind: 'tile', x: this.player.tileX, y: this.player.tileY, cx: this.player.tileX, cy: this.player.tileY }, reason: `Need ${itemName({ uid: 0, id: pin.item ?? '', ql: 1, dmg: 0, count: 1 }).toLowerCase()}.` };
-    return { pin, def, target: aim.target, reason: aim.reason };
-  }
-
-  /** Press a loop: do what hangs on it, where you are pointing. */
-  useLoop(loop: number, where: Target | null): void {
-    if (!this.beltLoops()) {
-      this.logMsg('Need a toolbelt worn.', 'error');
-      return;
-    }
-    const aim = this.aimLoop(loop, where);
-    if (!aim) {
-      this.logMsg(`Loop ${loop + 1} is empty.`, 'error');
-      return;
-    }
-    if (aim.reason) {
-      this.logMsg(aim.reason, 'error');
-      return;
-    }
-    this.requestAction(aim.def, aim.target);
   }
 
   /** Ask for the name this action wants, then start it again carrying one. */

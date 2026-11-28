@@ -118,16 +118,6 @@ import MALE_SHIELD_WOOD from './assets/lowshieldwood-male.json';
 import FEMALE_SHIELD_WOOD from './assets/lowshieldwood-female.json';
 import MALE_SHIELD_METAL from './assets/lowshieldmetal-male.json';
 import FEMALE_SHIELD_METAL from './assets/lowshieldmetal-female.json';
-import MALE_BELT_CLOTH from './assets/lowbeltcloth-male.json';
-import FEMALE_BELT_CLOTH from './assets/lowbeltcloth-female.json';
-import MALE_BELT_LEATHER from './assets/lowbeltleather-male.json';
-import FEMALE_BELT_LEATHER from './assets/lowbeltleather-female.json';
-import MALE_BELT_PLATE from './assets/lowbeltplate-male.json';
-import FEMALE_BELT_PLATE from './assets/lowbeltplate-female.json';
-import MALE_BELT_CHAIN from './assets/lowbeltchain-male.json';
-import FEMALE_BELT_CHAIN from './assets/lowbeltchain-female.json';
-import MALE_BELT_SCALE from './assets/lowbeltscale-male.json';
-import FEMALE_BELT_SCALE from './assets/lowbeltscale-female.json';
 import MALE_PENDANT_CLOTH from './assets/lowpendantcloth-male.json';
 import FEMALE_PENDANT_CLOTH from './assets/lowpendantcloth-female.json';
 import MALE_PENDANT_LEATHER from './assets/lowpendantleather-male.json';
@@ -1735,11 +1725,6 @@ const GARMENTS: ReadonlyArray<{ man: GarmentAsset; woman: GarmentAsset; set?: [s
   // each lit when enchanted
   { man: MALE_SHIELD_WOOD as unknown as GarmentAsset, woman: FEMALE_SHIELD_WOOD as unknown as GarmentAsset, wears: (p) => p.gear?.offhand?.id === 'wooden_shield', enchanted: (p) => !!p.gear?.offhand?.enchanted, kit: 'shieldWood' },
   { man: MALE_SHIELD_METAL as unknown as GarmentAsset, woman: FEMALE_SHIELD_METAL as unknown as GarmentAsset, wears: (p) => p.gear?.offhand?.id === 'metal_shield', enchanted: (p) => !!p.gear?.offhand?.enchanted, kit: 'shieldMetal' },
-  { man: MALE_BELT_CLOTH as unknown as GarmentAsset, woman: FEMALE_BELT_CLOTH as unknown as GarmentAsset, wears: (p) => beltOver(p) === 'cloth', enchanted: (p) => !!p.gear?.belt?.enchanted },
-  { man: MALE_BELT_LEATHER as unknown as GarmentAsset, woman: FEMALE_BELT_LEATHER as unknown as GarmentAsset, wears: (p) => beltOver(p) === 'leather', enchanted: (p) => !!p.gear?.belt?.enchanted },
-  { man: MALE_BELT_PLATE as unknown as GarmentAsset, woman: FEMALE_BELT_PLATE as unknown as GarmentAsset, wears: (p) => beltOver(p) === 'plate', enchanted: (p) => !!p.gear?.belt?.enchanted },
-  { man: MALE_BELT_CHAIN as unknown as GarmentAsset, woman: FEMALE_BELT_CHAIN as unknown as GarmentAsset, wears: (p) => beltOver(p) === 'chain', enchanted: (p) => !!p.gear?.belt?.enchanted },
-  { man: MALE_BELT_SCALE as unknown as GarmentAsset, woman: FEMALE_BELT_SCALE as unknown as GarmentAsset, wears: (p) => beltOver(p) === 'scale', enchanted: (p) => !!p.gear?.belt?.enchanted },
   // (the pendant over what is outermost on the breastbone: the cloth shawl, either copy; the leather chest; the tunic;
   // under the leather shawl, the plate or scale mantle, the chain shawl, plate, mail or scale not drawn: `pendantOver`)
   { man: MALE_PENDANT_CLOTH as unknown as GarmentAsset, woman: FEMALE_PENDANT_CLOTH as unknown as GarmentAsset, wears: (p) => pendantOver(p) === 'shawl', enchanted: (p) => !!p.gear?.jewel?.enchanted, kit: 'jewel' },
@@ -1770,11 +1755,6 @@ function pendantOver(p: FigurePose): 'shawl' | 'shawlSlim' | 'shawlOver' | 'leat
   if (wearsLeatherShawl(p) || o(p).plateMantle || o(p).scaleShawl || o(p).obsidianShawl || o(p).chainShawl || o(p).furShawl) return undefined;
   if (wearsLeatherChest(p)) return 'leather';
   return armourChest(p) ? undefined : wearsTunic(p) ? 'tunic' : undefined;
-}
-/** Which fit of the tool belt a figure wears (`tools/sculpt/garments/kit.mjs` BELT_OVER), or none: over the plate chest, the hauberk, the scale cuirass, the leather chest, or the cloth. */
-function beltOver(p: FigurePose): 'cloth' | 'leather' | 'plate' | 'chain' | 'scale' | undefined {
-  if (p.gear?.belt?.id !== 'toolbelt') return undefined;
-  return wearsPlateChest(p) ? 'plate' : o(p).chainChest ? 'chain' : o(p).scaleChest || o(p).obsidianChest ? 'scale' : o(p).furChest ? 'plate' : wearsLeatherChest(p) ? 'leather' : 'cloth';
 }
 
 /**

@@ -9,7 +9,7 @@
  *
  *   * the hour and the reach are the island's numbers too, and said in the
  *     same words; nobody builds a grave;
- *   * a death buries the pack, what is in the hands, the toolbelt and a bag
+ *   * a death buries the pack, what is in the hands, and a bag
  *     with what is in it, where the body fell, and says so in the words
  *     asked for; clothing, armour and a jewel stay on, and so does a crate
  *     with a wildermon in it and, on an island, whatever is held in a deal;
@@ -81,13 +81,11 @@ pack.inside = [{ uid: inv.nextUid++, id: 'plank', ql: 30, dmg: 0, count: 3 }];
 const cap = inv.add('leather_cap');
 const ring = inv.add('jewelled_ring');
 const sword = inv.add('sword');
-const belt = inv.add('toolbelt');
 const crate = inv.add('creature_crate');
 crate.creature = 77;
 p.equipped.head = cap.uid;
 p.equipped.jewel = ring.uid;
 p.equipped.weapon = sword.uid;
-p.equipped.belt = belt.uid;
 at(W0 - 5.7, WY + 0.6);
 const before = Date.now() / 1000;
 die();
@@ -95,13 +93,13 @@ const [first] = graves();
 const ids = (xs: Item[]): string => xs.map((it) => it.id).sort().join(',');
 check('a death leaves one grave, on the tile where the body fell', graves().length === 1 && first.x === W0 - 6 && first.y === WY,
   graves().map((f) => `${f.x},${f.y}`).join(' '));
-check('with the pack, the hands, the toolbelt and the bag in it', ids(first.items) === 'backpack,hatchet,plank,sword,toolbelt,torch', ids(first.items));
+check('with the pack, the hands and the bag in it', ids(first.items) === 'backpack,hatchet,plank,sword,torch', ids(first.items));
 check('and the bag with what is in it', first.items.find((it) => it.id === 'backpack')?.inside?.[0]?.count === 3);
 check('the light put out on the way in', first.items.find((it) => it.id === 'torch')?.lit === false);
 check('clothing, armour and a jewel stay on, and so does a crate with a wildermon in it',
   ids(inv.items) === 'creature_crate,jewelled_ring,leather_cap' && p.equipped.head === cap.uid && p.equipped.jewel === ring.uid,
   ids(inv.items));
-check('and nothing is in the hands or on the belt', p.equipped.weapon === null && p.equipped.belt === null);
+check('and nothing is in the hands', p.equipped.weapon === null);
 check('it says so in the words asked for', said() === ASKED, said());
 check('the body is on the shore it came in on', p.x === game.spawn.x + 0.5 && p.y === game.spawn.y + 0.5, `${p.x},${p.y}`);
 check('the grave is its, for an hour of real time', !!first.grave && first.grave.who === game.actor.who
@@ -142,7 +140,7 @@ first.grave!.name = p.name;
 check('its owner, beside it, may take everything', takeAll.check?.(ft, game) === null, takeAll.check?.(ft, game) ?? 'ALLOWED');
 takeAll.perform(ft, game);
 check('and has it back, the bag with what is in it', !first.items.length
-  && ids(inv.items) === 'backpack,creature_crate,hatchet,jewelled_ring,leather_cap,plank,sword,toolbelt,torch'
+  && ids(inv.items) === 'backpack,creature_crate,hatchet,jewelled_ring,leather_cap,plank,sword,torch'
   && inv.items.find((it) => it.id === 'backpack')?.inside?.[0]?.count === 3, ids(inv.items));
 check('the grave stands until its hour is up', game.furniture.has(first.id));
 
@@ -216,7 +214,7 @@ const isle = psql(`
 begin;
 create temp table said (k text, v text);
 do $$
-declare w uuid; v_g bigint; v_g2 bigint; v_cap bigint; v_ring bigint; v_sword bigint; v_belt bigint; v_bag bigint;
+declare w uuid; v_g bigint; v_g2 bigint; v_cap bigint; v_ring bigint; v_sword bigint; v_bag bigint;
         v_torch bigint; v_crate bigint; v_dealt bigint; v_in bigint; t jsonb; v_row jsonb; v_it bigint;
         v_full jsonb := '{"health":1,"stamina":1,"hunger":1,"thirst":1}'::jsonb;
 begin
@@ -243,7 +241,6 @@ begin
   v_cap := give(w, '${ANNA}', 'leather_cap', 1, 30);
   v_ring := give(w, '${ANNA}', 'jewelled_ring', 1, 30);
   v_sword := give(w, '${ANNA}', 'sword', 1, 30);
-  v_belt := give(w, '${ANNA}', 'toolbelt', 1, 30);
   v_bag := give(w, '${ANNA}', 'backpack', 1, 30);
   insert into item (world_id, holder, holder_uid, inside, def, ql, count)
     values (w, 'bag', '${ANNA}', v_bag, 'plank', 30, 3) returning id into v_in;
@@ -253,7 +250,7 @@ begin
     values (w, 'player', '${ANNA}', 'creature_crate', 30, 1, 999999) returning id into v_crate;
   insert into item (world_id, holder, holder_uid, def, ql, count, deal)
     values (w, 'player', '${ANNA}', 'hatchet', 55, 1, 999999) returning id into v_dealt;
-  update player set equipped = jsonb_build_object('head', v_cap, 'jewel', v_ring, 'weapon', v_sword, 'belt', v_belt)
+  update player set equipped = jsonb_build_object('head', v_cap, 'jewel', v_ring, 'weapon', v_sword)
     where world_id = w and uid = '${ANNA}';
   -- Past the death grace (death_grace_left), so a death takes what it takes.
   update player set played = death_grace() where world_id = w and uid = '${ANNA}';
@@ -388,12 +385,12 @@ const isl = (key: string): string =>
 
 check('a death on the island digs one grave, a piece, on the tile where the body fell, for an hour',
   isl('GRAVE') === 'furniture,grave,8,44,true', isl('GRAVE'));
-check('with the pack, the hands, the toolbelt and the bag in it', isl('IN') === 'backpack,hatchet,plank,sword,toolbelt,torch', isl('IN'));
+check('with the pack, the hands and the bag in it', isl('IN') === 'backpack,hatchet,plank,sword,torch', isl('IN'));
 check('the bag with what is in it, which is nobody\'s while it lies there', isl('BAG') === 'bag,nobody,true', isl('BAG'));
 check('the light put out, what it burned taken off it', isl('LIGHT') === 'false,true', isl('LIGHT'));
 check('clothing, armour, a jewel, a crate with a wildermon in it and what is held in a deal stay with the body',
   isl('KEPT') === 'creature_crate,hatchet,jewelled_ring,leather_cap', isl('KEPT'));
-check('nothing in the hands or on the belt', isl('WORN') === 'head,jewel', isl('WORN'));
+check('nothing in the hands', isl('WORN') === 'head,jewel', isl('WORN'));
 check('in the browser\'s words', isl('SAID') === ASKED, isl('SAID'));
 check('and the body on the shore it came in on', isl('SHORE') === '32.5,32.5', isl('SHORE'));
 check('its owner is shown what is in it, whose it is and how long it has, with no timestamp of the island\'s',
@@ -411,7 +408,7 @@ check('its owner does not pick it up, name it or put anything in it, in the brow
   isl('A_LIFT') === GRAVE_SHUT && isl('A_NAME') === GRAVE_SHUT && isl('A_PUT') === GRAVE_SHUT, `${isl('A_LIFT')} / ${isl('A_NAME')} / ${isl('A_PUT')}`);
 check('and takes one thing out, or everything', isl('A_ONE') === 'ALLOWED' && isl('A_ALL') === 'ALLOWED', `${isl('A_ONE')} / ${isl('A_ALL')}`);
 check('everything comes back, the bag with what is in it', isl('BACK')
-  === '0,backpack,creature_crate,hatchet,hatchet,jewelled_ring,leather_cap,plank,sword,toolbelt,torch,bag:true', isl('BACK'));
+  === '0,backpack,creature_crate,hatchet,hatchet,jewelled_ring,leather_cap,plank,sword,torch,bag:true', isl('BACK'));
 check('and the grave stands until its hour is up', isl('STANDS') === '1', isl('STANDS'));
 const [one, two] = isl('TWO').split(' ');
 check('a second death on the same tile digs a second grave beside the first, where the browser digs it',

@@ -2,10 +2,8 @@ import type { Boon } from './boons';
 import type { Wound } from './wounds';
 import type { PathId } from './meditation';
 import type { PatronId } from './patronlist';
-import type { BeltPin } from './belt';
 import type { Fell } from './fell';
 import { emptyNutrition, type Nutrient } from './nutrition';
-import { BELT_MAX } from './belt';
 import { UNITS_PER_TILE } from '../render/iso';
 import { findPath, type PathOptions, type PathPoint } from '../world/pathfinding';
 import { groundRoll, ROAD_TILES, standCap, TILE_DEFS, TileType } from '../world/tiles';
@@ -319,8 +317,6 @@ export class Player {
   stats: Stats = { health: 1, stamina: 1, hunger: 1, thirst: 1 };
   /** What is worn or held, by slot: the uid of the item, or null. */
   equipped: Record<string, number | null> = { head: null, chest: null, shawl: null, legs: null, feet: null, weapon: null, offhand: null };
-  /** Jobs hung on the belt's loops, by loop. Only as many as the belt has are reachable. */
-  belt: Array<BeltPin | null> = Array.from({ length: BELT_MAX }, () => null);
   /** How much armour is weighing you down, 0 for nothing worn. */
   burden = 0;
   /** Of `burden`, the load past the limit: what slows a mount, a team or a boat under you (`Game.loadBurden`). */
@@ -741,7 +737,6 @@ export interface PlayerSave {
   clarityUntil?: number;
   studied?: Record<string, number>;
   pathTimes?: Record<string, number>;
-  belt?: Array<BeltPin | null>;
   /** Absent in every save written before there was a creator; those get the default. */
   look?: Look;
 }
@@ -776,7 +771,6 @@ export function writePlayer(p: Player): PlayerSave {
     clarityUntil: p.clarityUntil,
     studied: p.studied,
     pathTimes: p.pathTimes,
-    belt: p.belt,
   };
 }
 
@@ -813,5 +807,4 @@ export function readPlayer(p: Player, saved: PlayerSave): void {
   // Cleaned rather than trusted: a save is a file on somebody's own machine,
   // and this is the same value that ends up in `fillStyle`.
   if (saved.look) p.look = cleanLook(saved.look);
-  if (saved.belt) for (let i = 0; i < BELT_MAX; i += 1) p.belt[i] = saved.belt[i] ?? null;
 }

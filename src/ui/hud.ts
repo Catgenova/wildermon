@@ -11,7 +11,6 @@ import { metres } from '../world/tiles';
 import { CHAR_START, type Game } from '../game/game';
 import { itemName } from '../game/items';
 import { ACTION_BY_ID } from '../game/actions';
-import { BELT_MAX, pinLabel } from '../game/belt';
 import type { Renderer } from '../render/renderer';
 import { bodiesLine } from '../render/bodies';
 import { VERSION } from '../version';
@@ -25,7 +24,6 @@ import { feedFill } from '../game/creatureActions';
 import { EffectRow } from './effects';
 import { TRACK_SHOW } from '../game/tracking';
 import type { Tooltip } from './tooltip';
-import { nextFrame } from './repaint';
 import { kitMeter, type Meaning } from './kit';
 import { chartRegion } from '../world/chart';
 import { HEAT_SAID, heatGear, heatMul, LAVA_ISLE } from '../game/lava';
@@ -37,10 +35,6 @@ export interface HudCallbacks {
   /** Open the list of windows, anchored under the button that asked. */
   windows: (x: number, y: number) => void;
   turn: (step: number) => void;
-  /** Press a loop on the belt, aimed at whatever the cursor is on. */
-  useLoop: (loop: number) => void;
-  /** Whether the selection window has the number keys just now. */
-  numbersTaken: () => boolean;
   /** What every key does, so the toolbar can say so and keep saying so. */
   keys: Keybinds;
   /** The one tooltip, for the notes of the row of what is on you (`EffectRow`). */
@@ -203,17 +197,13 @@ export class Hud {
   private storeyUp: HTMLButtonElement;
   private storeyDown: HTMLButtonElement;
   private cutBtn: HTMLButtonElement;
-  private beltEl: HTMLDivElement;
-  private loopEls: HTMLButtonElement[] = [];
   private stopBtn: HTMLButtonElement;
-  private beltDue = 0;
   private foodEl: HTMLDivElement;
   /** Volcano Isle's heat (`lava.ts`): its row, the interior kit's meter, and its value; shown on Volcano Isle only. */
   private heatRow: HTMLDivElement;
   private heatMeter: ReturnType<typeof kitMeter>;
   private heatValue: HTMLSpanElement;
   private foodBars = new Map<string, HTMLDivElement>();
-  private numbersTaken: () => boolean;
 
   constructor(
     root: HTMLElement,
@@ -546,43 +536,6 @@ export class Hud {
     this.drawKeys();
 
     /*
-     * The belt: the jobs you do most, hung on a worn toolbelt's loops and
-     * pressed with the number keys. No belt, no loops.
-     */
-    this.beltEl = document.createElement('div');
-    this.beltEl.className = 'belt-bar';
-    this.beltEl.hidden = true;
-    for (let i = 0; i < BELT_MAX; i += 1) {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'belt-loop';
-      b.dataset.loop = String(i);
-      const key = document.createElement('span');
-      key.className = 'belt-key';
-      key.textContent = String((i + 1) % 10);
-      const what = document.createElement('span');
-      what.className = 'belt-what';
-      b.append(key, what);
-      b.addEventListener('click', (e) => {
-        e.stopPropagation();
-        cb.useLoop(i);
-      });
-      b.addEventListener('contextmenu', (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        this.game.clearLoop(i);
-        this.drawBelt();
-      });
-      this.loopEls.push(b);
-      this.beltEl.append(b);
-    }
-    root.append(this.beltEl);
-    this.numbersTaken = cb.numbersTaken;
-    // Once a frame however many words the pack had in it (`nextFrame`).
-    this.game.events.on('inventory', () => nextFrame.soon(this.beltEl, () => this.drawBelt()));
-    this.drawBelt();
-
-    /*
      * The storey control, on the toolbar's row: which floor of a building you
      * are looking at, and whether the walls between you and it are taken away.
      */
@@ -612,41 +565,7 @@ export class Hud {
     });
     this.storeyEl.append(this.storeyDown, this.storeyLabel, this.storeyUp, this.cutBtn);
     row.append(this.storeyEl);
-    for (const el of [status, toolbar, this.stackEl, this.beltEl]) keepKeys(el);
-  }
-
-  /**
-   * Redraw the belt. Only the loops the worn belt actually has are shown, and
-   * a loop greys out when what hangs on it cannot be done just now.
-   */
-  drawBelt(): void {
-    const loops = this.game.beltLoops();
-    this.beltEl.hidden = loops === 0;
-    // The selection window takes the number keys while it is looking at
-    // something, so the belt says so rather than leaving you to find out.
-    const taken = this.numbersTaken();
-    this.beltEl.classList.toggle('belt-yielded', taken);
-    this.beltEl.title = taken ? 'Number keys go to the Tile window while a tile is selected. Close it or clear the selection to use the belt.' : '';
-    for (let i = 0; i < BELT_MAX; i += 1) {
-      const el = this.loopEls[i];
-      el.hidden = i >= loops;
-      if (i >= loops) continue;
-      const what = el.querySelector('.belt-what') as HTMLSpanElement;
-      const aim = this.game.aimLoop(i, null);
-      if (!aim) {
-        const pin = this.game.player.belt[i];
-        what.textContent = pin ? pinLabel(pin, undefined) : 'empty';
-        el.classList.toggle('belt-empty', !pin);
-        el.classList.remove('belt-barred');
-        el.title = pin ? 'Right-click: remove from belt.' : `Loop ${i + 1} empty. Hang an action here from a menu.`;
-        continue;
-      }
-      const label = pinLabel(aim.pin, aim.def);
-      what.textContent = label;
-      el.classList.remove('belt-empty');
-      el.classList.toggle('belt-barred', !!aim.reason);
-      el.title = aim.reason ? `${label} — ${aim.reason}` : `${label}. Key ${(i + 1) % 10}; right-click: remove.`;
-    }
+    for (const el of [status, toolbar, this.stackEl]) keepKeys(el);
   }
 
   /**
@@ -1034,13 +953,6 @@ export class Hud {
       this.stanceBtn.title = `${FIGHT_STANCE_NAMES[stance]} stance: ${stanceSays(stance)} Click to change.`;
     }
     if (this.gridBtn) this.gridBtn.classList.toggle('active', this.game.settings.grid);
-
-    // The belt is cheap to draw but not free, so it is looked over four times a second.
-    this.beltDue -= 1;
-    if (this.beltDue <= 0) {
-      this.beltDue = 15;
-      this.drawBelt();
-    }
 
     const a = this.game.action;
     const waiting = this.game.queue;

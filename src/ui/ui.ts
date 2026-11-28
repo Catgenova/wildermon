@@ -138,7 +138,7 @@ import { changeWallRows, frameFootprintEntries, frameHoverLines, frameJettyEntri
 import { storeyHost, wallAcross } from '../game/storeyview';
 import { areaAsk, areaCount, areaPieces, areaRefusals, areaTotals, passing, PLAN_UNDO_SECONDS, UNDONE_PLANS, type AreaPlan, type AreaPiece } from '../game/planarea';
 import { PlanBar } from './planbar';
-import { jobEntry, pinEntry, pinnable } from './beltmenu';
+import { jobEntry } from './beltmenu';
 import { creatureLines } from './creatureinfo';
 import { ownerLine } from '../game/owner';
 import { FIRST_TAME_SAYS, firstTameSure } from '../game/firsttame';
@@ -478,8 +478,6 @@ export class UI {
       center: () => (renderer.camera.follow = true),
       windows: (x, y) => this.showWindowMenu(x, y),
       turn: cb.turn,
-      useLoop: (loop) => this.useLoop(loop),
-      numbersTaken: () => this.numbersTaken,
       keys: cb.keys,
       tooltip: this.tooltip,
     });
@@ -1212,33 +1210,9 @@ export class UI {
     return jobEntry(this.game, def, target, reason, label);
   }
 
-  /**
-   * The thing under the cursor as a target: whatever is standing on the tile
-   * if anything is, and the tile itself otherwise. What the belt aims at.
-   */
-  private targetOf(pick: Pick): Target {
-    if (pick.creature !== undefined) return { kind: 'creature', id: pick.creature };
-    if (pick.crate !== undefined) return { kind: 'crate', id: pick.crate };
-    if (pick.fire !== undefined) return { kind: 'campfire', id: pick.fire };
-    if (pick.smelter !== undefined) return { kind: 'smelter', id: pick.smelter };
-    if (pick.kiln !== undefined) return { kind: 'kiln', id: pick.kiln };
-    if (pick.anvil !== undefined) return { kind: 'anvil', id: pick.anvil };
-    if (pick.post !== undefined) return { kind: 'post', id: pick.post };
-    if (pick.trap !== undefined) return { kind: 'trap', id: pick.trap };
-    if (pick.bridge !== undefined) return { kind: 'bridge', id: pick.bridge };
-    if (pick.furniture !== undefined) return { kind: 'furniture', id: pick.furniture };
-    return { kind: 'tile', x: pick.x, y: pick.y, cx: pick.cx, cy: pick.cy };
-  }
-
-  /**
-   * Press a number key. What it does depends on what is in front of you: the
-   * Tile window takes the numbers whenever it is open and looking at
-   * something, since the thing selected is what you mean; otherwise they press
-   * the loops on your belt.
-   */
+  /** Press a number key: the Tile window's, while it is open and looking at something. */
   pressNumber(index: number): void {
-    if (this.tilePanel.press(index)) return;
-    this.useLoop(index);
+    this.tilePanel.press(index);
   }
 
   /** Whether the selection window is holding the number keys just now. */
@@ -1253,12 +1227,6 @@ export class UI {
    */
   get bindings(): Array<{ key: string; label: string }> {
     return this.tilePanel?.bindings ?? [];
-  }
-
-  /** Press a loop on the belt, aimed at whatever the cursor is on. */
-  useLoop(loop: number): void {
-    const pick = this.renderer.hover;
-    this.game.useLoop(loop, pick ? this.targetOf(pick) : null);
   }
 
   /** Pick up a piece to set down: it follows the cursor from here, and Q and E turn it. */
@@ -2274,14 +2242,6 @@ export class UI {
     }
     if (!building && builds) entries.push(...this.buildingEntries(pick));
     entries.push(...this.markEntries(pick));
-    // Hanging one of this tile's jobs on the belt, to be pressed anywhere after.
-    const hangable = this.game.actionsFor(target).filter((a) => pinnable(a.def));
-    if (hangable.length && this.game.beltLoops()) {
-      entries.push({
-        label: 'Hang action on belt',
-        children: hangable.map(({ def }) => ({ label: def.label, children: pinEntry(this.game, { action: def.id }).children })),
-      });
-    }
     const title = building ? `${building.name} (${pick.x}, ${pick.y})` : `${tileSeen(this.game, pick.x, pick.y)} (${pick.x}, ${pick.y})`;
     /*
      * What is true of the ground, above the list of what can be done to it.

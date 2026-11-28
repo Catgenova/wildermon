@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // The toolbelt gone (migration `_no_more_toolbelt`).
+  {
+    n: 744,
+    day: '2026-11-28',
+    lines: () => [
+      'Removed: the toolbelt, its recipe, its slot and the action bar of loops. Every toolbelt is deleted.',
+    ],
+  },
   // A farmer with no seed stored no longer goes through every store for every empty field (migration `_farmers_ask_the_stores_once`).
   {
     n: 743,

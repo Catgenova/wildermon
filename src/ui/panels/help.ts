@@ -20,7 +20,6 @@ import { ANVIL_SUBTILES } from '../../game/anvil';
 import { SKILL_DEFS } from '../../game/skills';
 import { CHART_LEAST, CHART_QL_PER_TILE, CHART_SHEET, CHART_SKILL, chartReach, chartSide, COPY_TIME, DRAW_TIME, STUDY_MAP_TIME } from '../../game/cartography';
 import { ARCHAEOLOGY_ACTION_BY_ID, FIND_DAMAGE, FIND_DAMAGE_SPREAD, LECTERN_GAIN, RELICS, RESTORE_AGE, RESTORE_HARM, RESTORE_HARM_SPREAD } from '../../game/archaeology';
-import { BELT_MAX, QL_PER_LOOP } from '../../game/belt';
 import { HUNGER_RATE, staminaBarAbove, SWIM_LEARN } from '../../game/body';
 import { HEAL_FED } from '../../game/body';
 import { BOON_BONUS, BOON_FOODS, boonTime, knacksOf, skillWord } from '../../game/boons';
@@ -1490,7 +1489,6 @@ export function helpText(): string {
     <ul>
       <li>Something <b>selected</b> in the Tile window (<kbd>T</kbd>) (tile, tree, wildermon, crate): <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd> do the
       <b>first ${NUMBER_KEYS.length} available actions</b>, in list order; each row shows its key. Submenu rows and greyed-out rows take no key.</li>
-      <li><b>Nothing selected</b>, or the window shut: the keys use the belt loops; the belt bar dims while the window has them.</li>
     </ul>
     <h3>What a wildermon's tooltip tells you</h3>
     <ul>
@@ -1502,20 +1500,12 @@ export function helpText(): string {
       <li><b>Owner</b> (any tamed one, yours included; wild: none): its keeper's name. Also: after its name over it (<i>Name · owner</i>), its menu, Examine,
       a wildermon crate with it in.</li>
     </ul>
-    <h3>The belt, and doing a thing many times</h3>
+    <h3>Doing a thing many times</h3>
     <h4>Repeats</h4>
     <ul>
       <li>Repeatable actions (digging, mining, chopping, bricks…): <b>once</b>, ${COUNTS.map(String).join(', ')}, or <b>until you stop</b>.
       Counts down, then stops; the action bar shows progress.</li>
       <li>Mouse: a ring round the pointer fills with progress while over the island; in a fight, once per swing or draw. Off switch: Settings, Interface.</li>
-    </ul>
-    <h4>Toolbelt</h4>
-    <ul>
-      <li>${bill('make_toolbelt')}, on an awl. Worn.</li>
-      <li><b>One loop per ${QL_PER_LOOP} quality (QL)</b>, max ${BELT_MAX}. Loops map to number keys <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd> for the tenth.</li>
-      <li>Hang an action from any menu: <i>Hang on belt</i>. From the pack: remembers the <b>kind</b> of item, not the one held.
-      From the ground: done <b>where you point</b>, or on your own tile when pointing at nothing.</li>
-      <li>Right-click a loop to clear it. Taking the belt off keeps its actions.</li>
     </ul>
     <h4>Queue</h4>
     <ul>
@@ -3124,7 +3114,7 @@ export function helpText(): string {
       <b>${STAY_SAID}</b>, a step or a closed tab: the spawn. Steps off the spawn in the first ${dur(RESPAWN_HOLD)}: held.</li>
       <li>Over the chooser, <b>${DEATH_TITLE}</b>: ${listed([CAUSE_LABEL, `${BLOWS_LABEL} (${DEATH_BLOWS} at most, ${dur(DEATH_BLOWS_SECS)} before, ${KILLING_BLOW.toLowerCase()} marked)`, WHERE_LABEL, THINGS_LABEL, WHEN_LABEL])}.</li>
       <li>Until you choose or step off the spawn: lying where you fell (fall ${FALL_SECS} s), the camera there; other players see it. On waking: getting up.</li>
-      <li><b>What you carried stays</b> in a <b>grave</b> where you fell: pack, held items, toolbelt, every bag and its contents.</li>
+      <li><b>What you carried stays</b> in a <b>grave</b> where you fell: pack, held items, every bag and its contents.</li>
       <li>Kept on you: clothing, armour, jewel, starting kit, a crate with a wildermon in it, anything offered in a deal.</li>
       <li>Died in water too deep to stand: grave on the nearest dry ground within <b>${GRAVE_REACH} tiles</b>, else where you fell. Carrying nothing: no grave.</li>
       <li>For <b>${dur(GRAVE_KEEPS)}</b> real time (online or not): yours only; nobody else opens, takes from, picks up or breaks it; they are told whose it is.</li>

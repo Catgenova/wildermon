@@ -128,7 +128,7 @@ if (!browser) {
       barrel: 'furniture', chair: 'furniture', chest: 'furniture', smelter: 'furniture', kiln: 'furniture', memorial_stone: 'furniture',
       work_post: 'furniture', snare: 'furniture', deed_stake: 'furniture', crate_log: 'furniture', crate_plank: 'furniture', bread: 'model', candle: 'model', lantern: 'model',
       rowing_boat: 'vehicle', sailing_boat: 'vehicle', cart: 'vehicle', wagon: 'vehicle',
-      leather_jerkin: 'gear', scale_helm: 'gear', cloth_tunic: 'gear', wooden_shield: 'gear', toolbelt: 'gear', jewelled_ring: 'gear',
+      leather_jerkin: 'gear', scale_helm: 'gear', cloth_tunic: 'gear', wooden_shield: 'gear', jewelled_ring: 'gear',
       sword: 'held', long_bow: 'held', battle_axe: 'held', mallet: 'held', saw: 'held', shovel: 'held', needle: 'held',
       plank: null, stew: null, rope: null, bandage: null, flamearrow_scroll: null, backpack: null, sack: null,
     };

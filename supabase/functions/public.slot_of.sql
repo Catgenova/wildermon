@@ -10,5 +10,5 @@ AS $function$
     (select 'weapon' from weapon_def where id = p_def),
     (select 'offhand' from shield_def where id = p_def),
     (select 'jewel' from jewel_def where id = p_def),
-    case when p_def = 'toolbelt' then 'belt' when p_def = 'backpack' then 'back' when p_def = 'sack' then 'side' when p_def = 'circlet' then 'head' end)
+    case when p_def = 'backpack' then 'back' when p_def = 'sack' then 'side' when p_def = 'circlet' then 'head' end)
 $function$

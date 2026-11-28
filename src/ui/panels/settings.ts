@@ -817,7 +817,7 @@ export class SettingsPanel {
     setMarkup(lead, fixed(
       '<b>Click a key to rebind</b>, then press the new key: <kbd>Esc</kbd> cancels, <kbd>Backspace</kbd> unbinds. ' +
       'Keys move the <i>view</i> and open windows, never your character (left click: walk; right click: actions). ' +
-      'Number keys <kbd>1</kbd>–<kbd>0</kbd>: always the Tile window or toolbelt.'));
+      'Number keys <kbd>1</kbd>–<kbd>0</kbd>: always the Tile window.'));
     keyPage.append(lead);
 
     this.note = document.createElement('p');

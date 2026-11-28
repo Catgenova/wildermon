@@ -1,33 +1,7 @@
-import { ACTION_BY_ID, type ActionDef, type Target } from '../game/actions';
-import { pinLabel, type BeltPin } from '../game/belt';
+import type { ActionDef, Target } from '../game/actions';
 import type { Game } from '../game/game';
 import { JOB_GOES_MOST } from '../game/mending';
 import type { MenuItem } from './contextmenu';
-
-/**
- * The "hang this on your belt" entry offered wherever a job is offered. It
- * lists the loops, saying what is on each, so nothing is overwritten by
- * accident; the first empty one is marked.
- */
-export function pinEntry(g: Game, pin: BeltPin): MenuItem {
-  const loops = g.beltLoops();
-  if (!loops) return { label: 'Hang on belt', hint: 'Need a worn toolbelt.', disabled: true };
-  const free = g.freeLoop();
-  return {
-    label: 'Hang on belt',
-    children: Array.from({ length: loops }, (_, i) => {
-      const there = g.player.belt[i];
-      return {
-        label: `Loop ${i + 1}`,
-        note: there ? `replaces ${pinLabel(there, ACTION_BY_ID.get(there.action))}` : i === free ? 'empty (first free)' : 'empty',
-        onSelect: () => g.pinToBelt(i, pin),
-      };
-    }),
-  };
-}
-
-/** Whether a job is worth a loop at all: a job you might do again and again. */
-export const pinnable = (def: ActionDef): boolean => !def.hidden;
 
 /**
  * A job over a kind that does not stack (`ActionDef.allOfKind`), with more than one of the kind carried: "One", and

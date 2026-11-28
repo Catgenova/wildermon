@@ -529,7 +529,6 @@ export const ITEM_DEFS: Record<string, ItemDef> = {
   corn: { name: 'Corn', category: 'food', weight: 0.2, stackable: true, food: 0.11, feeds: { starch: 0.06 } },
   cotton: { name: 'Cotton', category: 'material', weight: 0.1, stackable: true, raw: true, decay: 30 },
   wemp: { name: 'Wemp fibre', category: 'material', weight: 0.1, stackable: true, raw: true, decay: 30 },
-  toolbelt: { name: 'Toolbelt', category: 'tool', weight: 1.1, decay: 3, description: 'Worn: carries your most used actions. One loop per {loopEvery} QL.' },
   rug: { name: 'Rug', category: 'tool', weight: 2.2, decay: 6, description: 'Meditate on it.' },
   composite_bow: { name: 'Composite bow', category: 'tool', weight: 2, description: 'Range {range} tiles, {damage} damage before skill and quality, a shot every {swing} seconds.' },
   scale_helm: { name: 'Scale helm', category: 'tool', weight: 1.6 },

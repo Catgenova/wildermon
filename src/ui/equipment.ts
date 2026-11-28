@@ -18,7 +18,6 @@ import { ARMOUR_BY_ID, ARMOUR_CLASSES, ARMOUR_SLOTS, COVERS, HIT_LOCATIONS, hitC
 import { ARMOUR_SWING_BY, BLOCK_PER_SKILL, blockChance, blockQl, blowOf, bowReach, critMul, DODGE_FROM, DODGE_PER_CONTROL, DODGE_PER_KG, dodgeChance,
   FIGHT_STANCE_NAMES, FIGHT_STANCES, FIST, HIDE_NAMES, HIDE_TAKES, HIDES, meleeReach, myCritChance, nockedArrow, SHIELD_SWING_BY, SHIELD_WEAR, sideOf,
   stanceDealt, stanceSays, stanceTaken, swungWith, type FightStance } from '../game/fight';
-import { BELT_MAX, QL_PER_LOOP } from '../game/belt';
 import type { Game } from '../game/game';
 import { JEWEL_BONUS, stonesOf, tradeName } from '../game/gems';
 import { itemDef, itemName, itemWeight, unitWeight, type Item } from '../game/items';
@@ -133,7 +132,7 @@ export interface EquipReport {
 /** What a place on the body is for, when nothing is in it. */
 export const EMPTY_SAYS: Record<Slot, string> = {
   head: 'Empty', chest: 'Empty', shawl: 'Empty', legs: 'Empty',
-  feet: 'Empty', weapon: 'Fists', offhand: 'Empty', belt: 'No belt: 0 action loops',
+  feet: 'Empty', weapon: 'Fists', offhand: 'Empty',
   jewel: 'Empty', back: 'No backpack: carry limit ×1', side: 'No sack: carry limit ×1',
 };
 
@@ -179,15 +178,13 @@ const blockOf = (g: Game, it: Item): number => {
 
 /** What a piece does where it is, with its number. */
 function slotDoes(g: Game, slot: Slot, it: Item | null): string | null {
-  const loops = `1 action loop per ${QL_PER_LOOP} QL, max ${BELT_MAX}`;
   const jewel = `stone in a ring or pendant: skill gain +${+(JEWEL_BONUS * 100).toFixed(1)}% on its skill`;
   if (!it && slot === 'offhand' && g.twoHandedInHand()) return `In use: two-handed ${itemName(g.worn('weapon') as Item).toLowerCase()}`;
-  if (!it) return slot === 'belt' ? `No combat effect; belt: ${loops}` : slot === 'jewel' ? `No combat effect; ${jewel}` : null;
+  if (!it) return slot === 'jewel' ? `No combat effect; ${jewel}` : null;
   if (ARMOUR_BY_ID.get(it.id)) return `Damage stopped here: ${pc(slotSoak(g, slot) ?? 0)}`;
   const w = WEAPON_BY_ID.get(it.id);
   if (w) return `Damage ${weaponDamage(g, w, it).toFixed(1)}, hit chance ${pc(hitChance(g, w, it))}`;
   if (SHIELDS[it.id]) return `Block chance ${pc(blockOf(g, it))}`;
-  if (slot === 'belt') return `Action loops ${g.beltLoops()} (${loops}); no combat effect`;
   const stones = stonesOf(it);
   if (slot === 'jewel') return stones.length ? `Skill gain +${+(JEWEL_BONUS * 100).toFixed(1)}%: ${stones.map((x) => tradeName(x.skill)).join(', ')}; no combat effect` : 'No stone set';
   return itemDef(it.id).name;

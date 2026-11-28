@@ -23,7 +23,7 @@ import { fixedAll, NO_MARKUP, setMarkup, type Markup } from '../html';
  *
  * On the left, you on a turntable, in everything you wear, with the nine
  * places round you as sockets: the five a blow lands on down your left, what
- * is in your hands, your belt and your jewel down your right, each tied to
+ * is in your hands, your jewel down your right, each tied to
  * where it sits on the body. Drag a thing onto its socket or onto you to put
  * it on (from this window's shelf or the pack), or a socket's thing back to
  * the shelf to take it off; a click does the same. Under you, the shelf: what
@@ -51,12 +51,11 @@ const SLOT_BONE: Record<Slot, [string, V3]> = {
   feet: ['ankle0', [0, 0, -0.4]],
   weapon: ['wrist1', [0, 0, -0.6]],
   offhand: ['wrist0', [0, 0, -0.6]],
-  belt: ['chest', [0, 0, -2.6]],
   jewel: ['neck', [0, 0, 0]],
   back: ['chest', [0, 0, 0.2]],
   side: ['chest', [0, 0, -2.2]],
 };
-/** Which side each socket stands on: the places a blow lands on down the left, the rest (hands, belt, jewel) down the right. */
+/** Which side each socket stands on: the places a blow lands on down the left, the rest (hands, jewel) down the right. */
 const LEFT: Slot[] = ['head', 'chest', 'shawl', 'legs', 'feet'];
 
 /** How much of the stage's height the body stands in, and how tall it may be against the gap between the sockets. */
@@ -86,7 +85,6 @@ const GLYPH: Record<string, Markup> = fixedAll({
   legs: '<path d="M7 4 H17 L16.5 20 H13 L12 10 L11 20 H7.5 Z"/><path d="M7.5 8 H16.5" class="eq-g-line"/>',
   feet: '<path d="M8 4 H13 V13 L19.5 15.5 Q20.5 19.5 18 19.5 H5.5 Q4.5 19.5 4.8 17.5 L7.5 13 Z"/><path d="M7.5 13 H13" class="eq-g-line"/>',
   offhand: '<path d="M12 3.5 L19.5 6 V11.5 Q19.5 17.5 12 20.5 Q4.5 17.5 4.5 11.5 V6 Z"/><circle cx="12" cy="11.5" r="2.2" class="eq-g-line"/>',
-  belt: '<path d="M3 9.5 H21 V14.5 H3 Z"/><rect x="9.5" y="8" width="5" height="8" rx="1" class="eq-g-line"/>',
   jewel: '<path d="M12 4 L17.5 9 L12 20 L6.5 9 Z"/><path d="M6.5 9 H17.5 M9.5 9 L12 4 L14.5 9 L12 20" class="eq-g-line"/>',
   swords: '<path d="M17.5 3.5 L20.5 3.5 L20.5 6.5 L10 17 L7 14 Z"/><path d="M5.5 12.5 L11.5 18.5 M7 17 L4 20" class="eq-g-line"/>',
   axes: '<path d="M7 20.5 L15.5 6" class="eq-g-line"/><path d="M12.5 4 Q20 3.5 20.5 11 Q17 10.5 13.5 9.5 Z"/>',

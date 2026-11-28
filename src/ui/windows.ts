@@ -866,15 +866,13 @@ export class WindowManager {
     // Open taller, the log lies over the sheet; what is over it stays where its bar has it.
     if (log?.isFolded) this.logBar = log.el.offsetHeight;
     if (wide) {
-      // Side by side: the log's bar on the left, the spell bar on the right, and the belt over them.
+      // Side by side: the log's bar on the left, the spell bar on the right.
       s.setProperty('--foot-spell', `${Math.round(y)}px`);
       s.setProperty('--foot-log', `${Math.round(y)}px`);
       const row = Math.max(shown(spell) ? spell.offsetHeight : 0, log ? this.logBar : 0);
       if (row) y += row + PHONE_GAP;
-      put('--foot-belt', this.root.querySelector<HTMLElement>('.belt-bar'));
     } else {
       put('--foot-spell', spell);
-      put('--foot-belt', this.root.querySelector<HTMLElement>('.belt-bar'));
       put('--foot-log', log?.el ?? null, this.logBar);
     }
     s.setProperty('--foot-stack', `${Math.round(y)}px`);

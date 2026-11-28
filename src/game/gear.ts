@@ -10,9 +10,9 @@ import { matOf } from './materials';
  * and every kind of both trains a subskill of its own, by being used or by
  * being hit.
  */
-export type Slot = 'head' | 'chest' | 'shawl' | 'legs' | 'feet' | 'weapon' | 'offhand' | 'belt' | 'jewel' | 'back' | 'side';
+export type Slot = 'head' | 'chest' | 'shawl' | 'legs' | 'feet' | 'weapon' | 'offhand' | 'jewel' | 'back' | 'side';
 
-export const SLOTS: Slot[] = ['head', 'chest', 'shawl', 'legs', 'feet', 'weapon', 'offhand', 'belt', 'jewel', 'back', 'side'];
+export const SLOTS: Slot[] = ['head', 'chest', 'shawl', 'legs', 'feet', 'weapon', 'offhand', 'jewel', 'back', 'side'];
 export const SLOT_NAMES: Record<Slot, string> = {
   head: 'Head',
   chest: 'Chest',
@@ -21,7 +21,6 @@ export const SLOT_NAMES: Record<Slot, string> = {
   feet: 'Feet',
   weapon: 'Hand',
   offhand: 'Off hand',
-  belt: 'Belt',
   jewel: 'Jewel',
   back: 'Back',
   side: 'Side',
@@ -289,7 +288,6 @@ export function slotOf(id: string): Slot | null {
   if (a) return a.slot;
   if (isWeapon(id)) return 'weapon';
   if (isShield(id)) return 'offhand';
-  if (id === 'toolbelt') return 'belt';
   if (id === 'backpack') return 'back';
   if (id === 'sack') return 'side';
   if (JEWEL_PIECES.includes(id)) return 'jewel';

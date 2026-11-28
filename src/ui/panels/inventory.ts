@@ -11,7 +11,7 @@ import { dragging, makeDraggable, makeDropZone, type DragPayload } from '../drag
 import { Picking } from '../picking';
 import { nextFrame } from '../repaint';
 import type { UIWindow } from '../windows';
-import { allOfKindEntry, COUNTS, pinEntry, pinnable } from '../beltmenu';
+import { allOfKindEntry, COUNTS } from '../beltmenu';
 import { orderBy, sortSelect, type SortKey } from '../sorting';
 import { kit, kitBody, kitButton, kitEmpty, kitMeter, kitPressed, kitSearch, kitSection, made, meaning, type Meaning } from '../kit';
 import { ACTION_BY_ID, type ActionDef, type Target } from '../../game/actions';
@@ -481,15 +481,6 @@ export class InventoryPanel {
       }
       return { label: def.label, hint: reason ?? undefined, disabled: !!reason, onSelect: () => this.game.requestAction(def, target) };
     }));
-    // Hanging one of this thing's jobs on the belt. The loop remembers the kind
-    // of thing, not this one, so it still works on the next loaf you bake.
-    const hangable = this.game.actionsFor(target).filter((a) => pinnable(a.def));
-    if (hangable.length && this.game.beltLoops()) {
-      entries.push({
-        label: 'Hang action on belt',
-        children: hangable.map(({ def }) => ({ label: def.label, children: pinEntry(this.game, { action: def.id, item: item.id }).children })),
-      });
-    }
     this.win.focus();
     entries.push(...(this.storeEntries?.(item) ?? []));
     entries.push(...(this.spellsFor?.(item.uid) ?? []));

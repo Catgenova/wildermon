@@ -17,6 +17,6 @@ export interface GearPiece {
   glow?: string;
 }
 /** The places on a body a piece is worn. */
-export type GearSlot = 'head' | 'chest' | 'shawl' | 'legs' | 'feet' | 'weapon' | 'offhand' | 'belt' | 'jewel';
+export type GearSlot = 'head' | 'chest' | 'shawl' | 'legs' | 'feet' | 'weapon' | 'offhand' | 'jewel';
 /** A body's pieces, by place. */
 export type GearLook = Partial<Record<GearSlot, GearPiece>>;

@@ -2229,88 +2229,11 @@ button.goal-row:focus-visible {
   pointer-events: auto !important;
 }
 
-/* The belt --------------------------------------------------------------- */
-
-.belt-bar {
-  position: absolute;
-  /* Along the bottom right, which is the one corner nothing else claims: the
-     event log holds the left, and the fps line is the eleven pixels below. */
-  right: 12px;
-  bottom: 30px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 4px;
-  max-width: min(640px, 58%);
-}
-
-/* Same as the loops: display here would otherwise beat the rule for [hidden]. */
-.belt-bar[hidden] {
-  display: none;
-}
-
-.belt-loop {
-  display: flex;
-  align-items: baseline;
-  gap: 5px;
-  max-width: 118px;
-  padding: 4px 8px;
-  font: inherit;
-  font-size: 11px;
-  color: var(--ui-text);
-  background: var(--ui-bg);
-  border: 1px solid var(--ui-border);
-  box-shadow: 0 0 0 1px var(--t-ring, rgba(0, 0, 0, 0.6));
-  cursor: pointer;
-}
-
-/* A loop the belt does not reach is gone, not merely faint: the display on
-   .belt-loop would otherwise beat the browser's own rule for [hidden]. */
-.belt-loop[hidden] {
-  display: none;
-}
-
-.belt-loop:hover {
-  border-color: var(--ui-accent);
-}
-
-.belt-key {
-  color: var(--ui-accent);
-  font-weight: bold;
-}
-
-.belt-what {
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-}
-
-/* Nothing hung on it yet: a dashed loop and a quiet word, still readable against the night. */
-.belt-loop.belt-empty {
-  border-style: dashed;
-}
-
-.belt-loop.belt-empty .belt-what {
-  color: var(--ui-dim);
-  font-style: italic;
-}
-
-.belt-loop:focus-visible {
-  outline: 2px solid var(--ui-accent);
-  outline-offset: 1px;
-}
-
-.belt-loop.belt-barred .belt-what,
-.belt-loop.belt-barred .belt-key {
-  color: var(--ui-dim);
-}
-
 /* The spell bar ------------------------------------------------------------ */
 
 .spell-bar {
   position: absolute;
-  /* Bottom and middle, under the action bar: the event log holds the left
-     and the belt the right. */
+  /* Bottom and middle, under the action bar: the event log holds the left. */
   left: 50%;
   bottom: 12px;
   transform: translateX(-50%);
@@ -2889,11 +2812,6 @@ button.goal-row:focus-visible {
 
 .ctx-item.ctx-keyed > span:nth-of-type(1) {
   flex: 1 1 auto;
-}
-
-/* The belt while the selection window has the numbers. */
-.belt-bar.belt-yielded {
-  opacity: 0.45;
 }
 
 .ctx-chevron {
@@ -7956,14 +7874,14 @@ body.dragging.drag-no, body.dragging.drag-no * { cursor: no-drop !important; }
   line-height: 1.4;
 }
 
-[data-ui='runecut'] :is(.spell-slot, .belt-loop) {
+[data-ui='runecut'] :is(.spell-slot {
   border-color: var(--rc-shade);
   border-radius: 0;
   background: var(--rc-tex), linear-gradient(var(--rc-stone-hi), var(--rc-stone) 30%);
   box-shadow: 0 4px 10px -4px var(--rc-shadow);
 }
 
-[data-ui='runecut'] :is(.spell-slot, .belt-loop):hover {
+[data-ui='runecut'] :is(.spell-slot {
   box-shadow: inset 0 -2px 0 var(--rc-rune), 0 4px 10px -4px var(--rc-shadow);
 }
 
@@ -10153,11 +10071,6 @@ img:is(.rc-plate, .rc-niche, .ui-frame, .ui-frame-edge):not([src]) {
   right: calc(var(--sa-r) + 8px);
 }
 
-#ui.phone .belt-bar {
-  bottom: var(--foot-belt, 76px);
-  right: calc(var(--sa-r) + 8px);
-  max-width: calc(100% - var(--sa-l) - var(--sa-r) - 16px);
-}
 
 #ui.phone .hud-stack {
   bottom: var(--foot-stack, 120px);

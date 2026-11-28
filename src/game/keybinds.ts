@@ -190,7 +190,7 @@ export function keyName(code: string): string {
  * keys anybody presses on their own.
  */
 export function keyReserved(code: string): string | null {
-  if (/^Digit[0-9]$/.test(code)) return 'Number keys are reserved for the selection window and toolbelt.';
+  if (/^Digit[0-9]$/.test(code)) return 'Number keys are reserved for the selection window.';
   if (/^(Shift|Control|Alt|Meta)(Left|Right)$/.test(code)) return 'Modifier keys cannot be bound.';
   return null;
 }

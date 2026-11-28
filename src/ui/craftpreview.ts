@@ -150,7 +150,7 @@ export const setDownPiece = (id: string): boolean => !!STATIONS[id];
 /** The island's fight (`creatureActions.ts`): the job a body holds its weapon out at (`heldIn`). */
 const FIGHT_JOB = 'attack_creature';
 /** The places on a body a piece is drawn worn (`gearFrom` draws no more). */
-const WORN: ReadonlySet<string> = new Set<GearSlot>(['head', 'chest', 'shawl', 'legs', 'feet', 'belt', 'jewel', 'offhand']);
+const WORN: ReadonlySet<string> = new Set<GearSlot>(['head', 'chest', 'shawl', 'legs', 'feet', 'jewel', 'offhand']);
 
 /** A job done with a tool that the figure holds at it (`CLIP_OF_TOOL`), the job's own clip being the tool's: the first such action. */
 const TOOL_JOB = new Map<string, string>();
@@ -209,7 +209,7 @@ const MOST_ZOOM = 6;
 type Frame = [bone: string, at: V3, closer: number];
 const FRAME_ON: Partial<Record<GearSlot, Frame>> = {
   head: ['head', [0, 0, 0.7], 2.2], jewel: ['neck', [0, 0, -0.4], 2.6], chest: ['chest', [0, 0, 0.5], 1.35], shawl: ['chest', [0, 0, 0.9], 1.45],
-  belt: ['chest', [0, 0, -2.4], 1.9], legs: ['knee0', [0, 0, 0.6], 1.45], feet: ['ankle0', [0, 0, 0.4], 2.2], offhand: ['chest', [0, 0, -0.6], 1.45],
+  legs: ['knee0', [0, 0, 0.6], 1.45], feet: ['ankle0', [0, 0, 0.4], 2.2], offhand: ['chest', [0, 0, -0.6], 1.45],
 };
 const FRAME_HELD: Frame = ['chest', [0, 0, -1.2], 1.05];
 /** And a piece worn somewhere else than its place says: a ring, the hands (`lowring`). */

@@ -6610,7 +6610,7 @@ export type PlatePiece = 'chest' | 'legs' | 'boots' | 'helm' | 'mantle' | ChainP
 /** The cloth and leather sculpted pieces a dye colours (`FigurePose.outfit.dye`). */
 export type DyedPiece = 'hood' | 'tunic' | 'shawl' | 'trousers' | 'boots' | 'leatherChest' | 'leatherShawl' | 'leatherLegs' | 'leatherBoots' | 'leatherHat';
 /** The order a body is dressed in, inside out. */
-const DRESSED: GearSlot[] = ['legs', 'feet', 'chest', 'shawl', 'head', 'belt', 'jewel', 'offhand', 'weapon'];
+const DRESSED: GearSlot[] = ['legs', 'feet', 'chest', 'shawl', 'head', 'jewel', 'offhand', 'weapon'];
 /** How much lighter (or darker) cloth and hide are worn in each place: a cap a little lighter than the coat, breeches and shoes darker. */
 const STEP: Partial<Record<GearSlot, number>> = { head: 0.1, shawl: -0.07, legs: -0.16, feet: -0.26 };
 
@@ -6845,8 +6845,6 @@ const recoloured = (m: Mesh, to: Partial<Record<Mat, Mat>>): Mesh => ({ ...m, f:
 const swelled = (m: Mesh, k: number, kz = k): Mesh => ({ ...m, v: m.v.map((p): V3 => [p[0] * k, p[1] * k, p[2] * kz]) });
 /** Grown `k` across (x) only: a foot made broader and no longer. */
 const widened = (m: Mesh, k: number): Mesh => ({ ...m, v: m.v.map((p): V3 => [p[0] * k, p[1], p[2]]) });
-/** Moved by `d`. */
-const moved = (m: Mesh, d: V3): Mesh => ({ ...m, v: m.v.map((p): V3 => [p[0] + d[0], p[1] + d[1], p[2] + d[2]]) });
 /** A mesh whose first `n` facets -- a hat's lowest band -- are not inked along the open edge they leave. */
 const softRim = (m: Mesh, n: number): Mesh => ({ ...m, f: m.f.map((f, i) => (i < n ? { ...f, soft: true } : f)) });
 /** The same mesh turned about its z by `deg`, its front toward its right. */
@@ -7959,55 +7957,6 @@ const MODELS: Record<string, (b: Build, fit: number) => GearModel> = {
     hides: ['boot', 'foot'],
   }),
 
-  /* Round the waist */
-  toolbelt: (b, fit) => {
-    const g = fit + 0.04, wa = b.fr.wa;
-    const X = 1.64 * wa * g, Y = 1.32 * g;
-    const front = Y * Math.cos(Math.PI / 8);
-    // Something made facing out along +y from the belt's middle, put on the belt `deg` round from the front toward the right.
-    const onBelt = (m: Mesh, deg: number): Mesh => {
-      const a = deg * DEG;
-      return spun(moved(m, [0, 1 / Math.hypot(Math.sin(a) / X, Math.cos(a) / Y), 0]), deg);
-    };
-    return {
-      layer: 6,
-      bits: [
-        {
-          bone: 'pelvis', over: ['belt', 'skirt', 'abdomen'], bias: 0.03, convex: true,
-          mesh: join(beltRing(b, g, 'leather', 0.86, 1.52), decals([plate([0, front + 0.01, 1.2], [0.28, 0, 0], [0, 0, 0.28], [0, 1, 0], 'fitting'), plate([0, front + 0.02, 1.2], [0.13, 0, 0], [0, 0, 0.13], [0, 1, 0], 'leatherDark')])),
-        },
-        // Drawn bigger than life, as the jewels are, to be seen at all.
-        // A pocket at the front of the right hip, and standing up out of it the handles of a chisel and an awl.
-        {
-          bone: 'pelvis', over: ['belt', 'skirt', 'thigh', 'abdomen'], bias: 0.06,
-          mesh: onBelt(join(
-            box([-0.55, -0.02, 0.1], [0.55, 0.46, 1.4], 'leather', 'leatherDark'),
-            box([-0.58, 0.38, 0.98], [0.58, 0.5, 1.46], 'leatherDark'),
-            moved(rings([[1.2, 0.17, 0.17], [2.3, 0.21, 0.21], [2.52, 0.13, 0.13]], 6, 'wood'), [-0.26, 0.22, 0]),
-            moved(rings([[1.2, 0.13, 0.13], [1.95, 0.16, 0.16], [2.12, 0.08, 0.08]], 5, 'woodDark'), [0.28, 0.22, 0]),
-          ), 55),
-        },
-        // A pouch round at the left of the back, with its flap.
-        { bone: 'pelvis', over: ['belt', 'skirt', 'thigh'], bias: 0.06, mesh: onBelt(join(box([-0.5, -0.05, 0.2], [0.5, 0.5, 1.3], 'leather'), box([-0.53, -0.05, 0.96], [0.53, 0.55, 1.38], 'leatherDark')), -160) },
-        // And a claw hammer behind the left hip, where the arm does not hide it, hung head down through a loop on the belt by the
-        // swell at the end of its handle: the end standing up out of the loop over the belt, and the head down at the thigh, face
-        // forward and claw back. Hung by its head, the head was across the belt and read as a buckle.
-        {
-          bone: 'pelvis', over: ['belt', 'skirt', 'thigh'], bias: 0.07,
-          mesh: onBelt(join(
-            rings([[0.92, 0.26, 0.26, 0, 0.36], [1.34, 0.26, 0.26, 0, 0.36]], 6, 'leatherDark', { top: false, bottom: false }),
-            moved(rings([[-1.4, 0.15, 0.15], [1.36, 0.16, 0.16], [1.56, 0.21, 0.21], [1.8, 0.12, 0.12]], 5, 'wood'), [0, 0.36, 0]),
-            box([-0.42, 0.14, -1.86], [0.62, 0.58, -1.4], 'metal', 'metalLit'),
-            box([0.5, 0.1, -1.91], [0.84, 0.62, -1.35], 'metalLit'),
-            // The claw, back and up: drawn across and turned to lie along the head.
-            moved(spun(slab([[-0.42, -1.44, 0.16], [-0.42, -1.82, 0.16], [-0.86, -1.72, 0.12], [-1.26, -1.32, 0.07], [-1.0, -1.28, 0.08]], 'metalDark'), 90), [0, 0.36, 0]),
-          ), -122),
-        },
-      ],
-      hides: ['belt'],
-    };
-  },
-
   /*
    * An Artisan's circlet, in the head's place for a helm: a thin gold band
    * round the brow over the hair, down a little to the nape as a hat is worn,
@@ -8099,7 +8048,7 @@ function laceOver(rs: number[][], z: number): Array<{ q: V3[]; m: Mat }> {
 /** A model for a piece on a body of this build, made once. */
 const models = new Map<string, GearModel | null>();
 function modelOf(id: string, fr: Frame, fit: number): GearModel | null {
-  const key = `${id}|${fr.sh}|${fr.wa}|${fr.hi}|${fr.fem}|${fr.lod}|${id === 'toolbelt' ? fit : ''}`;
+  const key = `${id}|${fr.sh}|${fr.wa}|${fr.hi}|${fr.fem}|${fr.lod}`;
   let m = models.get(key);
   if (m === undefined) {
     const make = MODELS[id];
