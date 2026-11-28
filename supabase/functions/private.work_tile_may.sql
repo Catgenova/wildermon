@@ -5,12 +5,17 @@ CREATE OR REPLACE FUNCTION private.work_tile_may(p_world uuid, p_cx integer, p_c
  LANGUAGE plpgsql
  STABLE
 AS $function$
-declare v_size int; v_tiles int[]; v_flag text; v_fkind text; v_out boolean[];
+declare v_size int; v_tiles int[]; v_flag text; v_fkind text; v_out boolean[]; v_stored boolean;
         v_x0 int := p_cx - p_range; v_x1 int := p_cx + p_range; v_y0 int := p_cy - p_range; v_y1 int := p_cy + p_range;
 begin
   -- A scrubber wants old paving on its own settlement: only the whole question answers that.
   if p_kind = 'scrub' then return null; end if;
   select w.size into v_size from world w where w.id = p_world;
+  -- A farmer's seed in the stores, asked once for the whole square: asked of every empty field in turn, a settlement
+  -- with none took seconds a think (-1, -1: no tile, so the stores alone).
+  if p_kind = 'farm' then
+    select (sow_seed(p_world, k, -1, -1)).id is not null into v_stored from creature k where k.world_id = p_world and k.id = p_id;
+  end if;
   v_tiles := case p_kind
     when 'bush' then array[tile_id('Bush')]
     when 'grass' then array[tile_id('Moss'), tile_id('Grass'), tile_id('Steppe'), tile_id('Lawn'), tile_id('Tundra')]
@@ -53,6 +58,8 @@ begin
            and (p_kind = 'hive' or cl.x is null)
            -- Foraged for the trade lately (`is_foraged`); a ripe trellis for a bush picker whatever the bush.
            and (fo.x is null or (p_kind = 'bush' and pv.x is not null))
+           -- With no seed stored, a farmer's tile is one with a crop, or with seed lying on it.
+           and (p_kind <> 'farm' or cr.x is not null or coalesce(v_stored, true) or ig.gx is not null)
            and (g.tile = any(v_tiles)
                 or (v_flag = 'wormy' and td.wormy) or (v_flag = 'diggable' and td.diggable)
                 or (v_flag = 'forage' and td.forage) or (v_flag = 'botanize' and td.botanize)
@@ -88,7 +95,8 @@ begin
                   and pl.x between v_x0 and v_x1 and pl.y between v_y0 and v_y1) ph
       on ph.x = g.gx and ph.y = g.gy
     left join (select i.gx, i.gy, bool_or(i.def = 'corpse' or i.dmg >= 40) as waste from item i
-                where p_kind in ('fetch', 'compost') and i.world_id = p_world and i.holder = 'ground'
+                where (p_kind in ('fetch', 'compost') or (p_kind = 'farm' and exists (select 1 from crop_def cd where cd.seed = i.def)))
+                  and i.world_id = p_world and i.holder = 'ground'
                   and i.gx between v_x0 and v_x1 and i.gy between v_y0 and v_y1
                 group by i.gx, i.gy) ig
       on ig.gx = g.gx and ig.gy = g.gy

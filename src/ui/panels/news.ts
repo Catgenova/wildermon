@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // A farmer with no seed stored no longer goes through every store for every empty field (migration `_farmers_ask_the_stores_once`).
+  {
+    n: 743,
+    day: '2026-11-28',
+    lines: () => [
+      'Fixed: farming wildermon with no seed stored slowed the island; walking could fail with a statement timeout.',
+    ],
+  },
   // The beat says the carry limit and where it stops you (rpc_settle; migration `_settle_carry`), for the Unity client's pack.
   {
     n: 742,

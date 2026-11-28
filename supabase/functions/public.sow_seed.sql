@@ -10,16 +10,16 @@ AS $function$
       where i.world_id = p_world and i.holder = 'ground' and i.gx = p_x and i.gy = p_y
         and exists (select 1 from crop_def d where d.seed = i.def) and worker_item_open(c, i.def, i.extra)
       order by i.id limit 1),
-    (select i from crop_def cd
-       join item i on i.world_id = p_world and i.holder = 'crate' and i.def = cd.seed
-       join crate cr on cr.world_id = i.world_id and cr.id = i.crate
-       join my_deed(p_world, c.keeper) d on abs(cr.x - d.x) <= d.radius and abs(cr.y - d.y) <= d.radius
+    (select i from my_deed(p_world, c.keeper) d
+       join crate cr on cr.world_id = p_world and abs(cr.x - d.x) <= d.radius and abs(cr.y - d.y) <= d.radius
+       join item i on i.world_id = p_world and i.holder = 'crate' and i.crate = cr.id
+       join crop_def cd on cd.seed = i.def
       where worker_item_open(c, i.def, i.extra)
       order by i.id limit 1),
-    (select i from crop_def cd
-       join item i on i.world_id = p_world and i.holder = 'furniture' and i.def = cd.seed
-       join placed p on p.world_id = i.world_id and p.id = i.placed and p.kind = 'furniture'
-       join my_deed(p_world, c.keeper) d on abs(p.x - d.x) <= d.radius and abs(p.y - d.y) <= d.radius
+    (select i from my_deed(p_world, c.keeper) d
+       join placed p on p.world_id = p_world and p.kind = 'furniture' and abs(p.x - d.x) <= d.radius and abs(p.y - d.y) <= d.radius
+       join item i on i.world_id = p_world and i.holder = 'furniture' and i.placed = p.id
+       join crop_def cd on cd.seed = i.def
       where worker_item_open(c, i.def, i.extra)
       order by i.id limit 1))
 $function$
