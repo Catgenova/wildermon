@@ -321,5 +321,8 @@ begin
     -- The Path's record (`player.thepath`): on, skipped, supplied, counted; null for a body that never turned it on.
     || jsonb_build_object('thepath', p.thepath)
     -- Whether your next tame is your first, and sure (`first_tame`); null with no body here.
-    || jsonb_build_object('first_tame', case when p.uid is null then null else p.tamed_at is null end));
+    || jsonb_build_object('first_tame', case when p.uid is null then null else p.tamed_at is null end,
+      -- what you can carry before it slows you, and where it stops you to a crawl (`carry_limit`, `carry_stop`): the web
+      -- works it out itself (`Game.carryLimit`); a client that does not has its pack say it from here
+      'carry', case when v_world is null then null else jsonb_build_object('limit', round(carry_limit(v_world, me)::numeric, 2), 'stop', carry_stop()) end));
 end $function$

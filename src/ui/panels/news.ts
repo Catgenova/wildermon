@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // The beat says the carry limit and where it stops you (rpc_settle; migration `_settle_carry`), for the Unity client's pack.
+  {
+    n: 742,
+    day: '2026-11-28',
+    lines: () => [
+      'Unity client: the pack shows your load against what you can carry, and overloaded.',
+    ],
+  },
   // New bodies a connection may make a day (private.ip_body_cap; migration `_body_cap_five`).
   {
     n: 741,
