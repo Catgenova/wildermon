@@ -159,7 +159,7 @@ try {
       hudRoot.style.cssText = 'position:fixed;inset:0;z-index:20;pointer-events:none';
       document.body.append(hudRoot);
       hud = new Hud(hudRoot, game, {
-        toggle: () => {}, toggleGrid: () => {}, center: () => {}, windows: () => {}, turn: () => {}, useLoop: () => {}, numbersTaken: () => false,
+        toggle: () => {}, toggleGrid: () => {}, center: () => {}, windows: () => {}, turn: () => {}, 
         keys: new Keybinds(),
       });
     }

@@ -556,7 +556,7 @@
   },
   {
     "file": "supabase/test/framebatch.ts",
-    "title": "The pack, the skill book and the belt drawn once a frame",
+    "title": "The pack and the skill book drawn once a frame",
     "shard": 1,
     "external": [
       "esbuild",

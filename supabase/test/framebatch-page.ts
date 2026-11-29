@@ -52,21 +52,19 @@ list.replaceChildren = (...nodes: (Node | string)[]): void => {
   replace(...nodes);
 };
 
-/** What the three show, as markup. */
-function shown(): { pack: string; skills: string; belt: string } {
+/** What the two show, as markup. */
+function shown(): { pack: string; skills: string } {
   return {
     pack: win('inventory').body.innerHTML,
     skills: win('skills').body.innerHTML,
-    belt: uiRoot.querySelector('.belt-bar')?.outerHTML ?? '',
   };
 }
 
-/** What they show drawn afresh now, at once, as each did on every word before: the pack's search, the book opening, the belt. */
-function afresh(): { pack: string; skills: string; belt: string } {
+/** What they show drawn afresh now, at once, as each did on every word before: the pack's search, the book opening. */
+function afresh(): { pack: string; skills: string } {
   const search = win('inventory').body.querySelector<HTMLInputElement>('.panel-search')!;
   search.dispatchEvent(new Event('input'));
   win('skills').onOpen?.();
-  ui.hud.drawBelt();
   return shown();
 }
 
@@ -106,7 +104,6 @@ export interface Driven {
   frame: () => void;
   packWords: (words: number) => void;
   rise: (ids: string[]) => void;
-  pin: (loop: number) => void;
   open: (id: string) => void;
   close: (id: string) => void;
   drawn: () => number;
@@ -117,7 +114,6 @@ export interface Driven {
 }
 (window as unknown as { framebatch: Driven }).framebatch = {
   frame, packWords, rise,
-  pin: (loop) => game.pinToBelt(loop, { action: 'dig' }),
   open: (id) => win(id).open(),
   close: (id) => win(id).close(),
   drawn: () => drawn,

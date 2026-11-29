@@ -394,8 +394,8 @@ check('nothing in the hands', isl('WORN') === 'head,jewel', isl('WORN'));
 check('in the browser\'s words', isl('SAID') === ASKED, isl('SAID'));
 check('and the body on the shore it came in on', isl('SHORE') === '32.5,32.5', isl('SHORE'));
 check('its owner is shown what is in it, whose it is and how long it has, with no timestamp of the island\'s',
-  isl('HERS') === 'true,6,Anna,true,false,10', isl('HERS'));
-check('and from out of reach, how much is in it', isl('FAR') === '0,10', isl('FAR'));
+  isl('HERS') === 'true,5,Anna,true,false,9', isl('HERS'));
+check('and from out of reach, how much is in it', isl('FAR') === '0,9', isl('FAR'));
 check('and every grave of hers, however far off', isl('LISTED').split('|')[0] === isl('LISTED').split('|')[1], isl('LISTED'));
 check('anybody else is shown a grave they cannot open, whose it is, not what or how much is in it, and none of theirs',
   isl('HIS') === 'false,0,Anna,untold|0', isl('HIS'));

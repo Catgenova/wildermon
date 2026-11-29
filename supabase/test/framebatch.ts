@@ -1,20 +1,19 @@
 /**
- * The pack, the skill book and the belt drawn once a frame, and not while they are shut; what they show unchanged.
+ * The pack and the skill book drawn once a frame, and not while they are shut; what they show unchanged.
  *
  * The island tells the pack a row at a time (`Island.packRow`) and the skill book a word for each skill that rose and
- * one more (`island.hooks.mine`). Each word drew the whole Inventory list again, and the belt, and the whole Skills
+ * one more (`island.hooks.mine`). Each word drew the whole Inventory list again, and the whole Skills
  * window, shut or open, while nobody could see anything but the last. They ask `nextFrame` now (src/ui/repaint.ts),
  * which `UI.update` draws once each at the next frame. Drawn in Chromium (`framebatch-page.ts`), it asks:
  *
  *   * a dozen words on the pack in one breath draw the Inventory list once, at the next frame, and not before;
- *   * and what the window, the belt and the book show then is what each shows drawn afresh at once, markup for markup;
+ *   * and what the window and the book show then is what each shows drawn afresh at once, markup for markup;
  *   * with the window shut, words on the pack draw nothing, frame after frame; opened, it is drawn once, and shows
  *     what it shows drawn afresh;
  *   * with the Skills window open, three skills rising show their numbers as the book has them at the next frame,
  *     each row flashing, and the window is as drawn afresh;
  *   * with it shut, the numbers stand while skills rise; opened, they are the book's, the risen rows flash, and the
  *     window is as drawn afresh;
- *   * loops hung on the belt in one breath show at the next frame as the belt drawn afresh;
  *   * and the page throws nothing.
  *
  * Needs a Chromium as `hoverkeep.ts` does; without one it says so and passes, unless `FRAMEBATCH_STRICT` is set, as
@@ -123,12 +122,6 @@ try {
     d.frame();
     now = d.shown();
     out.openSkillsDiffer = same(now, d.afresh());
-
-    // Loops on the belt.
-    for (let i = 0; i < 3; i++) d.pin(i);
-    d.frame();
-    now = d.shown();
-    out.beltDiffer = same(now, d.afresh());
     return out;
   });
 
@@ -136,11 +129,11 @@ try {
     packBefore: number; packOnce: number; packDiffer: string[]; shutDrawn: number; openDrawn: number; openDiffer: string[];
     risenBefore: Array<{ row: string; book: string; flash: boolean }>; risenOpen: Array<{ row: string; book: string; flash: boolean }>;
     skillsDiffer: string[]; shutStood: { stood: string; row: string }; openSkill: { row: string; book: string; flash: boolean };
-    openSkillsDiffer: string[]; beltDiffer: string[];
+    openSkillsDiffer: string[];
   };
   check('a dozen words on the pack draw nothing before the next frame', r.packBefore === 0, `${r.packBefore} drawn`);
   check('and the Inventory list once at it', r.packOnce === 1, `${r.packOnce} drawn`);
-  check('then the pack, the book and the belt show what each shows drawn afresh', r.packDiffer.length === 0, r.packDiffer.join(', '));
+  check('then the pack and the book show what each shows drawn afresh', r.packDiffer.length === 0, r.packDiffer.join(', '));
   check('with the window shut, words on the pack over five frames draw nothing', r.shutDrawn === 0, `${r.shutDrawn} drawn`);
   check('opened, the list is drawn once', r.openDrawn === 1, `${r.openDrawn} drawn`);
   check('and shows what it shows drawn afresh', r.openDiffer.length === 0, r.openDiffer.join(', '));
@@ -152,7 +145,6 @@ try {
   check('with the Skills window shut, a skill\'s number stands while it rises', r.shutStood.stood === r.shutStood.row, `${r.shutStood.stood} then ${r.shutStood.row}`);
   check('opened, it is the book\'s, and its row flashes', r.openSkill.row === r.openSkill.book && r.openSkill.flash, JSON.stringify(r.openSkill));
   check('and the window is as drawn afresh', r.openSkillsDiffer.length === 0, r.openSkillsDiffer.join(', '));
-  check('loops hung on the belt in one breath show as the belt drawn afresh', r.beltDiffer.length === 0, r.beltDiffer.join(', '));
   check('the page throws nothing', thrown.length === 0, thrown.join('; '));
 } finally {
   await browser.close();
@@ -163,4 +155,4 @@ if (bad.length) {
   console.error(`${bad.length} of ${ok.length + bad.length} are not what they should be`);
   process.exit(1);
 }
-console.log(`the pack, the book and the belt drawn once a frame — ${ok.length} of ${ok.length}`);
+console.log(`the pack and the book drawn once a frame — ${ok.length} of ${ok.length}`);
