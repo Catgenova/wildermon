@@ -535,6 +535,13 @@ export class SettingsPanel {
       () => game.settings.animations,
       (v) => (game.settings.animations = v),
     );
+    // Trees as stumps (`treeOrStump` in src/render/renderer.ts), the next frame.
+    add(
+      'Hide trees',
+      'Every tree drawn as its stump: no trunk, canopy or tree shade. Bushes and actions on trees unchanged.',
+      () => game.settings.hideTrees,
+      (v) => (game.settings.hideTrees = v),
+    );
     choose<number>(
       'Frame rate limit',
       `Max frames per second. No limit: one frame per screen refresh, even above ${FRAME_CAPS[1]} Hz (more cost, same look).`,

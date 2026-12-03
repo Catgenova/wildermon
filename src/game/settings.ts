@@ -137,6 +137,8 @@ export const SETTING_DEFAULTS = {
    * smoke, fire, wakes, cloth and the spells' lingering effects held still; Effects off.
    */
   animations: 'on' as Animations,
+  /** Every standing tree drawn as its species' stump, with no solid shade (`treeOrStump` in `src/render/renderer.ts`): for a slow machine. */
+  hideTrees: false,
   /** Under the frame rate, the milliseconds a frame spends drawing each layer (`Timings`). */
   timings: false,
   /** The crafting window's preview pane (`craftpreview.ts`): off, no pane and nothing drawn. */

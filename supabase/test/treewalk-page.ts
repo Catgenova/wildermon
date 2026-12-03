@@ -65,6 +65,8 @@ const SPEED = Number(params.get('speed') ?? 6);
 const ZOOM = Number(params.get('zoom') ?? 1);
 const SIZE = Number(params.get('size') ?? 256);
 const HOUR = Number(params.get('hour') ?? 13);
+/** Settings, Hide trees: every tree drawn as its stump. */
+const HIDE_TREES = params.get('hideTrees') === '1';
 
 document.getElementById('boot')?.remove();
 let canvasEl = document.getElementById('game') as HTMLCanvasElement | null;
@@ -162,6 +164,7 @@ try {
 
   const renderer = new Renderer(new FullscreenCanvas(canvasEl), game);
   game.settings.timings = true;
+  game.settings.hideTrees = HIDE_TREES;
   const cam = renderer.camera;
   cam.zoom = ZOOM;
   const at = (x: number, y: number): void => {

@@ -4932,9 +4932,9 @@ export class Renderer {
           if (stoneMem && !aloft) this.takeStone(stoneMem, x, y, V);
           if (!stoneMem && (t === TileType.Tree || t === TileType.Bush || t === TileType.Stump)) {
             const data = world.viewData(x, y, false);
-            const spr = t === TileType.Tree ? treeSprite(treeSpecies(data), treeVariant(data), this.year.season, this.year.day, this.treeAt(treeSpecies(data), x, y)) : t === TileType.Bush ? bushSprite(bushSpecies(data), this.year.season, this.year.day, this.bushAt(bushSpecies(data), x, y)) : stumpSprite(treeSpecies(data), this.year.season, this.year.day, this.stumpAt(treeSpecies(data), x, y));
+            const [kind, spr] = this.treeOrStump(t, data, x, y);
             const avg = (c[0] + c[1] + c[2] + c[3]) / 4;
-            this.take(t === TileType.Tree ? 'tree' : t === TileType.Bush ? 'bush' : 'stump', x, y, baseX + (spr.solid || spr.centred ? solidX : 0), baseY + hh - avg * hs + (spr.solid || spr.centred ? solidY : 0), spr);
+            this.take(kind, x, y, baseX + (spr.solid || spr.centred ? solidX : 0), baseY + hh - avg * hs + (spr.solid || spr.centred ? solidY : 0), spr);
           }
           if (this.structs.nearAny(x, y)) this.drawStructures(x, y, V, d > playerDepth);
           if (!aloft && this.hingeTiles.has(x * 65536 + y)) this.walls.drawGateAt(x, y, V);
@@ -4952,9 +4952,9 @@ export class Renderer {
           && !this.still && lyingSprite(this.game.groundAt(x, y), x, y, this.solidAt(x, y), this.year.season, true, this.camera.rotation).solid === true;
         if (!stone && !logged && (t === TileType.Tree || t === TileType.Bush || t === TileType.Stump)) {
           const data = world.getData(x, y);
-          const spr = t === TileType.Tree ? treeSprite(treeSpecies(data), treeVariant(data), this.year.season, this.year.day, this.treeAt(treeSpecies(data), x, y)) : t === TileType.Bush ? bushSprite(bushSpecies(data), this.year.season, this.year.day, this.bushAt(bushSpecies(data), x, y)) : stumpSprite(treeSpecies(data), this.year.season, this.year.day, this.stumpAt(treeSpecies(data), x, y));
+          const [kind, spr] = this.treeOrStump(t, data, x, y);
           const avg = (c[0] + c[1] + c[2] + c[3]) / 4;
-          this.take(t === TileType.Tree ? 'tree' : t === TileType.Bush ? 'bush' : 'stump', x, y, baseX + (spr.solid || spr.centred ? solidX : 0), baseY + hh - avg * hs + (spr.solid || spr.centred ? solidY : 0), spr);
+          this.take(kind, x, y, baseX + (spr.solid || spr.centred ? solidX : 0), baseY + hh - avg * hs + (spr.solid || spr.centred ? solidY : 0), spr);
         }
         if (!cutHere && !aloft && this.game.ground.size && this.game.groundAt(x, y).length) {
           const avg = (this.game.buildings.pierTiles.size ? this.game.pierDeckAt(x, y) : null) ?? (c[0] + c[1] + c[2] + c[3]) / 4;
@@ -6664,6 +6664,18 @@ export class Renderer {
     ctx.restore();
   }
 
+  /**
+   * A tree, bush or stump tile's picture and kind. With Settings, Hide trees, a tree is drawn as its own
+   * species' stump, as a felled one is, and throws no solid shade (`solidScan`).
+   */
+  private treeOrStump(t: TileType, data: number, x: number, y: number): ['tree' | 'bush' | 'stump', Sprite] {
+    const season = this.year.season, day = this.year.day;
+    if (t === TileType.Bush) return ['bush', bushSprite(bushSpecies(data), season, day, this.bushAt(bushSpecies(data), x, y))];
+    const species = treeSpecies(data);
+    if (t === TileType.Tree && !this.game.settings.hideTrees) return ['tree', treeSprite(species, treeVariant(data), season, day, this.treeAt(species, x, y))];
+    return ['stump', stumpSprite(species, season, day, this.stumpAt(species, x, y))];
+  }
+
   /** How far out a tree bench on a tile is built, round the trunk of the tree on it (`benchRound`): its own, with no tree drawn as a solid there. */
   private benchRoundAt(x: number, y: number): number | undefined {
     const world = this.game.world;
@@ -8011,7 +8023,9 @@ export class Renderer {
     const qW = W / zoom / 4, halfH = H / zoom / 2;
     const wx0 = Math.floor((cam.cx - 4 * qW) / qW) * qW, wy0 = Math.floor((cam.cy - 2 * halfH) / halfH) * halfH;
     const wIso = 9 * qW;
-    const scanKey = `${cam.rotation}|${wx0}|${wy0}|${this.solidRev}`;
+    // Hidden trees (Settings, Hide trees) throw no shade.
+    const hideTrees = this.game.settings.hideTrees;
+    const scanKey = `${cam.rotation}|${wx0}|${wy0}|${this.solidRev}|${hideTrees}`;
     if (scanKey !== this.solidScan.key) {
       const trees: typeof this.solidScan.trees = [];
       // Room for the longest shade, thrown in from trees beyond the window.
@@ -8029,7 +8043,7 @@ export class Renderer {
           const x = V.x[0] + V.x[1] * d + V.x[2] * e, y = V.y[0] + V.y[1] * d + V.y[2] * e;
           if (!world.inBounds(x, y)) continue;
           const tile = world.getTile(x, y);
-          if (tile !== TileType.Tree && tile !== TileType.Bush) continue;
+          if (tile !== TileType.Bush && (tile !== TileType.Tree || hideTrees)) continue;
           const data = world.getData(x, y);
           const bush = tile === TileType.Bush;
           const species = bush ? bushSpecies(data) : treeSpecies(data);

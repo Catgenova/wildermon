@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // Trees drawn as their stumps (`settings.hideTrees`, `treeOrStump` in src/render/renderer.ts).
+  {
+    n: 747,
+    day: '2026-12-03',
+    lines: () => [
+      'New: Settings, Performance, Hide trees (off by default): every tree drawn as its stump; no trunk, canopy or tree shade. Bushes unchanged.',
+    ],
+  },
   // Your own plate over your own head (`settings.ownName`, src/render/renderer.ts).
   {
     n: 746,
