@@ -4495,6 +4495,8 @@ export class Game {
    * one, so it keeps its own.
    */
   saidAloud: { text: string; at: number } | null = null;
+  /** Your own account's uid on the island, for your own trade and class icons (`badges`); null until signed in. */
+  selfUid: string | null = null;
   /**
    * What spells are lighting this frame (a Kindler's bolt in flight, a
    * blessing on the ground), set by the renderer each frame (`SpellStage`)

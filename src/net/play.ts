@@ -724,6 +724,7 @@ export async function startIsland(params: URLSearchParams, tell: Telling, pick?:
   // Everybody's trade and class, off the island's rows: those ashore with the roster, anybody else as they are wanted.
   island.hooks.badges = (rows) => game.badges.saw(rows);
   game.badges.ask = (uids) => island.badgeRows(uids);
+  game.selfUid = island.uid;
 
   /*
    * Talking, which the island keeps for everybody.

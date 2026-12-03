@@ -7230,10 +7230,25 @@ export class Renderer {
           figBox,
         );
         if (ent.clip) ctx.restore();
-        // What this body last said, over its own head. No name drawn under it,
-        // so the bubble sits where a peer's name would be.
+        // What this body last said, over its own head: where a peer's name
+        // would be, or over your own plate when Settings, Own nameplate, is on.
         const mine = this.game.saidAloud;
-        if (mine) this.words(ctx, ent.sway, ex, ey - (ent.lift ?? 0) - FIGURE_TOP * zoom, (x, y) => this.speechBubble(ctx, zoom, x, y, mine.text, mine.at));
+        if (this.game.settings.ownName) {
+          const [nx, ny] = swayedAt(ent.sway, ex, ey - (ent.lift ?? 0) - FIGURE_TOP * zoom);
+          const uid = this.game.selfUid ?? undefined;
+          this.game.badges.want(uid);
+          this.names.add({
+            text: player.name,
+            // As a peer's: what you are at while at it, and otherwise the title you wear.
+            note: (this.game.action?.state === 'performing' ? this.game.action.def.verb : undefined) ?? this.game.titleName() ?? undefined,
+            ink: 'player',
+            icons: badgeIds(this.game.badges.get(uid), this.game.settings.nameIcons),
+            x: nx,
+            head: ny,
+            z: swayedAt(ent.sway, ex, ey)[1],
+            over: mine ? (x, top) => this.speechBubble(ctx, zoom, x, top - 6 * zoom, mine.text, mine.at) : undefined,
+          });
+        } else if (mine) this.words(ctx, ent.sway, ex, ey - (ent.lift ?? 0) - FIGURE_TOP * zoom, (x, y) => this.speechBubble(ctx, zoom, x, y, mine.text, mine.at));
         continue;
       }
       if (ent.kind === 'peer' && ent.peer) {

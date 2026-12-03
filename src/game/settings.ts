@@ -217,6 +217,8 @@ export const SETTING_DEFAULTS = {
   presenceBanner: true,
   /** Trade and class icons before players' names: chat, over their heads, Social (`src/game/badges.ts`). */
   nameIcons: true,
+  /** Your own name over your own head, on a plate as everybody else's, with the title you wear over it (`src/render/renderer.ts`). */
+  ownName: false,
 };
 
 /** The action effects' settings, most first: All, Fewer and Off. */

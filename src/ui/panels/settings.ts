@@ -464,6 +464,13 @@ export class SettingsPanel {
         game.events.emit('badges', null);
       },
     );
+    // Your own plate, drawn the next frame (`src/render/renderer.ts`).
+    add(
+      'Own nameplate',
+      'Own name over own head, with name icons. Over it: worn title; action while working.',
+      () => game.settings.ownName,
+      (v) => (game.settings.ownName = v),
+    );
     // Less motion, which the stylesheet and the canvas both read (`src/engine/motion.ts`).
     choose<Motion>(
       'Motion',

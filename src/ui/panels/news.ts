@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // Your own plate over your own head (`settings.ownName`, src/render/renderer.ts).
+  {
+    n: 746,
+    day: '2026-12-03',
+    lines: () => [
+      'New: Settings, Own nameplate (off by default): own name over own head, with name icons. Over it: worn title; action while working.',
+    ],
+  },
   // The Guiding Light's Chiptail step taken out (src/game/path.ts; 20261203122010_no_chiptail_step.sql).
   {
     n: 745,
