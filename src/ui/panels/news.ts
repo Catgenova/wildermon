@@ -451,6 +451,15 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // The Guiding Light's Chiptail step taken out (src/game/path.ts; 20261203122010_no_chiptail_step.sql).
+  {
+    n: 745,
+    day: '2026-12-03',
+    lines: () => [
+      `Removed: Guiding Light step: Track, tame, assign ${SPECIES.quarra.name}. Steps: ${PATH_STEPS.length}; each after it one earlier.`,
+      `Changed: a new body's field guide starts without the ${SPECIES.quarra.name} seen; Guiding Light on notes ${PATH_KINDS.length} kinds.`,
+    ],
+  },
   // The toolbelt gone (migration `_no_more_toolbelt`).
   {
     n: 744,

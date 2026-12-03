@@ -4,4 +4,4 @@ CREATE OR REPLACE FUNCTION public.thepath_steps()
  RETURNS text[]
  LANGUAGE sql
  IMMUTABLE
-AS $function$ select array['cheese', 'forage', 'track', 'tame', 'around', 'tree', 'shafts', 'fish', 'cook', 'walk', 'site', 'found', 'assign', 'crate', 'campfire', 'up2', 'clay', 'chiptail', 'bricks', 'mortar', 'smelter', 'up3', 'prospect', 'ironemole', 'lumps', 'anvil', 'up4', 'snailglow', 'pack', 'plan', 'walls', 'workers', 'up5', 'chestkit']::text[] $function$
+AS $function$ select array['cheese', 'forage', 'track', 'tame', 'around', 'tree', 'shafts', 'fish', 'cook', 'walk', 'site', 'found', 'assign', 'crate', 'campfire', 'up2', 'clay', 'bricks', 'mortar', 'smelter', 'up3', 'prospect', 'ironemole', 'lumps', 'anvil', 'up4', 'snailglow', 'pack', 'plan', 'walls', 'workers', 'up5', 'chestkit']::text[] $function$

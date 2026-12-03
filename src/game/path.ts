@@ -67,8 +67,8 @@ export const PATH_BUILD = 1;
 export const PATH_SKILLED = 5;
 /** The chance a supply is sized for: enough offerings that the kind is tamed at least this often. */
 export const PATH_SURE = 0.9;
-/** The ten kinds turning the Path on notes in the field guide (`guide_noted`): Track takes them as if seen. */
-export const PATH_KINDS = ['bevere', 'quarra', 'mola', 'embra', 'magga', 'rabba', 'wadd', 'holla', 'noot', 'crawler'] as const;
+/** The kinds turning the Path on notes in the field guide (`guide_noted`): Track takes them as if seen. */
+export const PATH_KINDS = ['bevere', 'mola', 'embra', 'magga', 'rabba', 'wadd', 'holla', 'noot', 'crawler'] as const;
 
 /**
  * What a suggested site asks of the ground round it (`rpc_thepath_sites`): at least `trees` trees within `treeReach`
@@ -380,10 +380,15 @@ const fishHeld = (g: Game): string => FISH.find((f) => g.inventory.count(f.id) >
 /** A kind of the Path that eats something, with its step: "Snailglow (step 28)". */
 const eatenBy = (item: string): string[] =>
   PATH_TAMES.filter(([, sp]) => kind(sp).diet.includes(item)).map(([step, sp]) => `${kind(sp).name} (${stepOf(step)})`);
+/** "Bait for: Snailglow (step 27)", or nothing where no kind the Path tames eats it. */
+const baitFor = (item: string): string[] => {
+  const by = eatenBy(item);
+  return by.length ? [`Bait for: ${listed(by)}`] : [];
+};
 
 const tameLine = (g: Game, step: string, sp: string, verb = 'Tame'): string =>
   `${verb} ${kind(sp).name} · ${baitSays(g, step, kind(sp))} · Taming ${kind(sp).tameLevel}`;
-/** "Assign Chiptail (2/2)": the kind, and the workers the level holds. */
+/** "Assign Ironemole (3/3)": the kind, and the workers the level holds. */
 const assignLine = (g: Game, step: string, sp: string, level: number, verb: string): string =>
   `${verb} ${kind(sp).name} (${deedWorkersAt(level)}/${deedWorkersAt(level)}) · ${baitSays(g, step, kind(sp))} · Taming ${kind(sp).tameLevel}`;
 const upgradeLine = (level: number): string =>
@@ -487,7 +492,7 @@ export const PATH_STEPS: readonly PathStep[] = [
       part(jobSays(g, 'the campfire', 'light_campfire'), tally(g, 'fire') > 0),
       part(craftSays(g, `cook_${fishHeld(g)}`), tally(g, 'made:cooked_fish') > 0),
     ],
-    why: () => [`${itemDef('cooked_fish').name}: food bar +${percent(foodFill('cooked_fish', KIT_QL))}`, `Bait for: ${listed(eatenBy('cooked_fish'))}`],
+    why: () => [`${itemDef('cooked_fish').name}: food bar +${percent(foodFill('cooked_fish', KIT_QL))}`, ...baitFor('cooked_fish')],
     show: { job: 'cook_perch' },
     label: () => `Campfire (${FIRE_COST} ${name('shaft')}s), light it; cook the fish → ${name('cooked_fish')}`,
     met: (g) => tally(g, 'fire') > 0 && tally(g, 'made:cooked_fish') > 0,
@@ -597,21 +602,11 @@ export const PATH_STEPS: readonly PathStep[] = [
     seek: (g) => tileOf(g, 'Clay', TileType.Clay),
     why: () => [
       `${itemDef('clay').name} ×${goesFor('make_mortar', SMELTER_MORTAR()) * billOf('make_mortar', 'clay')} for mortar (${stepOf('mortar')})`,
-      `Bait for: ${listed(eatenBy('clay'))}`,
+      ...baitFor('clay'),
     ],
     show: { job: 'dig' },
     label: () => `Dig ${name('clay')} ×${PATH_CLAY}: ${name('shovel')}, clay tile`,
     met: (g) => did(g, 'clay') >= PATH_CLAY || g.inventory.count('clay') >= PATH_CLAY,
-  },
-  {
-    id: 'chiptail', phase: 'two', tame: 'quarra', skills: ['taming'],
-    how: (g) => tameHow(g, 'quarra', { track: true, assign: levelOf('chiptail') }),
-    find: () => tameFind('quarra'),
-    bring: (g) => tameBring(g, 'chiptail', 'quarra'),
-    why: () => [workSays('quarra', `${itemDef('rock_shards').name} ×${brickShards()} for stone bricks (${stepOf('bricks')})`)],
-    show: { job: 'tame', kind: 'quarra' },
-    label: (g) => assignLine(g, 'chiptail', 'quarra', 2, 'Track, tame, assign'),
-    met: (g) => working(g, 'quarra'),
   },
   // E. Level 3.
   {

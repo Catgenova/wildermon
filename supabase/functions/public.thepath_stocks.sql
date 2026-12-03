@@ -4,4 +4,4 @@ CREATE OR REPLACE FUNCTION public.thepath_stocks()
  RETURNS TABLE(id text, species text, beside text)
  LANGUAGE sql
  IMMUTABLE
-AS $function$ select * from (values ('track', 'bevere', 'track'), ('tame', 'bevere', 'tame'), ('chiptail', 'quarra', 'chiptail'), ('ironemole', 'mola', 'ironemole'), ('snailglow', 'embra', 'snailglow'), ('chestkit', 'magga', 'chestkit'), ('snufflet', 'rabba', 'forage'), ('finlet', 'wadd', 'fish'), ('puddlehop', 'holla', 'clay'), ('mudlet', 'noot', 'mortar'), ('sandpip', 'crawler', 'mortar')) v (id, species, beside) $function$
+AS $function$ select * from (values ('track', 'bevere', 'track'), ('tame', 'bevere', 'tame'), ('ironemole', 'mola', 'ironemole'), ('snailglow', 'embra', 'snailglow'), ('chestkit', 'magga', 'chestkit'), ('snufflet', 'rabba', 'forage'), ('finlet', 'wadd', 'fish'), ('puddlehop', 'holla', 'clay'), ('mudlet', 'noot', 'mortar'), ('sandpip', 'crawler', 'mortar')) v (id, species, beside) $function$

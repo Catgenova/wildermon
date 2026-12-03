@@ -4,4 +4,4 @@ CREATE OR REPLACE FUNCTION public.thepath_kinds()
  RETURNS text[]
  LANGUAGE sql
  IMMUTABLE
-AS $function$ select array['bevere', 'quarra', 'mola', 'embra', 'magga', 'rabba', 'wadd', 'holla', 'noot', 'crawler']::text[] $function$
+AS $function$ select array['bevere', 'mola', 'embra', 'magga', 'rabba', 'wadd', 'holla', 'noot', 'crawler']::text[] $function$

@@ -4,4 +4,4 @@ CREATE OR REPLACE FUNCTION public.thepath_tames()
  RETURNS TABLE(step text, species text)
  LANGUAGE sql
  IMMUTABLE
-AS $function$ select * from (values ('tame', 'bevere'), ('chiptail', 'quarra'), ('ironemole', 'mola'), ('snailglow', 'embra'), ('chestkit', 'magga')) v (step, species) $function$
+AS $function$ select * from (values ('tame', 'bevere'), ('ironemole', 'mola'), ('snailglow', 'embra'), ('chestkit', 'magga')) v (step, species) $function$

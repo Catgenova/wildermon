@@ -16,13 +16,13 @@
  *     in the same line and arrow on both sides, at two bands;
  *   * that a new body comes ashore with a wild one within `WILD_NEAR` tiles, an ordinary one on ground it lives on,
  *     and a second body coming ashore beside it puts down no other;
- *   * that reaching a Guiding Light tame step (the chiptail's, by its tick kept through the beat) puts a wild quarra
- *     within `WILD_NEAR` of you on rock and marks it seen, once: reached again with none left near, nothing; a taming
+ *   * that reaching a Guiding Light tame step (the ironemole's, by the prospecting's tick kept through the beat) puts a
+ *     wild mola within `WILD_NEAR` of you on ground it lives on and marks it seen, once: reached again with none left near, nothing; a taming
  *     detour whose kind is tamed already puts nothing; and the swimmer's (the wadd, `finlet`) lands on ground beside
  *     water, which is where it lives (no kind the Path tames is one of the deep water);
  *   * that reaching the step hands out `PATH_CRATES` issued wildermon crate to a body with none ("enough wildermon
  *     crates to capture the required mons": one follows, so a second is refused without one), once a step; and that
- *     with it the quarra put down is captured on the island, into the crate.
+ *     with it the mola put down is captured on the island, into the crate.
  *
  * Runs against the database the suite leaves behind, in one transaction that is rolled back.
  */
@@ -93,6 +93,8 @@ begin
   perform land_set_height(w, x, y, 20) from generate_series(0, 64) x, generate_series(0, 64) y;
   perform land_set_height(w, x, y, -50) from generate_series(27, 30) x, generate_series(18, 21) y;
   perform land_set_tile(w, x, y, tile_id('Rock')) from generate_series(11, 15) x, generate_series(17, 23) y;
+  -- An iron vein through all of it, where a mola lives (species_def.on_ore), for the ironemole's step.
+  perform land_set_rock(w, x, y, (select id from rock_def where name = 'Iron vein')) from generate_series(11, 15) x, generate_series(17, 23) y;
   insert into said values ('START', array_to_string(guide_start(), ','));
   insert into said values ('NEAR_FN', wild_near()::text);
   insert into said values ('ASHORE', array_to_string(ashore_kinds(), ','));
@@ -162,43 +164,43 @@ ${GOES.map((g) => `
   perform set_config('search_path', '"$user", public', true);
   delete from creature where world_id = w and species = '${KIND}';
 
-  -- The Guiding Light: a body at the spawn, on, with every step before the clay's ticked and the clay's met.
+  -- The Guiding Light: a body at the spawn, on, with every step before the prospecting's ticked and the prospecting's met.
   perform set_config('request.jwt.claims', json_build_object('sub', '${LIGHT}')::text, true);
   perform rpc_join(w, 'Lightfoot');
   delete from creature where world_id = w and species = '${KIND}';
-  update player set body_at = now(), x = 20.5, y = 20.5, thepath = '{"on": true, "did": {"clay": 1}}'::jsonb,
-         ticked = '${ticksBefore('clay')}'::jsonb
+  update player set body_at = now(), x = 20.5, y = 20.5, thepath = '{"on": true, "did": {"prospect": 1}}'::jsonb,
+         ticked = '${ticksBefore('prospect')}'::jsonb
    where world_id = w and uid = '${LIGHT}';
-  delete from creature where world_id = w and species = 'quarra';
+  delete from creature where world_id = w and species = 'mola';
   -- One follows already: a second is tamed only into an empty crate, and there is none in the pack.
   perform creature_spawn(w, 'woola', 20.5, 21.5, 'active', now() - interval '60 days', '${LIGHT}');
   insert into said values ('ROOM_BEFORE', coalesce(tame_room_refusal(w, '${LIGHT}'), '-') || '|' || ${CR});
   select coalesce(max(n), 0) into v_n from event where world_id = w and uid = '${LIGHT}';
-  -- The clay's tick kept through the beat: the chiptail's step is reached.
-  perform rpc_settle(null, w, null, false, '["path:clay"]'::jsonb);
-  insert into said values ('CHIP_TICKED', (select (ticked ? 'path:clay')::text from player where world_id = w and uid = '${LIGHT}'));
-  insert into said values ('CHIP_NEAR', ${NEAR(LIGHT, 'quarra')});
-  insert into said values ('CHIP_SEEN', (select count(*)::text from guide where world_id = w and uid = '${LIGHT}' and species = 'quarra' and not tamed));
-  insert into said values ('CHIP_STOCKED', coalesce((select thepath->'stocked'->>'chiptail' from player where world_id = w and uid = '${LIGHT}'), '-'));
+  -- The prospecting's tick kept through the beat: the ironemole's step is reached.
+  perform rpc_settle(null, w, null, false, '["path:prospect"]'::jsonb);
+  insert into said values ('CHIP_TICKED', (select (ticked ? 'path:prospect')::text from player where world_id = w and uid = '${LIGHT}'));
+  insert into said values ('CHIP_NEAR', ${NEAR(LIGHT, 'mola')});
+  insert into said values ('CHIP_SEEN', (select count(*)::text from guide where world_id = w and uid = '${LIGHT}' and species = 'mola' and not tamed));
+  insert into said values ('CHIP_STOCKED', coalesce((select thepath->'stocked'->>'ironemole' from player where world_id = w and uid = '${LIGHT}'), '-'));
   insert into said values ('CHIP_SAID', coalesce((select string_agg(text, ' / ' order by n) from event where world_id = w and uid = '${LIGHT}' and n > v_n
     and text like 'Guiding Light:%' and text not like '% done. Reward: %'), '-'));
   insert into said values ('CRATES', ${CR} || '|' || (select string_agg(i.issued || ':' || coalesce(i.creature::text, '-'), ',') from item i
     where i.world_id = w and i.holder = 'player' and i.holder_uid = '${LIGHT}' and i.def = '${PATH_CRATE}')
-    || '|' || coalesce((select (thepath->'crates'->>'chiptail') = (select max(i.id)::text from item i where i.world_id = w and i.holder_uid = '${LIGHT}'
+    || '|' || coalesce((select (thepath->'crates'->>'ironemole') = (select max(i.id)::text from item i where i.world_id = w and i.holder_uid = '${LIGHT}'
          and i.def = '${PATH_CRATE}') from player where world_id = w and uid = '${LIGHT}')::text, '-'));
   insert into said values ('ROOM_AFTER', coalesce(tame_room_refusal(w, '${LIGHT}'), '-'));
-  -- Captured with it: beside the quarra put down, its favourite offered.
-  select c.id, c.to_x, c.to_y into v_q, v_qx, v_qy from creature c where c.world_id = w and c.species = 'quarra' and c.mode = 'wild' order by c.id limit 1;
+  -- Captured with it: beside the ironemole put down, its favourite offered.
+  select c.id, c.to_x, c.to_y into v_q, v_qx, v_qy from creature c where c.world_id = w and c.species = 'mola' and c.mode = 'wild' order by c.id limit 1;
   update player set x = v_qx, y = v_qy where world_id = w and uid = '${LIGHT}';
-  insert into item (world_id, holder, holder_uid, def, ql, count) select w, 'player', '${LIGHT}', d.favourite, 20, 3 from species_def d where d.id = 'quarra';
+  insert into item (world_id, holder, holder_uid, def, ql, count) select w, 'player', '${LIGHT}', d.favourite, 20, 3 from species_def d where d.id = 'mola';
   perform perform_creature(w, '${LIGHT}', 'tame', jsonb_build_object('kind', 'creature', 'id', v_q));
   insert into said values ('CAPTURE', coalesce((select c.mode || '|' || (c.keeper = '${LIGHT}') from creature c where c.world_id = w and c.id = v_q), 'gone')
     || '|' || (select count(*) from item i where i.world_id = w and i.holder_uid = '${LIGHT}' and i.def = '${PATH_CRATE}' and i.creature = v_q));
   update player set x = 20.5, y = 20.5 where world_id = w and uid = '${LIGHT}';
   -- Reached again, none wild left near: skipped and taken back, through the doors.
-  perform rpc_thepath_skip(w, 'chiptail', true);
-  perform rpc_thepath_skip(w, 'chiptail', false);
-  insert into said values ('CHIP_AGAIN', (select count(*)::text from creature where world_id = w and species = 'quarra' and mode = 'wild')
+  perform rpc_thepath_skip(w, 'ironemole', true);
+  perform rpc_thepath_skip(w, 'ironemole', false);
+  insert into said values ('CHIP_AGAIN', (select count(*)::text from creature where world_id = w and species = 'mola' and mode = 'wild')
     || '|' || ${CR});
   insert into said values ('CHIP_KEPT', (select (thepath->'stocked')::text || '|' || (thepath->'skip')::text from player where world_id = w and uid = '${LIGHT}'));
   -- A taming detour whose kind is tamed already: the forage step's (the rabba's), nothing.
@@ -325,20 +327,20 @@ check(`the reach and the steps that put one are the same on both sides: ${WILD_N
 }
 {
   const chip = rows('CHIP_NEAR');
-  check('reaching the chiptail\'s step, by the clay\'s tick kept through the beat, puts one wild quarra within reach, ordinary, on rock',
+  check('reaching the ironemole\'s step, by the prospecting\'s tick kept through the beat, puts one wild mola within reach, ordinary, on ground it lives on',
     said('CHIP_TICKED') === 'true' && chip.length === 1 && chip[0][1] === '-' && chip[0][2] === '0' && Number(chip[0][3]) <= WILD_NEAR
-      && chip[0][4] === 'true' && chip[0][6] === 'true', said('CHIP_NEAR'));
-  check('and marks the quarra seen in the field guide, so Track takes it', said('CHIP_SEEN') === '1', said('CHIP_SEEN'));
+      && chip[0][4] === 'true', said('CHIP_NEAR'));
+  check('and marks the mola seen in the field guide, so Track takes it', said('CHIP_SEEN') === '1', said('CHIP_SEEN'));
   check('and keeps which one, under the step', said('CHIP_STOCKED') === chip[0]?.[0], said('CHIP_STOCKED'));
-  check(`and says so: "Guiding Light: wild ${SPECIES.quarra.name}, n tiles. Track: Field guide."`,
-    new RegExp(`^Guiding Light: wild ${SPECIES.quarra.name}, \\d+ tiles\\. Track: Field guide\\.$`).test(said('CHIP_SAID')), said('CHIP_SAID'));
+  check(`and says so: "Guiding Light: wild ${SPECIES.mola.name}, n tiles. Track: Field guide."`,
+    new RegExp(`^Guiding Light: wild ${SPECIES.mola.name}, \\d+ tiles\\. Track: Field guide\\.$`).test(said('CHIP_SAID')), said('CHIP_SAID'));
   check('with one following and no crate, a second is refused for want of a wildermon crate',
     said('ROOM_BEFORE').endsWith('Need an empty wildermon crate.|0'), said('ROOM_BEFORE'));
   check(`reaching the step hands out ${PATH_CRATES} issued wildermon crate, empty, kept under the step, and the refusal goes`,
     said('CRATES') === `${PATH_CRATES}|true:-|true` && said('ROOM_AFTER') === '-', `${said('CRATES')} · ${said('ROOM_AFTER')}`);
-  check('with it the quarra put down is captured on the island: tamed, yours, in the crate', said('CAPTURE') === 'stored|true|1', said('CAPTURE'));
+  check('with it the mola put down is captured on the island: tamed, yours, in the crate', said('CAPTURE') === 'stored|true|1', said('CAPTURE'));
   check('reached again, skipped and taken back with none wild left near, it puts down no other and hands out no other crate: once a step',
-    said('CHIP_AGAIN') === `0|${PATH_CRATES}` && said('CHIP_KEPT').startsWith(`{"chiptail": ${chip[0]?.[0]}}|[]`), `${said('CHIP_AGAIN')} · ${said('CHIP_KEPT')}`);
+    said('CHIP_AGAIN') === `0|${PATH_CRATES}` && said('CHIP_KEPT').startsWith(`{"ironemole": ${chip[0]?.[0]}}|[]`), `${said('CHIP_AGAIN')} · ${said('CHIP_KEPT')}`);
 }
 check('a taming detour whose kind is tamed already puts nothing down', said('MET_NONE') === '0|-', said('MET_NONE'));
 {

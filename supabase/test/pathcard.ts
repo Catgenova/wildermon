@@ -136,7 +136,9 @@ import { listedOr } from '../../src/game/words';
   check(`its why: the logs the walls take, ${logs}, and the walls' step`, why('tame').includes(`×${logs} for log walls (${step('walls')})`), why('tame'));
   const brick = RECIPE_BY_ID.get('make_stone_brick')!;
   const shards = Math.ceil(SMELTER_BRICKS() / (brick.count ?? 1)) * (brick.inputs[0].count ?? 1);
-  check(`the Chiptail's: the shards the smelter's bricks take, ${shards}`, why('chiptail').includes(`×${shards} for stone bricks (${step('bricks')})`), why('chiptail'));
+  check(`the bricks' Steps: the shards the smelter's bricks take, ${shards}, mined by hand`,
+    how('bricks').includes(`${itemDef('rock_shards').name} ${g.inventory.count('rock_shards')}/${shards}`), how('bricks'));
+  check('a Why names bait only where a kind the Path tames eats it: none eats clay', !why('clay').includes('Bait for'), why('clay'));
   check(`the bricks' and the mortar's: the smelter's bill, ${SMELTER_BRICKS()} and ${SMELTER_MORTAR()}`,
     why('bricks').includes(`×${SMELTER_BRICKS()} (${step('smelter')})`) && why('mortar').includes(`×${SMELTER_MORTAR()} (${step('smelter')})`), `${why('bricks')} ${why('mortar')}`);
   check(`the smelter's: needed for level 3, and the anvil's lumps, ${ANVIL_LUMPS}`,

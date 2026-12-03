@@ -33,7 +33,6 @@ begin
     when 'campfire' then thepath_wants(p_world, p_uid, 2, 2)
     when 'up2' then coalesce(dd.level, 0) >= 2
     when 'clay' then thepath_did(p.thepath, 'clay') >= thepath_need('clay') or pack_count(p_world, p_uid, 'clay') >= thepath_need('clay')
-    when 'chiptail' then thepath_working(p_world, p_uid, 'quarra')
     when 'bricks' then coalesce((t->>'made:stone_brick')::int, 0) >= thepath_need('bricks')
                     or coalesce((t->>'made:smelter')::int, 0) > 0 or thepath_wants(p_world, p_uid, 3, 1)
     when 'mortar' then coalesce((t->>'made:mortar')::int, 0) >= thepath_need('mortar')
