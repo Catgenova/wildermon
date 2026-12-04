@@ -21,6 +21,9 @@ on:
       wall_gone_at:
         description: 'A tile as x,y: the walls on its four sides now and in each nightly backup, and the last day''s lines that removed or undid walls (blank skips it)'
         default: ''
+      rings_for:
+        description: 'A player by name: their jewellery skill now, and the ring goes on the anvil (and stones set in rings) to 99 by the island''s own gain (blank skips it)'
+        default: ''
       workers_of:
         description: 'A player by name: their settlement workers idle on stairs, their work a storey up and the way to it (blank skips it)'
         default: ''
@@ -670,6 +673,37 @@ jobs:
               raise exception 'THINK total % ms over % kept%', (select round(sum((e->>'ms')::numeric)) from jsonb_array_elements(res) e),
                 jsonb_array_length(res), v_out;
             end \$\$"
+
+      - name: Rings to jewellery 99
+        # The `rings_for` input: the player's jewellery now, what goes on its gains (`skill_mult`: knacks, worn jewels,
+        # trade), how many rings a go on the anvil makes (`count:ring`, a mould's `per`), and the goes to 99 walked one at
+        # a time through the island's own `early_gain(skill_gain_of(...))` at the mean roll (1): a ring casting beaten on
+        # the anvil (`smith_gain`) and a stone set in a ring (a recipe's 1). Every go taken as coming off. Selects only.
+        if: inputs.rings_for != ''
+        continue-on-error: true
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+          PROJECT_REF: ${{ vars.SUPABASE_PROJECT_REF || 'glebtboagnafcgwjjvfy' }}
+          WHO: ${{ inputs.rings_for }}
+        run: |
+          supabase link --project-ref "$PROJECT_REF"
+          ask() { echo "== $1"; supabase db query --linked "$2" || echo "::warning::could not read: $1"; }
+          who=${WHO//\'/\'\'}
+          me="select p.world_id as w, p.uid as u, p.name from player p where p.world_id::text like 'f3a88670%' and lower(p.name) = lower('$who')"
+          ask "$WHO: jewellery now" "with me as ($me) select me.name, skill_of(me.w, me.u, 'jewellery') as jewellery,
+                 skill_mult(me.w, me.u, 'jewellery') as gain_mult, pk(me.w, me.u, 'count:ring', (select per from mould_def where makes = 'ring')) as rings_a_go,
+                 smith_gain() as anvil_base, (select difficulty from mould_def where makes = 'ring') as ring_mould_difficulty,
+                 p.title, p.class_mul::text as class_mul
+            from me join player p on p.world_id = me.w and p.uid = me.u"
+          for job in "ring castings beaten on the anvil|smith_gain()" "stones set in rings|1"; do
+            ask "$WHO: ${job%|*}, goes to 99" "with recursive me as ($me),
+                 s as (select skill_of(me.w, me.u, 'jewellery') as v0, skill_mult(me.w, me.u, 'jewellery') as mult from me),
+                 walk(k, v) as (select 0, s.v0 from s
+                   union all select walk.k + 1, least(100, walk.v + early_gain(walk.v, skill_gain_of(walk.v, ${job#*|} * s.mult, 1)))
+                     from walk cross join s where walk.v < 99 and walk.k < 5000000)
+               select (select v0 from s) as from_skill, max(k) as goes, max(v) as reaches from walk"
+          done
 
       - name: The wild by birth and block, and what each awake player's reads cost
         # Asked: "look into the wild population jump. Identify as many high value reductions to ms and increases to fps
