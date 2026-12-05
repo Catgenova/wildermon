@@ -274,7 +274,7 @@ const byCode = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
   const asked: Record<string, number> = { onion: 1, carrot: 1, potato: 1, wemp: 1, cabbage: 5, wheat: 5, corn: 10, thyme: 10, cotton: 20, mint: 20, sage: 20, basil: 30, rosemary: 40 };
   check('the crops as asked: onion, carrot, potato and wemp (decided, batch G) 1; cabbage, wheat 5; corn, thyme 10; cotton, mint, sage 20; basil 30; rosemary 40',
     Object.entries(asked).every(([id, n]) => gateOf('crop', id)?.level === n && gateOf('crop', id)?.skill === 'farming') && Object.keys(CROP_GATE).length === 13);
-  check('a wagon at driving 30, a large cart open', gateOf('vehicle', 'wagon')?.level === 30 && gateOf('vehicle', 'wagon')?.skill === 'driving' && !gateOf('vehicle', 'large_cart'));
+  check('a wagon and a large cart open', !gateOf('vehicle', 'wagon') && !gateOf('vehicle', 'large_cart'));
   check(`every gate on the ladder (${GATE_LADDER.join(', ')})`, SKILL_GATES.every((g) => KEPT_OFF_LADDER.has(g.kind) || (GATE_LADDER as readonly number[]).includes(g.level)));
 }
 

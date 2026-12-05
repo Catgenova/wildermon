@@ -8106,7 +8106,6 @@ insert into skill_gate values ('hoard', 'worn', 'Worn map', 'digging', 1);
 insert into skill_gate values ('hoard', 'sound', 'Sound map', 'digging', 20);
 insert into skill_gate values ('hoard', 'fine', 'Fine map', 'digging', 40);
 insert into skill_gate values ('hoard', 'grand', 'Grand map', 'digging', 60);
-insert into skill_gate values ('vehicle', 'wagon', 'Wagon', 'driving', 30);
 insert into skill_gate values ('recipe', 'make_lanterns_grace_scroll', 'Lantern''s Grace scroll', 'enchanting', 1);
 insert into skill_gate values ('recipe', 'make_bountiful_scroll', 'Bountiful scroll', 'enchanting', 20);
 insert into skill_gate values ('recipe', 'make_bulwark_scroll', 'Bulwark scroll', 'enchanting', 20);

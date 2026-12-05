@@ -234,8 +234,11 @@ export const FISH_GATE: Readonly<Record<string, number>> = {
   bluefin: 70,
 };
 
-/** Taking the reins, by driving: the wagon. The small and large carts are open (a small cart teaches no driving). */
-export const VEHICLE_GATE: Readonly<Record<string, GateLevel>> = { wagon: 30 };
+/**
+ * Taking the reins, by driving. None for now: the wagon's driving 30 taken off, asked for ("Remove driving level
+ * requirement for wagon for now"). The small and large carts are open (a small cart teaches no driving).
+ */
+export const VEHICLE_GATE: Readonly<Record<string, GateLevel>> = {};
 
 /** Taking the helm or the oars, by sailing. Boarding as a passenger is open. */
 export const BOAT_GATE: Readonly<Record<string, GateLevel>> = { rowing_boat: 1, sailing_boat: 20, caravel: 50 };

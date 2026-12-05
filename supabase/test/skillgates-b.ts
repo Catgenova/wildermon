@@ -7,7 +7,7 @@
  * veins, but anything above the prospect gates just shows as unidentified metals". Asked of the island and the browser:
  *
  *   * every seam's, kind's and fish's level is the one it had: the table against the numbers the game held before;
- *   * a wagon at driving 29: refused at the reins in the same words on both sides; at 30, allowed; a large cart at
+ *   * a wagon at driving 0: allowed at the reins on both sides (its driving 30 taken off since); a large cart at
  *     driving 0, allowed; a passenger boards a caravel at sailing 1;
  *   * each boat at its sailing level: refused a step under it, allowed at it;
  *   * an iron vein at mining 2.3, a marble face at 12: refused in the one rule's words on both sides; at the level,
@@ -165,10 +165,8 @@ begin
     update creature set hitched_to = v_p, hunger = 1 where world_id = w and id = v_c;
   end loop;
   t := jsonb_build_object('kind', 'furniture', 'id', v_p);
-  perform pg_temp.skill(w, u, 'driving', 29);
-  insert into said values ('WAGON29', pg_temp.ask(w, u, 'board_vehicle', t));
-  perform pg_temp.skill(w, u, 'driving', 30);
-  insert into said values ('WAGON30', pg_temp.ask(w, u, 'board_vehicle', t));
+  perform pg_temp.skill(w, u, 'driving', 0);
+  insert into said values ('WAGON0', pg_temp.ask(w, u, 'board_vehicle', t));
   delete from creature where world_id = w and hitched_to = v_p;
   delete from placed where id = v_p;
   insert into placed (world_id, kind, sub, x, y, sx, sy, cx, cy, ql) values (w, 'furniture', 'large_cart', ${WX + 1}, ${WY}, 0, 0, ${centre('large_cart')[0]}, ${centre('large_cart')[1]}, 50)
@@ -345,8 +343,8 @@ const byCode = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
   check(`fish: every one of the ${FISH.length} at the fishing it had (${FISH.map((f) => `${f.name.toLowerCase()} ${f.level}`).join(', ')})`,
     !fish.length && FISH.length === Object.keys(OLD_FISH).length, fish.map((f) => f.id).join(', '));
   check('and the island\'s fish_def reads them', said('FISH_DEF') === Object.keys(OLD_FISH).sort().map((id) => `${id}:${OLD_FISH[id]}`).join(','), said('FISH_DEF'));
-  check('wagon at driving 30; no gate on either cart; rowing boat 1, sailing boat 20, caravel 50 by sailing',
-    gateOf('vehicle', 'wagon')?.level === 30 && gateOf('vehicle', 'wagon')?.skill === 'driving' && !gateOf('vehicle', 'large_cart') && !gateOf('vehicle', 'cart')
+  check('no gate on the wagon or either cart; rowing boat 1, sailing boat 20, caravel 50 by sailing',
+    !gateOf('vehicle', 'wagon') && !gateOf('vehicle', 'large_cart') && !gateOf('vehicle', 'cart')
       && ['rowing_boat:1', 'sailing_boat:20', 'caravel:50'].every((s) => { const [id, lv] = s.split(':'); return gateOf('boat', id)?.level === Number(lv) && gateOf('boat', id)?.skill === 'sailing'; }));
   check('quarried stone by mining: rock 1, sandstone 10, slate 20, marble 30',
     ['rock_shards:1', 'sandstone_shards:10', 'slate_shards:20', 'marble_shards:30'].every((s) => { const [id, lv] = s.split(':'); return gateOf('stone', id)?.level === Number(lv) && gateOf('stone', id)?.skill === 'mining'; }));
@@ -401,14 +399,9 @@ const ask = (g: Game, id: string, t: Target): string => ACTION_BY_ID.get(id)?.ch
   const wagon = g.addFurniture('wagon', WX + 1, WY, 0, 0, 50, [], 'Pine');
   team(wagon, 4);
   const reins = { kind: 'furniture', id: wagon.id } as Target;
-  const words = skillGateRefusal('Wagon', 'driving', 29, 30)!;
-  g.skills.values.set('driving', 29);
-  const b29 = ask(g, 'board_vehicle', reins);
-  check(`a wagon at driving 29: "${words}" at the reins, the same on both sides (the menu's hint)`,
-    b29 === words && said('WAGON29') === words, `island "${said('WAGON29')}" / browser "${b29}"`);
-  g.skills.values.set('driving', 30);
-  const b30 = ask(g, 'board_vehicle', reins);
-  check('and at 30, allowed on both sides', b30 === 'ALLOWED' && said('WAGON30') === 'ALLOWED', `island ${said('WAGON30')} / browser ${b30}`);
+  g.skills.values.set('driving', 0);
+  const w0 = ask(g, 'board_vehicle', reins);
+  check('a wagon at driving 0: open, on both sides', w0 === 'ALLOWED' && said('WAGON0') === 'ALLOWED', `island ${said('WAGON0')} / browser ${w0}`);
   for (const c of [...g.creatures.list.values()]) g.creatures.remove(c.id);
   g.removeFurniture(wagon.id);
   const cart = g.addFurniture('large_cart', WX + 1, WY, 0, 0, 50, [], 'Pine');
@@ -731,7 +724,7 @@ const run = (g: Game, c: Creature, secs: number): void => {
 
 {
   const shown = (skill: string, have: number): string => unlocksOf(skill, have).map((u) => `${u.met ? '✓' : '·'}${u.name} ${u.level}`).join(', ');
-  check('driving: the wagon at 30, ticked from 30', shown('driving', 29) === '·Wagon 30' && shown('driving', 30) === '✓Wagon 30', shown('driving', 29));
+  check('driving: nothing to unlock', shown('driving', 0) === '', shown('driving', 0));
   check('sailing: rowing boat 1, sailing boat 20, caravel 50, ticked by level',
     shown('sailing', 25) === '✓Rowing boat 1, ✓Sailing boat 20, ·Caravel 50', shown('sailing', 25));
   const mining = unlocksOf('mining', 12);

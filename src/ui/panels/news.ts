@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // The wagon's driving gate taken off (`VEHICLE_GATE` in src/game/skillgates.ts, the skill_gate rows).
+  {
+    n: 748,
+    day: '2026-12-05',
+    lines: () => [
+      'Removed: Driving 30 to take a wagon\'s reins. Any driving level.',
+    ],
+  },
   // Trees drawn as their stumps (`settings.hideTrees`, `treeOrStump` in src/render/renderer.ts).
   {
     n: 747,
