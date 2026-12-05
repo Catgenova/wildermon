@@ -48,11 +48,15 @@ const MIRA = '7e5b0000-0000-4000-8000-0000000000d4';
 
 // Blows of an active ulva carrying a trait at a wild ulva with health to spare, no fighting skill on it so every blow is
 // alike: what each took off, and whether it was left bleeding (cleared after each).
+/** The struck one's health before every blow: enough that no blow finishes it. */
+const TARGET_HEALTH = 10000;
+/** One step of a `real` (the column `creature.health` is) at `TARGET_HEALTH`: each blow's loss on the island is read to it. */
+const HEALTH_STEP = 2 ** (Math.floor(Math.log2(TARGET_HEALTH)) - 23);
 const blows = (key: string, trait: string): string => `
   a := creature_spawn(w, 'ulva', 16.5, 16.5, 'active', now() - interval '60 days', u);
   t := creature_spawn(w, 'ulva', 17.5, 16.5, 'wild', now() - interval '60 days', null);
   update creature set traits = ${arr([trait])}, skills = '{}'::jsonb, rare = null where world_id = w and id = a;
-  update creature set traits = '{}', rare = null, health = 10000, bleed_rate = null, bleed_until = null where world_id = w and id = t;
+  update creature set traits = '{}', rare = null, health = ${TARGET_HEALTH}, bleed_rate = null, bleed_until = null where world_id = w and id = t;
   select * into c from creature where world_id = w and id = a;
   insert into said values ('${key}:BASE', attack_of(c)::text);
   insert into said values ('${key}:CHANCE', beast_chance(c, '${key === 'HEAVY' ? 'heavy' : 'rip'}')::text);
@@ -61,7 +65,7 @@ const blows = (key: string, trait: string): string => `
     perform creature_attack(w, a, t);
     select * into q from creature where world_id = w and id = t;
     insert into said values ('${key}:' || i, (v_h - q.health)::text || '|' || coalesce(q.bleed_rate::text, '-'));
-    update creature set health = 10000, bleed_rate = null, bleed_until = null where world_id = w and id = t;
+    update creature set health = ${TARGET_HEALTH}, bleed_rate = null, bleed_until = null where world_id = w and id = t;
   end loop;
   delete from creature where world_id = w; delete from class_mark where world_id = w;`;
 
@@ -304,12 +308,14 @@ const inBand = (hits: number, n: number, p: number): boolean => Math.abs(hits - 
   const want = (traitOf('crushing_fantastic')?.effects.heavy as number) - 1;
   for (const [side, b] of [['in the browser', blowsHere('crushing_fantastic')], ['on the island', islandBlows('HEAVY')]] as const) {
     const landed = b.lost.filter((l) => l > 0);
-    // A plain blow is 0.7 to 1.3 of its attack, a heavy one `HEAVY_HIT` times that: nothing falls between.
+    // A plain blow is 0.7 to 1.3 of its attack, a heavy one `HEAVY_HIT` times that: nothing falls between. Read to
+    // `HEALTH_STEP` (a heavy blow at the foot of its roll was read as 1.7499 of the attack).
     const heavy = landed.filter((l) => l > b.base * 1.5);
-    const between = landed.filter((l) => l > b.base * 1.3 + 1e-6 && l < b.base * 0.7 * HEAVY_HIT - 1e-6);
+    const between = landed.filter((l) => l > b.base * 1.3 + HEALTH_STEP && l < b.base * 0.7 * HEAVY_HIT - HEALTH_STEP);
     check(`crushing (fantastic): ${want.toFixed(2)} of its blows land ×${HEAVY_HIT} ${side}`,
       close(b.chance, want, 1e-6) && inBand(heavy.length, landed.length, want) && between.length === 0 && landed.length > BLOWS / 2,
-      `chance ${b.chance}; ${heavy.length} heavy of ${landed.length} landed`);
+      `chance ${b.chance}; ${heavy.length} heavy of ${landed.length} landed; base ${b.base}`
+        + (between.length ? `; between plain and heavy: ${between.map((l) => (l / b.base).toFixed(4)).join(', ')} of base` : ''));
   }
   const none = islandBlows('NONE');
   const plain = blowsHere('light_footed');
