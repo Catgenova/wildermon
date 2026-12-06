@@ -56,7 +56,6 @@ export const FRUITING: Record<string, readonly Season[]> = {
   blueberry: ['spring', 'summer', 'autumn'],
   lingonberry: ['spring', 'autumn'],
   acorn: ['spring', 'autumn'],
-  nuts: ['spring', 'autumn'],
   // Botanizing.
   basil: ['summer'],
   sage: ['spring', 'summer', 'autumn'],

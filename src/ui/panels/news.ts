@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // Nuts out of the fruiting table (src/game/fruiting.ts).
+  {
+    n: 749,
+    day: '2026-12-06',
+    lines: () => [
+      `Changed: ${itemDef('nuts').name}: foraged in every season (were spring and autumn).`,
+    ],
+  },
   // The wagon's driving gate taken off (`VEHICLE_GATE` in src/game/skillgates.ts, the skill_gate rows).
   {
     n: 748,
