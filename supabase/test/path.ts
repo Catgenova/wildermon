@@ -329,8 +329,8 @@ for (const s of SEASONS) {
   }
 }
 console.log(table.join('\n'));
-check('only the Chestkit wants a supply, and only in winter', SEASONS.every((s) => PATH_TAMES.every(([step, kind]) =>
-  needsSupply(SPECIES[kind], s as Season) === (s === 'winter' && step === 'chestkit'))));
+// No tame step wants one since nuts were had all year (What's new 749): a Chestkit eats nuts in winter.
+check('no tame step wants a supply, in any season', SEASONS.every((s) => PATH_TAMES.every(([, kind]) => !needsSupply(SPECIES[kind], s as Season))));
 {
   const sizes = new Map((sea.get('SIZES') ?? '').split(',').map((x) => x.split(':') as [string, string]));
   const off = Object.values(SPECIES).filter((d) => d.tameChance > 0 && sizes.has(d.id) && sizes.get(d.id) !== String(supplySize(d)));
@@ -359,6 +359,9 @@ begin
   perform rpc_join(w, 'Supplied');
   perform rpc_thepath(w, true);
   perform set_config('wildermon.season', 'winter', true);
+  -- Nothing out of season for any tame step now: the Chestkit's nuts taken off its diet here (rolled back), so that it
+  -- has nothing in season in winter and wants a supply.
+  delete from species_diet where species = 'magga' and item = 'nuts';
   begin
     perform rpc_thepath_supply(w, 'chestkit');
     insert into said values ('EARLY', 'went through');
