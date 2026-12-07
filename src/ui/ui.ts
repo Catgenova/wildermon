@@ -93,6 +93,8 @@ import { furnitureAnchor, furnitureCapacity, furnitureDef, furnitureHeft, furnit
 import { DEED_ACTION_BY_ID, joinFromAfar, leaveQuestion, standingWord, upgradeProgress, upgradeReason } from '../game/deed';
 import { bedOfJob, CROP_BY_SEED, cropDef, cropOf, cropReady, describeCrop, emptyFields, FARM_ACTION_BY_ID, planterPace, sownPace, stageNote, type Crop, type CropDef } from '../game/farming';
 import { bedLevelOf } from '../game/gardenbed';
+import { CLEAR_BLOOMS, GARDEN_ACTIONS, PLANT_BLOOM } from '../game/garden';
+import { BLOOM_KINDS } from '../game/gardendefs';
 import { armReading, armWords, destinations, destKey, FURNISH_SAID, onTableOk, POINT_ARM, postAt, TABLE_PUT } from '../game/furnish';
 import { CARVE_BUST, FITTING_SAID, SHELF_HERBS, SHELF_PUT } from '../game/fitting';
 import { ADORN_SAID, PEA_NAMES, PEA_PICK, PEA_SEASON, RACK_PUT, SET_LINEAGE, SLOTS, SPIRAL_HERBS, SPIRAL_SEEDS, SPIRAL_SOW } from '../game/adorn';
@@ -3079,6 +3081,8 @@ export class UI {
     entries.push(...this.fittingEntries(f));
     // An obelisk's sweet peas, a colour to a line; a spiral's slots, a seed in the pack to a line; a rack's cheese; a board's wildermon (`adorn.ts`).
     entries.push(...this.adornEntries(f));
+    // A garden piece's jobs: wildflowers planted and pulled up, a topiary trimmed, a hedge clipped, a bonsai pruned, a thing put on show (`garden.ts`).
+    entries.push(...this.gardenEntries(f));
     // A lantern post: its lantern, its candle and its light.
     entries.push(...lampEntries(g, f));
     // A home piece: a sundial, a compost bin, curtains, an armour stand (`decorMenu.ts`).
@@ -3183,6 +3187,36 @@ export class UI {
    * pedigree board's Show lineage, every wildermon of yours this browser
    * knows (`adorn.ts`).
    */
+  /**
+   * A garden piece's jobs (`GARDEN_ACTIONS`), which no menu offered: reported as "choose color is not an option
+   * that appears" at a raised flower bed. Wildflowers to plant, a colour to a line, under one entry with the slots
+   * filled; every other job that applies, a line each, refused in the island's words.
+   */
+  private gardenEntries(f: PlacedFurniture): MenuItem[] {
+    const g = this.game;
+    const ft: Target = { kind: 'furniture', id: f.id };
+    const line = (a: ActionDef, label = a.labelFor?.(ft, g) ?? a.label): MenuItem => {
+      const reason = a.check?.(ft, g) ?? null;
+      return { label, hint: reason ?? undefined, disabled: !!reason, onSelect: () => g.requestAction(a, ft) };
+    };
+    const out: MenuItem[] = [];
+    const plant = new Set(BLOOM_KINDS.map(PLANT_BLOOM));
+    const colours = BLOOM_KINDS.map((k) => [k, ACTION_BY_ID.get(PLANT_BLOOM(k))] as const)
+      .filter((p): p is readonly [typeof BLOOM_KINDS[number], ActionDef] => !!p[1]?.applies(ft, g));
+    if (colours.length) {
+      out.push({
+        label: 'Plant wildflowers',
+        note: `${f.garden?.bloom?.length ?? 0} of ${furnitureDef(f.kind).bloom ?? 0}`,
+        children: colours.map(([k, a]) => line(a, capital(k))),
+      });
+    }
+    for (const a of GARDEN_ACTIONS) {
+      if (plant.has(a.id) || !a.applies(ft, g)) continue;
+      out.push(line(a, a.id === CLEAR_BLOOMS ? a.label : undefined));
+    }
+    return out;
+  }
+
   private adornEntries(f: PlacedFurniture): MenuItem[] {
     const g = this.game;
     const ft: Target = { kind: 'furniture', id: f.id };

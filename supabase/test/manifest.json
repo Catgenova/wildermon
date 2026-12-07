@@ -890,6 +890,19 @@
     "why": "Reported from the island: a storey-2 garden bed floor named \"garden_bed floor\" and not sown. Its floor named \"Garden bed floor\" over the tile and in Examine on both sides; a storey-2 bed sown, tended, grown on the glass clock under a glass roof and harvested from storey 2 over a still crop on the storey-1 bed under it, which stays its own; a job naming storey 2 refused from the ground on the island and walked up to by the browser; the ground read carrying both crops by storey; and drawn in Chromium: the tooltip and the menu of a storey-2 bed."
   },
   {
+    "file": "supabase/test/gardenmenu.ts",
+    "title": "A garden piece's jobs are on its menu",
+    "shard": 6,
+    "external": [
+      "esbuild",
+      "playwright-core"
+    ],
+    "env": {
+      "STOREY_STRICT": "1"
+    },
+    "why": "Reported at a raised flower bed: \"choose color is not an option that appears\". The garden pieces' jobs had rules and island functions and no line on any menu. Built in Chromium, each piece's menu: Plant wildflowers with its slots filled and a colour to a line, open with wildflowers in the pack and refused in the rules' words without them or full; Pull up flowers once planted; topiary shapes, hedge clips, Prune and a plaque's Hang."
+  },
+  {
     "file": "supabase/test/changewall.ts",
     "title": "A wall changed where it stands",
     "shard": 2,

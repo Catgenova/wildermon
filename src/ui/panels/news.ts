@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // The garden pieces' jobs onto their menus (`gardenEntries` in src/ui/ui.ts).
+  {
+    n: 751,
+    day: '2026-12-07',
+    lines: () => [
+      `Fixed: ${bloomPiecesSaid()}: Plant wildflowers on its menu, a colour to a line; Pull up flowers. Also on their menus: a topiary tub's Trim, a hedge's Clip, a bonsai's Prune, a plaque's or a stand's Put on show and Take down.`,
+    ],
+  },
   // Planted pieces count for bees (`pieceFlowers` in src/game/bees.ts; 20261207120000_bees_on_planted_pieces.sql), and beeswax's own text.
   {
     n: 750,
