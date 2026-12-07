@@ -1,12 +1,17 @@
 import type { ActionDef, Target } from './actions';
-import { furnitureCentre, furnitureDef, hiveRoom, type PlacedFurniture } from './furniture';
+import { FURNITURE, furnitureCentre, furnitureDef, hiveRoom, type PlacedFurniture } from './furniture';
+import { listed, listedOr } from './words';
 import type { Game } from './game';
 import { describeFrom, itemDef } from './items';
 import { lampTooFar } from './lamps';
 import { DAY_SECONDS } from './pace';
 import { SEASON_DAYS, SEASONS, seasonAt, seasonBegan, type Season } from '../world/calendar';
 import { flowersHere } from './wildflowers';
+import { FLOWER_SEASONS, flowerSeason } from '../world/flowers';
 import { capital } from './words';
+
+/** The pieces wildflowers are planted in (`FurnitureDef.bloom`), named, lower case: "a raised flower bed, a window box or a hanging basket". */
+export const bloomPiecesSaid = (): string => listedOr(FURNITURE.filter((d) => d.bloom).map((d) => d.name.toLowerCase()));
 
 /**
  * Bees: a skep, a coiled straw hive woven with a carving knife and set down
@@ -73,15 +78,35 @@ export const skepRateSaid = (flowers: number, season: Season): string =>
 export const skepWax = (honey: number): number => Math.floor(honey / SKEP_WAX_EVERY);
 
 /**
+ * The clumps planted pieces give bees within `reach` of a tile, at a moment, by the tile each piece stands on: a clump
+ * for every wildflower kind planted in a piece that takes them (`FurnitureDef.bloom`: a raised flower bed, a window
+ * box, a hanging basket), in the seasons wildflowers bloom (`FLOWER_SEASONS`). Asked for: "allow flower bed furniture
+ * to count for skeps and hives and buzzlet". The island's `piece_flowers`.
+ */
+export function pieceFlowers(g: Game, x: number, y: number, reach: number, at: number): Map<number, number> {
+  const out = new Map<number, number>();
+  if (!FLOWER_SEASONS.includes(flowerSeason(at))) return out;
+  for (const f of g.furniture.values()) {
+    const n = furnitureDef(f.kind).bloom ? f.garden?.bloom?.length ?? 0 : 0;
+    if (n <= 0 || Math.max(Math.abs(f.x - x), Math.abs(f.y - y)) > reach) continue;
+    const k = f.y * 65536 + f.x;
+    out.set(k, (out.get(k) ?? 0) + n);
+  }
+  return out;
+}
+
+/**
  * The clumps of wildflowers in reach of a skep standing on this tile, at a
  * moment: every tile within `SKEP_REACH` each way, each as `flowersHere`
- * counts it then. The island's `skep_flowers`, off its `flowers_on`.
+ * counts it then, and every planted piece in reach (`pieceFlowers`). The
+ * island's `skep_flowers`, off its `flowers_on` and `piece_flowers`.
  */
 export function skepFlowers(g: Game, x: number, y: number, at: number): number {
   let n = 0;
   for (let ty = y - SKEP_REACH; ty <= y + SKEP_REACH; ty++) {
     for (let tx = x - SKEP_REACH; tx <= x + SKEP_REACH; tx++) n += flowersHere(g, tx, ty, at);
   }
+  for (const k of pieceFlowers(g, x, y, SKEP_REACH, at).values()) n += k;
   return n;
 }
 
@@ -191,9 +216,13 @@ export function vespTrip(g: Game, cx: number, cy: number, sx: number, sy: number
   for (const { f } of hives) {
     if (hiveRoom(f) <= 0) continue;
     room = true;
+    // A tile in flower, or one a planted piece stands on (`pieceFlowers`), in rows from the corner.
     const tiles: Array<[number, number]> = [];
+    const pieces = pieceFlowers(g, f.x, f.y, SKEP_REACH, now);
     for (let ty = f.y - SKEP_REACH; ty <= f.y + SKEP_REACH; ty++) {
-      for (let tx = f.x - SKEP_REACH; tx <= f.x + SKEP_REACH; tx++) if (flowersHere(g, tx, ty, now) > 0) tiles.push([tx, ty]);
+      for (let tx = f.x - SKEP_REACH; tx <= f.x + SKEP_REACH; tx++) {
+        if (flowersHere(g, tx, ty, now) > 0 || (pieces.get(ty * 65536 + tx) ?? 0) > 0) tiles.push([tx, ty]);
+      }
     }
     if (tiles.length) {
       const [x, y] = tiles[turn % tiles.length];
@@ -304,5 +333,5 @@ export const BEE_ACTIONS: ActionDef[] = [
   },
 ];
 
-describeFrom(SKEP, { reach: SKEP_REACH, hours: SKEP_CLUMP_HOURS, holds: SKEP_HOLDS, wax: SKEP_WAX_EVERY, idle: SKEP_IDLE });
+describeFrom(SKEP, { reach: SKEP_REACH, hours: SKEP_CLUMP_HOURS, holds: SKEP_HOLDS, wax: SKEP_WAX_EVERY, idle: SKEP_IDLE, pieces: bloomPiecesSaid(), blooms: listed(FLOWER_SEASONS) });
 describeFrom('hive', { vespReach: SKEP_REACH, vespHours: SKEP_CLUMP_HOURS, vespWax: SKEP_WAX_EVERY, vespIdle: SKEP_IDLE });

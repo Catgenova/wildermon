@@ -996,6 +996,19 @@ for (const r of RECIPES) {
   r.fail = failSaid(r, r.fail && fill(r.fail, said));
 }
 const RECIPE_SAID = { recipe: Object.fromEntries(RECIPES.map((r) => [r.id, { count: r.count ?? 1, ...inputsOf(r) }])) };
+// Beeswax: the three recipes that take it, off their numbers.
+{
+  const of = (id: string): Recipe => RECIPES.find((r) => r.id === id)!;
+  const n = (r: Recipe, item: string): number => r.inputs.find((i) => i.item === item)?.count ?? 1;
+  const candle = of('make_candle');
+  const salve = of(`make_salve_${HERBS[0]}`);
+  const sealant = of('make_sealant');
+  describeFrom('wax', {
+    candle: `${n(candle, 'wax')} + ${n(candle, 'yarn')} ${itemDef('yarn').name.toLowerCase()} → ${candle.count ?? 1}`,
+    salve: `${n(salve, 'wax')} + ${n(salve, HERBS[0])} of one healing herb → ${salve.count ?? 1}`,
+    sealant: `${n(sealant, 'wax')} + ${n(sealant, 'tar')} ${itemDef('tar').name.toLowerCase()} → ${sealant.count ?? 1}`,
+  });
+}
 describeWith(RECIPE_SAID);
 // What a trowel shapes: every pottery recipe that asks for one, by what it makes.
 describeFrom('trowel', { clayShapes: listed(RECIPES.filter((r) => r.tool === 'trowel' && r.skill === 'pottery')

@@ -121,7 +121,7 @@ import { ENCHANT_HEAD, HOARD_HEAD, MIND_GAIN, PROSPECT_HEAD, SOUL_GAIN, TAME_HEA
 import { BARTER_IDLE, BARTER_REACH, BARTER_SAID } from '../../game/barter';
 import { GOALS_B } from '../../game/journal-b';
 import { FRUITING } from '../../game/fruiting';
-import { SKEP_CLUMP_HOURS, SKEP_HOLDS, SKEP_IDLE, SKEP_REACH, SKEP_WAX_EVERY } from '../../game/bees';
+import { bloomPiecesSaid, SKEP_CLUMP_HOURS, SKEP_HOLDS, SKEP_IDLE, SKEP_REACH, SKEP_WAX_EVERY } from '../../game/bees';
 import { BUTTER_PATS } from '../../game/dairy';
 import { CELLAR_AGEING, WINE_AGE_CAP, WINE_AGE_RATE } from '../../game/ageing';
 import { CUT_VINE, GRAPE_SEASON, TRELLIS_RULE, VINE_BEARS } from '../../game/vineyard';
@@ -451,6 +451,15 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // Planted pieces count for bees (`pieceFlowers` in src/game/bees.ts; 20261207120000_bees_on_planted_pieces.sql), and beeswax's own text.
+  {
+    n: 750,
+    day: '2026-12-07',
+    lines: () => [
+      `New: in a ${bloomPiecesSaid()}: a wildflower clump per kind planted, for a skep, a hive or a ${SPECIES.vesp.name} within ${SKEP_REACH} tiles, in ${listed(FLOWER_SEASONS)}. ${SPECIES.vesp.name} trips: to the piece's tile.`,
+      `Fixed: ${itemDef('wax').name}: text names its recipes (candles, salve, sealant); no waxed thread.`,
+    ],
+  },
   // Nuts out of the fruiting table (src/game/fruiting.ts).
   {
     n: 749,

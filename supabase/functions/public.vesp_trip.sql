@@ -6,6 +6,7 @@ CREATE OR REPLACE FUNCTION public.vesp_trip(p_world uuid, p_cx double precision,
  STABLE
 AS $function$
 declare h placed; v_room boolean := false; v_r int := skep_reach(); v_xs int[]; v_ys int[]; tx int; ty int; v_k int;
+        v_pieces boolean;
 begin
   if not exists (select 1 from placed pl where pl.world_id = p_world and pl.kind = 'furniture' and pl.sub = 'hive'
                    and pl.crumbles_at is null and greatest(abs(pl.x - p_x), abs(pl.y - p_y)) <= p_radius) then
@@ -23,9 +24,12 @@ begin
     continue when furniture_capacity(h) - furniture_units(h) <= 0;
     v_room := true;
     v_xs := '{}'; v_ys := '{}';
+    -- Each tile asked after a planted piece only when any stands in reach of the hive.
+    v_pieces := piece_flowers(p_world, h.x, h.y, v_r, p_at) > 0;
     for ty in h.y - v_r .. h.y + v_r loop
       for tx in h.x - v_r .. h.x + v_r loop
-        if in_bounds(p_world, tx, ty) and coalesce(flowers_on(p_world, tx, ty, p_at), 0) > 0 then
+        if (in_bounds(p_world, tx, ty) and coalesce(flowers_on(p_world, tx, ty, p_at), 0) > 0)
+           or (v_pieces and piece_flowers(p_world, tx, ty, 0, p_at) > 0) then
           v_xs := v_xs || tx;
           v_ys := v_ys || ty;
         end if;

@@ -13,5 +13,5 @@ begin
       v_n := v_n + coalesce(flowers_on(p_world, tx, ty, p_at), 0);
     end loop;
   end loop;
-  return v_n;
+  return v_n + piece_flowers(p_world, p_x, p_y, v_r, p_at);
 end $function$

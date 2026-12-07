@@ -2892,6 +2892,15 @@
     "why": "Asked: vesp should work beehives as their trade. A vesp had none, so it could not be set to work a deed. This asks that it can, that it goes to a hive and works there bringing nothing home while the hive fills, and that with no hive in reach it says so."
   },
   {
+    "file": "supabase/test/beepieces.ts",
+    "title": "Bees on planted pieces: flower beds, window boxes and hanging baskets count for skeps, hives and Buzzlets",
+    "shard": 5,
+    "external": [
+      "typescript"
+    ],
+    "why": "Asked for: \"allow flower bed furniture to count for skeps and hives and buzzlet\". On ground with no wild flowers, both sides: a skep's clumps are the kinds planted in every piece within reach, none past it or from a bare piece, none out of the wildflower seasons; ten hours of summer make the same honey; a Buzzlet's trips go to the planted pieces in rows from the corner, and a hive with none in reach says no flowers."
+  },
+  {
     "file": "supabase/test/order.ts",
     "title": "Things of one kind keep one place in a list",
     "shard": 5,

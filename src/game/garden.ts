@@ -34,6 +34,8 @@ import { CLIMBER_NAME, roseSays, roseStage, ROSE_BUD, ROSE_FLOWER, ROSE_LEAFY, R
 import { capital, listed, listedOr, spanWords } from './words';
 import { CROP_LIST } from './farming';
 import { SPECIES } from './creatures';
+import { SKEP_REACH } from './bees';
+import { FLOWER_SEASONS } from '../world/flowers';
 import { guidePages } from './guide';
 import { SUBTILES } from './limits';
 import { isDone, trellisWallWords, WALL_TYPE_BY_ID, type Side } from './building';
@@ -356,7 +358,8 @@ export const MOUNT_SAID = {
 
 const bloomRule = (n: number): string =>
   `Holds ${n} wildflower kinds (${listed([...BLOOM_KINDS])}), ${BLOOM_COST} wildflowers a kind, chosen as each is planted. `
-  + `Leaf ${days(ROSE_LEAFY)} after it is set down, bud after ${ROSE_BUD} days, flower after ${ROSE_FLOWER} days, in ${listed(ROSE_SEASONS)}; leaf the rest of the year.`;
+  + `Leaf ${days(ROSE_LEAFY)} after it is set down, bud after ${ROSE_BUD} days, flower after ${ROSE_FLOWER} days, in ${listed(ROSE_SEASONS)}; leaf the rest of the year. `
+  + `Bees: a wildflower clump per kind planted, for a skep, a hive or a ${SPECIES.vesp.name} within ${SKEP_REACH} tiles, in ${listed(FLOWER_SEASONS)}.`;
 for (const d of FURNITURE) {
   if (d.bloom) describeFrom(d.id, { rule: bloomRule(d.bloom) });
   if (d.mount) describeFrom(d.id, { where: MOUNT_SAID[d.mount] });

@@ -410,7 +410,7 @@ export const ITEM_DEFS: Record<string, ItemDef> = {
   butter: { name: 'Butter', category: 'food', weight: 0.1, stackable: true, food: 0.1, decay: 6, description: '{recipe.churn_butter.count} pats per bucket of milk, at a butter churn. Left lying: rots at {keep:pct} of the rate of a bucket of milk. {recipe.bake_pastry.butter} pats + {recipe.bake_pastry.dough} dough: {recipe.bake_pastry.count} pastries at a lit fire or oven.', feeds: { fat: 0.16 } },
   pastry: { name: 'Pastry', category: 'food', weight: 0.2, stackable: true, food: 0.38, decay: 40, description: 'Dough and butter baked at a lit fire or oven: {recipe.bake_pastry.count} per bake.', feeds: { starch: 0.2, fat: 0.16 } },
   honey: { name: 'Honey', category: 'food', weight: 0.3, stackable: true, food: 0.22, decay: 0.4, description: 'From a hive. Barely rots.', feeds: { starch: 0.1, fat: 0.03 } },
-  wax: { name: 'Beeswax', category: 'material', weight: 0.2, stackable: true, decay: 1, description: 'Makes candles and waxed thread.' },
+  wax: { name: 'Beeswax', category: 'material', weight: 0.2, stackable: true, decay: 1, description: 'Candles: {candle}. Salve (perk): {salve}. Sealant (perk): {sealant}.' },
   lantern: { name: 'Lantern', category: 'tool', weight: 1.4, decay: 3, description: 'Holds a candle; light it at a fire. Light: {light.lanternNear} tiles at lowest QL, {light.lanternFar} at best. A candle lasts {light.candleShort:time} at lowest QL, {light.candleLong:time} at best.' },
   torch: { name: 'Torch', category: 'tool', weight: 0.8, decay: 4, description: 'Light at a fire. Burns {light.torchShort:time} to {light.torchLong:time} and lights {light.torchNear} to {light.torchFar} tiles, by QL.' },
   candle: { name: 'Candle', category: 'misc', weight: 0.2, stackable: true, decay: 2, description: 'Burns in a lantern.' },
@@ -674,7 +674,7 @@ export const ITEM_DEFS: Record<string, ItemDef> = {
   // A Mender's two: a kit that mends anything anywhere, and a seal against decay.
   repair_kit: { name: 'Repair kit', category: 'misc', weight: 1.5, stackable: true, decay: 3, description: 'Use on anything damaged: -{mend} damage, no QL lost. Used up.' },
   sealant: { name: 'Sealant', category: 'material', weight: 0.3, stackable: true, decay: 1, description: 'Seals a thing: it never decays. One per thing; a stack takes one per item.' },
-  skep: { name: 'Skep', category: 'misc', weight: 3, decay: 4, description: 'Set down: one honey every {hours} hours per wildflower clump within {reach} tiles; one beeswax per {wax} honey; up to {holds} honey. Nothing in {idle}. Take honey empties it.' },
+  skep: { name: 'Skep', category: 'misc', weight: 3, decay: 4, description: 'Set down: one honey every {hours} hours per wildflower clump within {reach} tiles; in a {pieces}, a clump per kind planted, in {blooms}; one beeswax per {wax} honey; up to {holds} honey. Nothing in {idle}. Take honey empties it.' },
   hive: { name: 'Hive', category: 'misc', weight: 10, decay: 4, description: 'Set on your settlement. {vesp} set to tend it: a honey per {vespHours} hours worked per wildflower clump within {vespReach} tiles, as a skep; a beeswax per {vespWax} honey; none in {vespIdle}. Holds {hive}.' },
   rope_tool: { name: 'Rope tool', category: 'tool', weight: 1.2, description: 'Needed to make rope.' },
   spindle: { name: 'Spindle', category: 'misc', weight: 5, decay: 4, description: 'Spins wool, cotton and wemp into yarn. Stand at it.' },

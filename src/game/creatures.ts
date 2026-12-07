@@ -3996,7 +3996,7 @@ export const SPECIES: Record<string, SpeciesDef> = withTameGates({
     name: 'Buzzlet',
     was: ['Vesp'],
     // Asked for, with a reference sheet: Buzzlet, Combworker, Hivemaster.
-    description: 'Settlement task: the nearest hive with room within its reach of the totem. Per go: one wildflower tile within {skepReach} tiles of the hive, in turn, and back. Honey into the hive: a honey per {skepHours} hours worked per wildflower clump within {skepReach} tiles, as a skep there; a beeswax per {skepWax} honey; none in {skepIdle}. Defends it.',
+    description: 'Settlement task: the nearest hive with room within its reach of the totem. Per go: one wildflower tile or planted piece within {skepReach} tiles of the hive, in turn, and back. Honey into the hive: a honey per {skepHours} hours worked per wildflower clump within {skepReach} tiles, as a skep there; a beeswax per {skepWax} honey; none in {skepIdle}. Defends it.',
     stages: [{ name: 'Combworker', description: '' }, { name: 'Hivemaster', description: '' }],
     health: 12,
     attack: 3,

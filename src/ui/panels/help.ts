@@ -308,7 +308,7 @@ import {
 /** The garden pieces, in the order the help lists them (`garden.ts`). */
 const GARDEN_PIECES = [FLOWER_BED, WINDOW_BOX, HANGING_BASKET, HERB_BOX, TOPIARY_TUB, POTTED_FERN, POTTED_PALM, PLANT_STAND, HEDGE, WISTERIA_PERGOLA, ARBOUR_BENCH,
   BONSAI, FLOWER_CART, BIRDHOUSE, CARVED_FIGURE, TROPHY_PLAQUE, FOLDING_SCREEN, WIND_CHIME];
-import { HOUR as SKEP_HOUR, SKEP, SKEP_CLUMP_HOURS, SKEP_HOLDS, SKEP_IDLE, SKEP_REACH, SKEP_SKILL, SKEP_WAX_EVERY, skepRate, skepRateSaid, skepWax } from '../../game/bees';
+import { bloomPiecesSaid, HOUR as SKEP_HOUR, SKEP, SKEP_CLUMP_HOURS, SKEP_HOLDS, SKEP_IDLE, SKEP_REACH, SKEP_SKILL, SKEP_WAX_EVERY, skepRate, skepRateSaid, skepWax } from '../../game/bees';
 import { keepControlKeys } from '../controlkeys';
 import { FAST_DPR, LOW_POWER_FPS, SETTING_DEFAULTS } from '../../game/settings';
 import { ALL_TRACKS, playlistSays } from '../../audio/music/playlist';
@@ -2621,7 +2621,7 @@ export function helpText(): string {
       <li>Output: <b>a honey per ${SKEP_CLUMP_HOURS} hours per flowering clump</b> in range; <b>a beeswax per ${SKEP_WAX_EVERY} honey</b>.
       ${listed(BEE_CLUMPS.map((n) => `${n} clumps: ${skepRateSaid(n, 'summer')} honey an hour (full in ${dur((SKEP_HOLDS / skepRate(n, 'summer')) * SKEP_HOUR)})`))}.</li>
       <li>Holds <b>${SKEP_HOLDS} honey</b> (and ${skepWax(SKEP_HOLDS)} beeswax); stops when full.</li>
-      <li>Clumps counted per season as Pick flowers finds them: picked tiles and tiles under buildings count none. Nothing in
+      <li>Clumps counted per season as Pick flowers finds them: picked tiles and tiles under buildings count none. In a ${bloomPiecesSaid()}: a clump per kind planted, in ${listed(FLOWER_SEASONS)}. Nothing in
       ${listed(SEASONS.filter((x) => !FLOWER_SEASONS.includes(x) && x !== SKEP_IDLE))} (no flowers), nothing in ${SKEP_IDLE} regardless.</li>
       <li>Fills on the wall clock, while you are away too.</li>
       <li><b>Take honey</b> within ${STORE_REACH} tiles: every whole honey and its beeswax, at your ${(SKILL_BY_ID.get(SKEP_SKILL)?.name ?? SKEP_SKILL).toLowerCase()} with the skep
@@ -3603,7 +3603,7 @@ export function helpText(): string {
       <li><b>${SPECIES.quill.name}</b>: <b>pluck</b> with a carving knife for <b>feathers</b>: up to ${SHEAR_FEATHERS} when full. Evolves: ${evolves('quill')}; ${perkLine('quill').toLowerCase()}.</li>
       <li><b>${SPECIES.cudda.name}</b>: <b>milked</b> into an empty bucket; a bucket of milk makes ${made('make_cheese')} <b>cheeses</b>. Evolves: ${evolves('cudda')}; ${perkLine('cudda').toLowerCase()}.</li>
       <li><b>${SPECIES.vesp.name}</b>. Build a <b>hive</b> (${bill('make_hive', true)}) on your settlement. Task <b>${GATHER_VERB.hive}</b>: the nearest hive with room within its reach of the totem;
-      per go, out to one wildflower tile within ${SKEP_REACH} tiles of the hive, in turn, and back. <b>Honey</b> into the hive: a skep's rate there, a honey per ${SKEP_CLUMP_HOURS} hours worked
+      per go, out to one wildflower tile or planted piece within ${SKEP_REACH} tiles of the hive, in turn, and back. <b>Honey</b> into the hive: a skep's rate there, a honey per ${SKEP_CLUMP_HOURS} hours worked
       per clump within ${SKEP_REACH} tiles, per ${SPECIES.vesp.name}; a <b>beeswax</b> per ${SKEP_WAX_EVERY} honey; none in ${SKEP_IDLE}. Quality (QL): as a gathered load, its ${SKILL_NAME(GATHER_SKILL.hive).toLowerCase()}.
       Idle: no hive in reach, hives full, no wildflowers within ${SKEP_REACH} tiles of its hive, ${SKEP_IDLE}. Following you: fills no hive. Evolves: ${evolves('vesp')}. ${capital(bill('make_candle'))}: ${made('make_candle')} <b>candles</b>.</li>
     </ul>
