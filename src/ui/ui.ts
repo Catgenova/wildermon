@@ -3087,7 +3087,19 @@ export class UI {
     entries.push(...lampEntries(g, f));
     // A home piece: a sundial, a compost bin, curtains, an armour stand (`decorMenu.ts`).
     entries.push(...decorEntries(g, f));
-    for (const id of ['light_oven', 'put_out_oven', 'take_ashes_oven', 'sleep', 'set_home', 'pull_cart', 'drop_cart', 'board_vehicle', 'board_passenger', 'leave_vehicle', 'leave_passenger', 'unhitch_team', 'examine_vessel', 'drink_from_vessel', 'fill_barrel', 'leach_lye', 'empty_vessel', 'furniture_take_all', 'crate_follow', 'crate_work', 'scrub_moss', 'scrub_dye', 'pick_up_furniture']) {
+    // And every other job a piece has, a line each: reported as a trellis with no way to plant a vine, and a skep with no
+    // way to take its honey. `gardenmenu.ts` asks that every job that applies to a piece of every kind is on its menu.
+    for (const id of [
+      'light_oven', 'put_out_oven', 'take_ashes_oven', 'sleep', 'set_home', 'pull_cart', 'drop_cart', 'board_vehicle', 'board_passenger', 'leave_vehicle',
+      'leave_passenger', 'unhitch_team', 'examine_vessel', 'drink_from_vessel', 'fill_barrel', 'leach_lye', 'empty_vessel', 'set_brew_spring',
+      'furniture_take_all', 'crate_follow', 'crate_work', 'scrub_moss', 'scrub_dye',
+      // A trellis's vine (`vineyard.ts`); a skep (`bees.ts`); a bell; a memorial stone (`memorial.ts`).
+      'plant_vine', 'pick_grapes', 'take_honey', 'examine_skep', 'ring_bell', 'read_memorial', 'engrave_memorial',
+      // Furnishings (`furnish.ts`), fittings (`fitting.ts`), adornments (`adorn.ts`), obsidian pieces (`obsidian.ts`).
+      'sit_seat', 'read_signpost', 'name_cairn', 'fill_hay', 'vase_put', 'mount_fish', 'pole_candles', 'keep_moss', 'practise_dummy', 'shoot_target',
+      'moor_boat', 'pond_lily', 'name_buoy', 'throw_stones', 'black_lantern_candle', 'read_throne', 'name_obelisk',
+      'turn_furniture', 'pick_up_furniture',
+    ]) {
       const def = ACTION_BY_ID.get(id);
       if (!def || !def.applies(ft, g)) continue;
       const reason = def.check?.(ft, g) ?? null;

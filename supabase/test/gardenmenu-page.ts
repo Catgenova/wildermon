@@ -11,6 +11,8 @@ import { Keybinds } from '../../src/game/keybinds';
 import type { MenuItem } from '../../src/ui/contextmenu';
 import type { Pick } from '../../src/render/picking';
 import type { BloomKind } from '../../src/game/gardendefs';
+import { FURNITURE } from '../../src/game/furniture';
+import type { ActionDef, Target } from '../../src/game/actions';
 
 const game = Game.create(4244, 128);
 const world = game.world;
@@ -45,4 +47,33 @@ function menu(kind: string, bloom: string[], wildflowers: number): Row[] {
   return rows(ui.menuFor(pick).entries);
 }
 
-(window as unknown as { gardenmenu: unknown }).gardenmenu = { menu };
+/**
+ * Every job that applies to a piece of each kind (`Game.actionsFor`) and that no line of its menu asks for: each line
+ * chosen, with the asking caught (`requestAction`) rather than sent.
+ */
+function unoffered(): Array<{ kind: string; ids: string[] }> {
+  const out: Array<{ kind: string; ids: string[] }> = [];
+  const ask = game.requestAction.bind(game);
+  for (const d of FURNITURE) {
+    for (const f of [...game.furniture.values()]) game.removeFurniture(f.id);
+    let f;
+    try { f = game.addFurniture(d.id, cx + 1, cy, 0, 0, 40); } catch { continue; }
+    const ft = { kind: 'furniture', id: f.id } as Target;
+    const asked = new Set<string>();
+    (game as unknown as { requestAction: (a: ActionDef) => void }).requestAction = (a: ActionDef) => { asked.add(a.id); };
+    const pick = { x: f.x, y: f.y, wx: f.x + 0.5, wy: f.y + 0.5, cx: f.x + 0.5, cy: f.y + 0.5, furniture: f.id } as Pick;
+    const walk = (items: MenuItem[]): void => {
+      for (const m of items) {
+        if (m.children) walk(m.children);
+        else try { m.onSelect?.(); } catch { /* a line that opens a window */ }
+      }
+    };
+    try { walk(ui.menuFor(pick).entries); } catch { /* a menu that needs more than the page has */ }
+    (game as unknown as { requestAction: unknown }).requestAction = ask;
+    const ids = game.actionsFor(ft).map((a) => a.def.id).filter((id) => !asked.has(id));
+    if (ids.length) out.push({ kind: d.id, ids });
+  }
+  return out;
+}
+
+(window as unknown as { gardenmenu: unknown }).gardenmenu = { menu, unoffered };

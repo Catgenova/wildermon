@@ -451,6 +451,15 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // Every piece's jobs onto its menu (`furnitureEntries` in src/ui/ui.ts), and bees over what a skep works (`lifeBees`, src/render/life.ts).
+  {
+    n: 752,
+    day: '2026-12-08',
+    lines: () => [
+      'Fixed: jobs missing from pieces\' menus: a trellis\'s Plant a grape cutting and Pick grapes; a skep\'s Take honey and Examine; Turn it on every piece; a bell, a memorial stone, seats, a signpost, a cairn, a hay bale, a vase, a fish mount, a training dummy, an archery target, a mooring post, a lily pond, a buoy, a game table and the obsidian pieces.',
+      `New: bees over the flowers a skep works, by day: wildflower tiles and planted pieces within ${SKEP_REACH} tiles; none in ${SKEP_IDLE}.`,
+    ],
+  },
   // The garden pieces' jobs onto their menus (`gardenEntries` in src/ui/ui.ts).
   {
     n: 751,

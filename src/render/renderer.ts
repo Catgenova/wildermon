@@ -482,7 +482,9 @@ import { Timings } from './timings';
 import { ColourPages, MarkPages } from './pages';
 import { trailMask, trailShape, type TrailShape } from './trails';
 import { clumpOf, FLOWER_COLOURS, flowerSprite, swayFrame, tileColour } from './flowers';
-import { flowerSeason, flowersOn } from '../world/flowers';
+import { flowerSeason, flowersOn, FLOWER_SEASONS } from '../world/flowers';
+import { SKEP, SKEP_IDLE, SKEP_REACH } from '../game/bees';
+import { flowersHere } from '../game/wildflowers';
 import { drawFace, EDGES, ROCK_MOSS, sprigOf, topEdges, type Face } from './outcrops';
 import { cropFrame, FIELD_LAYOUTS } from './crops';
 import { forgetTrees, grownAt, stumpGrown, spriteScaleFor, bushSprite, crateSprite, cropFlatSprite, cropSprite, drawCampfire, drawCreature, creatureTop, type CreaturePose, drawPlayer, facingOf, lyingSprite, treeSprite, type Sprite, drawTrap, stumpSprite } from './sprites';
@@ -1326,6 +1328,48 @@ export class Renderer {
       yield { kind: f.kind, x: f.x, y: f.y, id: f.id, at: furnitureCentre(f) };
     }
   }.bind(this);
+  /** Where skeps' bees are at work (`lifeBees`), and the second it was worked out. */
+  private beeTiles: number[] = [];
+  private beeAt = -Infinity;
+  /**
+   * Where the skeps' bees are at work, for `SmallLife`: every tile in flower within `SKEP_REACH` of a skep (`flowersHere`)
+   * and every piece with wildflowers planted in it within that reach, in a season they flower (`pieceFlowers`), once
+   * each however many skeps reach it; none in `SKEP_IDLE`. Worked out again every few seconds, not every frame.
+   */
+  private readonly lifeBees = (): readonly number[] => {
+    const g = this.game;
+    const now = g.wallNow();
+    if (now - this.beeAt < 3) return this.beeTiles;
+    this.beeAt = now;
+    const out: number[] = [];
+    this.beeTiles = out;
+    const season = seasonAt(now).season;
+    if (season === SKEP_IDLE) return out;
+    const skeps: Array<[number, number]> = [];
+    for (const f of g.furniture.values()) if (f.kind === SKEP) skeps.push([f.x, f.y]);
+    if (!skeps.length) return out;
+    // The planted pieces first, so that under the cap (`MOST.bee`) a bed in reach always has its bees.
+    if (FLOWER_SEASONS.includes(season)) {
+      for (const f of g.furniture.values()) {
+        if (!furnitureDef(f.kind).bloom || !f.garden?.bloom?.length) continue;
+        if (!skeps.some(([sx, sy]) => Math.max(Math.abs(f.x - sx), Math.abs(f.y - sy)) <= SKEP_REACH)) continue;
+        const [cx, cy] = furnitureCentre(f);
+        out.push(cx, cy, 1);
+      }
+    }
+    const seen = new Set<number>();
+    for (const [sx, sy] of skeps) {
+      for (let y = sy - SKEP_REACH; y <= sy + SKEP_REACH; y++) {
+        for (let x = sx - SKEP_REACH; x <= sx + SKEP_REACH; x++) {
+          const k = y * 65536 + x;
+          if (seen.has(k) || flowersHere(g, x, y, now) <= 0) continue;
+          seen.add(k);
+          out.push(x + 0.5, y + 0.5, 0);
+        }
+      }
+    }
+    return out;
+  };
   /** Every pond's water drawn this frame, so a wake crossing a pond is kept on it; null while nothing is leaving a wake. */
   private pondPath: Path2D | null = null;
   /** The highest of them. */
@@ -4629,7 +4673,7 @@ export class Renderer {
       clock: this.held && this.lifeClock ? this.lifeClock : (this.lifeClock = this.game.islandClock ? this.game.islandClock() : this.game.time),
       hour: hour0, dark: this.game.darkness(), season: this.year.season, day: this.year.day,
       windX: this.surf.dirX, windY: this.surf.dirY, force: this.surf.force,
-      visible: this.lifeVisible, covered: this.lifeCovered, indoors: this.lifeIndoors, pieces: this.lifePieces,
+      visible: this.lifeVisible, covered: this.lifeCovered, indoors: this.lifeIndoors, pieces: this.lifePieces, bees: this.lifeBees,
     }, zoom);
 
     // The trees drawn as solids: what they are baked for this frame, and the shade they throw.

@@ -48,7 +48,7 @@ export const LIFE_FROM = 0.6;
  * off and no fuller. Past the cap, the ones kept are the ones whose own roll
  * is lowest, so the same ones stay as the view moves.
  */
-export const MOST = { butterfly: 14, dragonfly: 9, firefly: 60, tree: 40 } as const;
+export const MOST = { butterfly: 14, dragonfly: 9, firefly: 60, tree: 40, bee: 36 } as const;
 /** The ground a screen shows at zoom 1, in tiles, that `MOST` is counted over: a 1600 by 1000 view. */
 const MOST_OVER = (1600 * 1000) / (HALF_W * HALF_H * 2);
 
@@ -151,6 +151,10 @@ function crownOf(species: number, variant: number, grew: number): { rise: number
 const BUSH_TOP = (20 * WORLD_SCALE) / HEIGHT_SCALE;
 /** How high the flowers in a planter stand over the ground, in height units. */
 const PLANTER_TOP = 6;
+/** A bee's body, its stripe and its wings. */
+const BEE_INK = { body: '#e9b632', stripe: '#3b2a17', wing: '#f3f6ff' } as const;
+/** No skep at work in view. */
+const NO_BEES: readonly number[] = [];
 
 /*
  * The butterflies there are, chalked into the palette: a white, a sulphur, an
@@ -205,7 +209,7 @@ interface HomeAt {
 
 /** Something aloft: sorted in among what stands on its line of the ground, by the ground under it. */
 export interface Mote {
-  kind: 'butterfly' | 'dragonfly' | 'petal';
+  kind: 'butterfly' | 'dragonfly' | 'petal' | 'bee';
   /** The tile under it and where on the screen that ground is: what it is sorted by. */
   tx: number;
   ty: number;
@@ -286,6 +290,11 @@ export interface LifeFrame {
   indoors: (x: number, y: number) => boolean;
   /** The pieces standing that anything lives over: planters and fish ponds, by where they stand. */
   pieces: () => Iterable<{ kind: string; x: number; y: number; id: number; at: readonly [number, number] }>;
+  /**
+   * Where a skep's bees are at work: the flowers in its reach (`skepFlowers`), as triples of where on the ground
+   * (x, y) and whether it is a planted piece (1, its flowers at `PLANTER_TOP`) or wildflowers on the grass (0).
+   */
+  bees?: () => readonly number[];
 }
 
 export class SmallLife {
@@ -465,9 +474,12 @@ export class SmallLife {
     const flutter = window4(f.hour, BUTTERFLY_HOURS) * SEASONAL.butterfly[s];
     const darting = window4(f.hour, DRAGONFLY_HOURS) * SEASONAL.dragonfly[s];
     const glowing = clamp01((f.dark - FIREFLY_DARK[0]) / (FIREFLY_DARK[1] - FIREFLY_DARK[0])) * SEASONAL.firefly[s];
+    // A skep's bees, by day, over the flowers it works: in a season with none in flower there are none to work.
+    const buzzing = window4(f.hour, BUTTERFLY_HOURS);
+    const hives = buzzing > 0 && f.bees ? f.bees() : NO_BEES;
     // What comes down out of the trees: petals all spring, leaves on the days a crown is thinning.
     const falling = f.season === 'spring' || shedOn(f.season, f.day) > 0;
-    if (!falling && flutter <= 0 && darting <= 0 && glowing <= 0) return;
+    if (!falling && flutter <= 0 && darting <= 0 && glowing <= 0 && !hives.length) return;
     this.live = true;
     const rows = f.dHi - f.dLo + 1;
     this.lo = f.dLo;
@@ -500,12 +512,12 @@ export class SmallLife {
     // The kept ones past each cap, by their own roll.
     const homes = this.homes.slice(0, this.homeN);
     const t = f.clock;
-    const counts = { butterfly: 0, dragonfly: 0, firefly: 0, tree: 0 };
+    const counts = { butterfly: 0, dragonfly: 0, firefly: 0, tree: 0, bee: 0 };
     const ground = (f.width * f.height) / (HALF_W * HALF_H * 2 * zoom * zoom);
     const k = Math.max(1 / 3, Math.min(1, ground / MOST_OVER));
     const most = {
       butterfly: Math.round(MOST.butterfly * k), dragonfly: Math.round(MOST.dragonfly * k),
-      firefly: Math.round(MOST.firefly * k), tree: Math.round(MOST.tree * k),
+      firefly: Math.round(MOST.firefly * k), tree: Math.round(MOST.tree * k), bee: Math.round(MOST.bee * k),
     };
     homes.sort((a, b) => a.roll - b.roll);
     for (const h of homes) {
@@ -533,6 +545,18 @@ export class SmallLife {
         if (counts.firefly >= most.firefly) continue;
         if (this.firefly(f, h, t, glowing, 0)) counts.firefly++;
         if (h.roll < 0.45 && counts.firefly < most.firefly && this.firefly(f, h, t, glowing, 1)) counts.firefly++;
+      }
+    }
+    // Two bees to a flower tile at most, one to some, never over unseen ground or indoors.
+    for (let i = 0; i + 2 < hives.length && counts.bee < most.bee; i += 3) {
+      const x = hives[i];
+      const y = hives[i + 1];
+      if (f.indoors(Math.floor(x), Math.floor(y))) continue;
+      // A planted piece is all flowers: two over it always, kept close in over its bed.
+      const piece = hives[i + 2] === 1;
+      const n = piece || hash2(Math.floor(x * 4), Math.floor(y * 4), 6100) < 0.55 ? 2 : 1;
+      for (let b = 0; b < n && counts.bee < most.bee; b++) {
+        if (this.bee(f, x, y, piece ? PLANTER_TOP : FLOWER_TOP, piece ? 0.55 : 1, t, buzzing, b)) counts.bee++;
       }
     }
     // Sorted for the ground: one fill per colour per line.
@@ -777,6 +801,48 @@ export class SmallLife {
     m.lean = Math.max(-1, Math.min(1, (f.cam.rotateX(nx - ox, ny - oy) - f.cam.rotateY(nx - ox, ny - oy)) * 6));
     m.a = come;
     if (!this.place(f, m, x, y, ground, top - ground + lift)) {
+      this.moteN--;
+      return false;
+    }
+    return true;
+  }
+
+  /**
+   * A bee: quick, low and busy over one tile of flowers (or a planted piece), zigzagging a hand's breadth over the
+   * heads, and every few seconds down on one for a moment and up again.
+   */
+  private bee(f: LifeFrame, x: number, y: number, top: number, spread: number, t: number, out: number, n: number): boolean {
+    const r = (k: number): number => hash2(Math.floor(x * 4) + n * 53, Math.floor(y * 4), 6200 + k);
+    const come = this.arrived(out, r(0) * 0.9);
+    if (come <= 0) return false;
+    const m = this.mote();
+    m.kind = 'bee';
+    m.c = 0;
+    const seed = r(1) * 100;
+    const u = t * (1.7 + r(2)) + seed;
+    let ox = spread * (0.3 * Math.sin(u * 1.3 + r(3) * TAU) + 0.12 * Math.sin(u * 3.7 + r(4) * TAU));
+    let oy = spread * (0.3 * Math.sin(u * 1.1 + r(5) * TAU) + 0.12 * Math.sin(u * 4.1 + r(6) * TAU));
+    let lift = 0.3 + 0.7 * (0.5 + 0.5 * Math.sin(u * 2.3 + r(7) * TAU)) + 0.15 * Math.sin(t * 21 + seed);
+    // Down on a flower a moment, every few seconds.
+    const cycle = 3 + 3 * r(8);
+    const ph = t / cycle + r(9);
+    const phase = ph - Math.floor(ph);
+    if (phase > 0.7) {
+      const down = phase < 0.76 ? ease((phase - 0.7) / 0.06) : phase < 0.92 ? 1 : 1 - ease((phase - 0.92) / 0.08);
+      lift += (-0.3 - lift) * down;
+      ox *= 1 - 0.6 * down;
+      oy *= 1 - 0.6 * down;
+    }
+    // Coming or going, it is off over the rooftops.
+    const away = 1 - come;
+    lift += away * away * 40;
+    const wx = x + ox;
+    const wy = y + oy;
+    const ground = this.surface(f.world, wx, wy);
+    m.open = Math.abs(Math.sin(t * 60 + seed));
+    m.lean = 0;
+    m.a = come;
+    if (!this.place(f, m, wx, wy, ground, top + lift)) {
       this.moteN--;
       return false;
     }
@@ -1031,6 +1097,29 @@ export class SmallLife {
       ctx.fillStyle = m.open > 0.6 ? m.ink : m.ink2;
       ctx.beginPath();
       ctx.ellipse(m.bx, m.by, 2.5 * m.px, 1.6 * m.px * m.open, m.hx, 0, TAU);
+      ctx.fill();
+      ctx.globalAlpha = 1;
+      return;
+    }
+    if (m.kind === 'bee') {
+      // A dot of a shadow, a striped body and a blur of wings over it.
+      ctx.globalAlpha = 0.14 * m.a;
+      ctx.fillStyle = '#2c4a4e';
+      ctx.beginPath();
+      oval(ctx, m.sx, m.sy, 1.4 * z, 0.6 * z, 0);
+      ctx.fill();
+      ctx.globalAlpha = m.a;
+      ctx.fillStyle = BEE_INK.body;
+      ctx.beginPath();
+      oval(ctx, m.bx, m.by, 1.7 * z, 1.15 * z, 0);
+      ctx.fill();
+      ctx.fillStyle = BEE_INK.stripe;
+      ctx.fillRect(m.bx - 0.3 * z, m.by - 1.1 * z, 0.6 * z, 2.2 * z);
+      ctx.globalAlpha = m.a * (0.45 + 0.35 * m.open);
+      ctx.fillStyle = BEE_INK.wing;
+      ctx.beginPath();
+      oval(ctx, m.bx - 0.9 * z, m.by - 1.3 * z, 1.1 * z, 0.75 * z, 0.5);
+      oval(ctx, m.bx + 0.9 * z, m.by - 1.3 * z, 1.1 * z, 0.75 * z, -0.5);
       ctx.fill();
       ctx.globalAlpha = 1;
       return;

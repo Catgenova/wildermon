@@ -1,5 +1,5 @@
 /**
- * A garden piece's jobs are on its menu.
+ * A piece's jobs are on its menu: a garden piece's, a trellis's, a skep's, and every other piece's.
  *
  * Reported at a raised flower bed: "choose color is not an option that appears". The garden pieces' jobs
  * (`GARDEN_ACTIONS` in `garden.ts`) were rules and island functions with no line on any menu, so none could be done.
@@ -9,7 +9,10 @@
  *     open with the wildflowers in the pack, refused in the rules' words without them or full; Pull up flowers once
  *     something is planted;
  *   * a topiary tub: a line for each shape; a hedge: a line for each clip; a bonsai: Prune; a trophy plaque: its job,
- *     refused with no trophy in the pack.
+ *     refused with no trophy in the pack;
+ *   * every piece of every kind (but an outcropping, whose menu is its own): every job that applies to it
+ *     (`Game.actionsFor`) asked for by some line of its menu, each line chosen with the asking caught. Reported after
+ *     the garden pieces: a trellis with no way to plant a vine, a skep with no Take honey.
  *
  *   npx esbuild supabase/test/gardenmenu.ts --bundle --platform=node --format=esm \
  *     --outfile=node_modules/.cache/gardenmenu.mjs && node node_modules/.cache/gardenmenu.mjs
@@ -19,6 +22,7 @@ import { join, resolve } from 'node:path';
 import { build } from './pagebuild';
 import { chromium, type LaunchOptions } from 'playwright-core';
 import { FURNITURE } from '../../src/game/furniture';
+import { isOutcropKind } from '../../src/game/outcrops';
 import { BLOOM_COST, BLOOM_KINDS } from '../../src/game/gardendefs';
 import { CLIP_HEDGE, GARDEN_SAID, TRIM_TOPIARY } from '../../src/game/garden';
 import { ACTION_BY_ID } from '../../src/game/actions';
@@ -102,10 +106,15 @@ if (!options) {
       const hang = rows.find((r) => r.label.startsWith('Hang'));
       check(`${plaque.name}: Hang a trophy, refused "${GARDEN_SAID.noTrophy}"`, hang?.disabled === true && hang.hint === GARDEN_SAID.noTrophy, labels(rows));
     }
+    // And every piece's: every job that applies to it is on its menu. An outcropping's menu is Mine and Examine (`outcrops.ts`).
+    const gaps = (await tab.evaluate(() => (window as unknown as { gardenmenu: { unoffered: () => Array<{ kind: string; ids: string[] }> } }).gardenmenu.unoffered()))
+      .filter((r) => !isOutcropKind(r.kind));
+    check(`every piece of the ${FURNITURE.length} kinds: every job that applies to it is on its menu`, gaps.length === 0,
+      gaps.map((r) => `${r.kind}: ${r.ids.join(',')}`).join(' | '));
     check('nothing thrown', thrown.length === 0, thrown.join(' | '));
   } finally {
     await browser.close();
   }
 }
 
-finish('a garden piece\'s jobs are on its menu');
+finish('a piece\'s jobs are on its menu');
