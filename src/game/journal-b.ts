@@ -93,10 +93,6 @@ export const CRAFTS_B: Goal[] = [
     how: 'Smelter: "Melt into glass", then "Blow a glass panel". Boil a dye in Crafting (R), right-click the panel: "Dye it".',
   },
   {
-    id: 'glazed', text: 'Glaze a fired pot, bowl, jar or amphora', hint: 'Perk: Glaze (Artisan)', met: did('glazed'),
-    how: 'Learn the Artisan\'s Glaze. With ash in the pack ("Rake out the ashes" at a fire), right-click a fired pot, bowl, jar or amphora: "Glaze". No decay after.',
-  },
-  {
     id: 'bricks', text: `Fire ${BRICKS} clay bricks in a kiln`, met: did('fired:clay_brick', BRICKS),
     how: 'Crafting (R): "Shape clay brick" ({recipe.make_clay_brick.clay} clay each, a trowel). At a kiln: "Fire in the kiln". Counts as they go in.',
   },
@@ -225,10 +221,6 @@ export const WATER_B: Goal[] = [
   {
     id: 'volcano', text: `Land on ${DRAGON_ISLE}`, met: did('landed:dragon'),
     how: `Sail north to ${DRAGON_ISLE} and step ashore on your own feet.`,
-  },
-  {
-    id: 'supremefish', text: 'Catch a supreme fish', hint: 'Perk: Rare Catch (Fisher)', met: (g) => did('catch:supreme')(g) || did('catch:fantastic')(g),
-    how: 'Learn the Fisher\'s Rare Catch, then "Fish" or "Drag the net": now and then a fish comes up rare, supreme or fantastic.',
   },
   {
     id: 'reeds', text: 'Cut reeds', met: did('reeds'),

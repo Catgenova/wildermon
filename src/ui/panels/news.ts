@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // Two goals out of the journal (src/game/journal-b.ts).
+  {
+    n: 753,
+    day: '2026-12-09',
+    lines: () => [
+      'Removed: journal goals "Glaze a fired pot, bowl, jar or amphora" and "Catch a supreme fish".',
+    ],
+  },
   // Every piece's jobs onto its menu (`furnitureEntries` in src/ui/ui.ts), and bees over what a skep works (`lifeBees`, src/render/life.ts).
   {
     n: 752,
