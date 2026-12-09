@@ -1,73 +1,73 @@
-import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,$w as te,A as ne,AE as re,AO as ie,AS as ae,Ag as oe,Ai as se,Am as ce,Ao as le,Ap as ue,At as de,Ax as fe,BC as pe,BD as me,B_ as he,Ba as ge,Bg as _e,Bm as ve,Bn as ye,Bo as be,Bp as c,Br as xe,Bw as Se,CD as Ce,Cg as we,Cm as Te,Co as Ee,Cp as De,Cr as Oe,Cx as ke,DD as Ae,DO as je,DT as Me,D_ as Ne,Dc as Pe,Dm as Fe,Dp as Ie,Du as Le,ED as Re,EO as ze,Eb as Be,Eg as Ve,Em as He,Ep as Ue,Et as We,Ex as Ge,FC as Ke,FD as qe,FO as Je,FT as Ye,F_ as Xe,Fa as Ze,Fd as Qe,Ff as $e,Fg as l,Fm as et,Fn as tt,Fo as u,Fv as nt,Fy as rt,GS as it,G_ as at,Ga as ot,Gf as st,Go as ct,Gp as lt,Gs as ut,Gw as dt,Gy as ft,HD as pt,HE as mt,HO as ht,HS as gt,H_ as _t,Ha as vt,Hf as yt,Hh as bt,Ho as xt,Hp as St,Hr as Ct,Hs as wt,Hv as Tt,Hw as Et,ID as Dt,IO as Ot,IT as kt,Ia as At,Id as jt,If as Mt,Ip as Nt,Iu as Pt,Iv as Ft,Iw as It,Ix as Lt,Iy as Rt,JD as zt,JE as Bt,Ja as Vt,Jb as Ht,Jh as Ut,Ji as Wt,Jo as Gt,Jp as Kt,Js as qt,Jw as Jt,Jy as Yt,K as Xt,KC as Zt,KE as Qt,K_ as $t,Ka as en,Kb as tn,Kc as nn,Ki as rn,Kn as an,Ko as on,Ks as sn,Ku as cn,Kw as ln,Kx as un,L as dn,LD as fn,La as pn,Ld as mn,Lf as hn,Lg as gn,Lh as _n,Lm as vn,Lo as yn,Lp as bn,Lx as xn,MC as Sn,MD as Cn,MO as wn,Mb as Tn,Mg as En,Mi as Dn,Mo as On,Mp as kn,Mv as An,Mx as jn,ND as Mn,NO as Nn,N_ as Pn,Nf as Fn,Ng as In,Nm as Ln,No as d,Nx as Rn,Ny as zn,O as f,OE as Bn,OO as Vn,O_ as Hn,Ob as Un,Oi as Wn,Ol as Gn,Op as Kn,Os as qn,Ov as Jn,Ox as Yn,Oy as Xn,PD as Zn,PO as Qn,P_ as $n,Pa as er,Pd as tr,Pf as nr,Pg as rr,Pi as ir,Pm as ar,Po as or,Pr as sr,Pv as cr,Px as lr,Py as ur,QC as dr,QT as fr,Q_ as pr,Qa as mr,Qc as hr,Qn as gr,Qv as _r,Qx as vr,R as yr,RD as br,RO as xr,Ra as Sr,Rd as Cr,Rf as wr,Rg as Tr,Rh as Er,Ri as Dr,Ro as Or,Rp as kr,Rs as p,Rx as Ar,SD as jr,Sc as Mr,Sm as Nr,Sp as Pr,Su as Fr,Sx as Ir,TD as Lr,T_ as Rr,Tm as zr,Tp as Br,Tu as Vr,Tx as Hr,UE as Ur,U_ as Wr,Uf as Gr,Ug as Kr,Um as qr,Uo as Jr,Up as Yr,Ur as Xr,Ux as Zr,VD as Qr,VS as $r,V_ as ei,Va as ti,Vf as ni,Vh as ri,Vi as ii,Vo as ai,Vr as oi,Vw as si,WO as ci,W_ as li,Wa as ui,Wg as di,Wn as fi,XE as pi,XS as m,X_ as mi,Xa as hi,Xb as gi,Xc as _i,Xd as vi,Xg as yi,Xi as bi,Xn as xi,Xo as Si,Xp as Ci,Xr as wi,Xv as h,Xw as Ti,YS as Ei,Y_ as Di,Yg as Oi,Yo as ki,Yr as Ai,Yt as ji,Yw as Mi,ZC as Ni,ZS as Pi,Z_ as Fi,Za as Ii,Zc as Li,Zn as Ri,Zo as zi,Zw as Bi,Zy as Vi,_C as Hi,_D as Ui,_g as Wi,_h as Gi,_l as Ki,_m as qi,_o as Ji,_s as Yi,_x as Xi,ag as Zi,ah as Qi,ai as $i,al as ea,ao as ta,ax as na,bD as ra,bE as ia,bc as aa,bf as oa,bg as sa,bh as ca,bm as la,bn as ua,bo as da,bp as fa,bu as pa,bx as ma,cC as ha,cD as ga,cS as g,cT as _a,cd as va,cf as ya,cg as ba,ci as xa,cl as Sa,cn as Ca,co as wa,cr as Ta,cs as Ea,cu as Da,cv as Oa,cx as ka,dC as Aa,db as ja,dh as Ma,dl as Na,dm as Pa,dn as Fa,dp as Ia,du as La,dx as Ra,eE as za,eT as Ba,el as Va,en as Ha,eo as Ua,er as Wa,et as Ga,ev as Ka,fC as qa,fD as Ja,fE as Ya,fO as Xa,fT as Za,fa as Qa,fg as $a,fh as eo,fl as to,fm as no,fn as ro,fo as io,fp as ao,fr as oo,fx as so,gO as co,gS as lo,gh as uo,gi as fo,gm as po,gn as mo,gp as ho,gv as go,hC as _o,hO as vo,hi as yo,hl as bo,hm as xo,hn as So,ho as Co,iT as wo,ib as To,ih as Eo,ii as Do,io as Oo,it as ko,ix as Ao,jD as jo,jO as Mo,j_ as No,jc as Po,jd as Fo,jg as Io,ji as Lo,jm as Ro,jo as zo,jv as Bo,k as Vo,kC as Ho,kD as Uo,kE as Wo,kO as Go,k_ as Ko,kg as qo,ki as Jo,ko as Yo,kp as Xo,ks as Zo,kv as Qo,kx as $o,l_ as es,ld as ts,lf as ns,lg as rs,ll as is,ln as as,lo as os,lp as ss,lu as cs,lv as ls,lx as us,mC as ds,mE as fs,mO as ps,mT as ms,mc as hs,mh as gs,ml as _s,mm as vs,mo as ys,mp as bs,mv as xs,mx as Ss,nT as Cs,na as ws,nb as Ts,nl as Es,nn as Ds,no as Os,nv as ks,nw as As,nx as js,oD as Ms,oh as Ns,oi as Ps,ol as Fs,oo as Is,or as Ls,ov as Rs,ox as zs,pC as Bs,pD as Vs,pE as _,pO as Hs,pc as Us,pl as Ws,pm as Gs,po as Ks,pu as qs,pw as v,px as Js,qC as Ys,qE as Xs,qO as Zs,qT as Qs,q_ as $s,qc as ec,qg as tc,qo as nc,qs as rc,qt as ic,qw as ac,qx as oc,qy as sc,rD as cc,rT as lc,ra as uc,rc as dc,rg as fc,ro as pc,rp as mc,rx as hc,sC as gc,sE as _c,sS as vc,sT as yc,sc as bc,sl as xc,sm as Sc,so as Cc,sr as wc,st as Tc,sv as Ec,sx as Dc,tO as Oc,tS as kc,tT as Ac,t_ as jc,ti as Mc,tl as Nc,tm as Pc,tw as Fc,tx as Ic,uC as Lc,uE as Rc,uO as zc,uh as Bc,ul as Vc,uv as Hc,ux as Uc,v as Wc,vC as Gc,vD as Kc,vT as qc,vf as Jc,vh as Yc,vi as Xc,vl as Zc,vm as Qc,vu as $c,wD as el,wE as tl,wl as nl,wm as rl,wp as il,wx as al,xD as ol,xg as sl,xh as cl,xl as ll,xm as ul,xn as dl,xo as fl,xp as pl,xr as ml,xv as hl,yg as gl,yl as _l,ym as vl,yo as yl,yp as bl,yu as xl,zD as Sl,za as Cl,zf as wl,zg as Tl,zm as El,zo as Dl,zp as Ol,zr as kl,zs as Al,zw as jl,zx as Ml}from"./wildermon.js";import{a as Nl,c as Pl,g as Fl,i as Il,n as Ll,o as Rl,s as zl,t as Bl}from"./keeper.js";import{$c as Vl,$f as Hl,$i as Ul,$m as Wl,$p as Gl,$s as Kl,Ac as ql,Af as Jl,Ag as Yl,Ai as Xl,Al as Zl,Am as Ql,Ap as $l,B_ as eu,Bd as tu,Bf as nu,Bh as y,Bi as ru,Bn as iu,Bu as au,Cg as ou,Ci as su,Cr as cu,D_ as b,Dc as lu,Dd as uu,Dg as du,Di as fu,Do as pu,Ds as mu,Du as hu,Ea as gu,Ec as _u,Ed as vu,Eg as yu,Ei as bu,Eo as xu,F_ as Su,Fa as Cu,Fc as wu,Fd as Tu,Fh as Eu,Fr as Du,Gc as Ou,Gd as ku,Gi as Au,Gp as ju,Gu as Mu,Hc as Nu,Hf as Pu,Hh as Fu,Hi as Iu,Hm as Lu,Hp as Ru,Hu as zu,I_ as x,Ic as Bu,Ih as Vu,Ip as Hu,Ir as Uu,Ja as Wu,Jc as Gu,Jd as Ku,Ji as qu,Jl as Ju,Jn as Yu,Jo as Xu,Kc as Zu,Kf as Qu,Kh as $u,Ki as ed,Km as td,Kp as nd,Ku as rd,L_ as id,Lf as ad,Lh as od,Lm as sd,Lo as cd,Ls as S,Lu as ld,Md as ud,Mg as dd,Mh as fd,Mi as pd,Mm as md,Mp as hd,Nd as gd,Ng as _d,Ni as vd,Nm as yd,Np as bd,Ns as xd,Oc as Sd,Of as Cd,Os as wd,P_ as Td,Pc as Ed,Pd as Dd,Pi as Od,Pm as kd,Qf as Ad,Qg as jd,Qi as Md,Qn as Nd,Qp as Pd,Qr as Fd,Qs as Id,Rc as Ld,Rd,Rf as zd,Ri as Bd,Rl as Vd,Rr as Hd,Ru as Ud,S_ as Wd,Sc as Gd,Sd as Kd,Sg as qd,Si as Jd,Sp as Yd,Su as Xd,T_ as C,Tc as Zd,Tf as Qd,Ti as $d,To as ef,Ud as tf,Uf as nf,Um as rf,Uo as af,Up as of,Uu as sf,Vc as cf,Vf as lf,Vm as uf,Vr as df,Vu as ff,Wi as pf,Wo as mf,Wu as hf,Xa as gf,Xc as _f,Xd as vf,Xh as w,Xl as yf,Xn as bf,Xp as xf,Ya as Sf,Yc as Cf,Yf as wf,Yl as Tf,Ym as Ef,Yn as Df,Yp as Of,Yu as kf,Zc as Af,Zd as jf,Zf as Mf,Zl as Nf,Zn as Pf,Zp as Ff,__ as T,_c as If,_f as Lf,_i as Rf,_l as zf,_m as Bf,_s as Vf,a_ as Hf,aa as Uf,ac as Wf,am as Gf,ap as Kf,bf as qf,bh as Jf,bi as Yf,bm as Xf,br as Zf,bs as Qf,ca as $f,ci as ep,cl as tp,cs as np,da as rp,di as ip,dp as ap,ds as op,ea as sp,ef as cp,eh as lp,ei as up,eo as dp,fd as fp,ff as pp,fh as mp,fi as hp,fl as gp,fm as _p,fs as vp,g_ as yp,gd as bp,gf as E,gi as xp,gl as Sp,go as Cp,hd as wp,hf as Tp,i_ as Ep,ia as Dp,ih as Op,il as kp,j_ as Ap,jc as jp,jd as Mp,jg as Np,ji as Pp,jl as Fp,jo as Ip,kc as Lp,kd as Rp,kh as zp,ki as Bp,kl as Vp,ko as D,ks as Hp,li as Up,ls as Wp,mc as Gp,mf as Kp,ml as qp,mm as Jp,mp as Yp,ms as O,mu as Xp,na as Zp,ng as Qp,ni as $p,np as em,o_ as tm,oo as nm,op as rm,pd as im,pl as am,pm as om,pp as sm,pu as cm,qf as lm,qi as um,ql as dm,qn as fm,qo as pm,ra as mm,rf as hm,rh as gm,s_ as _m,si as vm,ss as ym,ta as bm,ti as xm,tp as Sm,uh as Cm,ui as wm,um as Tm,va as Em,vc as Dm,vi as Om,vl as km,vm as Am,vu as jm,w_ as k,wo as Mm,wu as Nm,xa as Pm,xf as Fm,xg as Im,xi as Lm,xm as Rm,xr as zm,y_ as A,yc as Bm,yd as Vm,yf as Hm,yh as Um,yi as Wm,ys as Gm,zc as Km,zd as qm,zf as Jm,zi as Ym,zm as Xm,zo as Zm,zp as Qm,zr as $m,zu as eh}from"./beasts.js";import{$i as th,Bi as nh,Ca as rh,Di as ih,Ea as ah,Ei as oh,Gi as sh,Hi as ch,Ii as lh,Ji as uh,Ki as dh,Li as fh,Ni as ph,Oa as mh,Pa as hh,Qo as gh,Sa as _h,Ta as vh,Ti as yh,Ua as bh,Vi as xh,Wa as Sh,Wi as j,Xi as Ch,Ya as wh,Yi as Th,Yo as Eh,Zi as Dh,Zo as Oh,_a as kh,aa as Ah,ao as jh,ba as Mh,ca as Nh,da as Ph,di as Fh,do as Ih,es as Lh,fi as Rh,fo as zh,ga as Bh,go as Vh,hi as Hh,ho as Uh,ia as Wh,io as Gh,ji as Kh,ka as qh,ki as Jh,la as Yh,li as Xh,ma as Zh,mo as Qh,oa as $h,oo as eg,pa as tg,pi as ng,po as rg,qi as ig,rs as ag,sa as og,ua as sg,ui as cg,va as lg,wa as ug,xa as dg,xo as fg,ya as pg,yi as mg,zi as hg,zn as gg}from"./sprites.js";import{n as _g}from"./life.js";import"./view.js";import{Cr as M,Dr as vg,Dt as yg,Er as bg,In as xg,Lt as Sg,M as Cg,Or as wg,Qn as Tg,Qt as Eg,Rt as Dg,St as Og,Tr as kg,Tt as Ag,Zt as jg,_ as Mg,_r as Ng,cr as Pg,ct as Fg,dt as Ig,en as Lg,f as Rg,fr as zg,ft as Bg,gn as Vg,ir as Hg,lr as Ug,m as Wg,or as Gg,ot as Kg,pr as qg,pt as Jg,qn as Yg,r as Xg,rr as Zg,sr as Qg,st as $g,ur as e_,ut as t_,v as n_,vr as r_,wn as i_,wr as a_,wt as o_,x as s_,yn as c_}from"./watch.js";import{S as l_,c as u_}from"./runecut-art.js";var d_={skills:{get:()=>1}},f_=Je(Object.entries(je).filter(([,e])=>e>1).sort((e,t)=>e[1]-t[1]||(e[0]<t[0]?-1:1))[0][0]),p_=[ol,me,el,Ae,Dt,jo,Cn,Uo,Lr,pt,Ja,Ui,jr,Vs,Kc,Sl,Ce,Qr],m_=50,h_=k(zp.filter(e=>e.yields.endsWith(`_shards`)).map(e=>S(e.yields).name.toLowerCase())),g_=Kg.find(e=>`ore:below`in e.fx),__=Ys.filter(e=>e.hearth).map(e=>T(e.name)+` `+e.name.toLowerCase()),v_=_t.filter(e=>e.ages),y_=Wr.get(`grape_wine`)?.ages,b_=Object.keys(op).filter(e=>he(e)&&!Di(e)&&e!==`dye`).map(e=>op[e]),x_=e=>bo.find(t=>t.id===e)?.label??e,S_=Ys.filter(e=>Le().includes(e.id)&&e.bill.length).map(e=>T(e.name)+` `+e.name.toLowerCase()),C_=Ys.filter(e=>((e.capacity??0)>0||(e.heft??0)>0)&&!_c(e.id,e)).map(e=>T(e.name)+` `+e.name.toLowerCase()),w_=()=>{let e=u_.filter(e=>Sg.has(e.kind)).map(e=>`the ${e.label.toLowerCase()}`);return e.length>1?`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`:e.join(``)},T_=e=>Fg(`farmer`).find(t=>e in t.fx)?.name??e,E_=()=>{let e=rm.get(zh),t=(nf.find(t=>t.id===e?.laidIn)?.name??``).toLowerCase();return`<p><b>${fg()}</b>: settlement entrance.</p>
+import{$C as e,$S as t,$_ as n,$a as r,$c as i,$n as a,$o as ee,$w as o,$y as te,A as s,AE as ne,AO as re,A_ as c,Ab as l,Ai as ie,Al as ae,Ap as oe,As as se,Av as ce,Ax as le,Ay as ue,B as de,BD as fe,BO as pe,Ba as me,Bd as he,Bf as ge,Bg as _e,Bh as ve,Bi as ye,Bo as be,Bp as xe,Bs as u,Bx as Se,CD as Ce,Cg as we,Ch as Te,Cl as Ee,Cm as De,Cn as Oe,Co as ke,Cp as Ae,Cr as je,Cv as Me,DD as Ne,D_ as Pe,Dm as Fe,Dp as Ie,Du as Le,Dx as Re,ED as ze,EE as Be,El as Ve,Em as He,Ep as Ue,Ex as We,FD as Ge,FO as Ke,F_ as qe,Ff as Je,Fg as Ye,Fm as Xe,Fo as d,Fx as Ze,Fy as Qe,GE as $e,G_ as et,Gf as tt,Gg as nt,Gm as rt,Go as it,Gp as at,Gr as ot,Gx as st,HC as ct,HD as lt,H_ as ut,Ha as dt,Hg as ft,Hm as pt,Hn as mt,Ho as ht,Hp as f,Hr as gt,Hw as _t,ID as vt,IO as yt,I_ as bt,Ia as xt,Id as St,If as Ct,Ig as wt,Ii as Tt,Im as Et,Io as Dt,Ir as Ot,Iv as kt,Ix as At,Iy as jt,J as Mt,JC as Nt,JE as Pt,J_ as Ft,Ja as It,Jb as Lt,Jc as Rt,Ji as zt,Jn as Bt,Jo as Vt,Js as Ht,Ju as Ut,Jw as Wt,Jx as Gt,KO as Kt,K_ as qt,Ka as Jt,Kg as Yt,Kn as Xt,LC as Zt,LD as Qt,LO as $t,LT as en,L_ as tn,La as nn,Ld as rn,Lf as an,Lg as p,Lm as on,Ln as sn,Lo as m,Lv as cn,Ly as ln,M as un,ME as dn,MO as fn,MS as pn,Mg as mn,Mi as hn,Mm as gn,Mo as _n,Mp as vn,Mt as yn,Mx as bn,ND as xn,NO as Sn,N_ as Cn,Nc as wn,Nd as Tn,Ng as En,Ni as Dn,Nm as On,No as kn,Nv as An,OD as jn,OO as Mn,Ob as Nn,Og as Pn,Om as Fn,Op as In,Ot as Ln,Ox as Rn,PC as zn,PD as Bn,PO as Vn,Pb as Hn,Pg as Un,Pi as Wn,Po as Gn,Pp as Kn,Pv as qn,Px as Jn,QE as Yn,QS as h,Q_ as Xn,Qa as Zn,Qb as Qn,Qc as $n,Qd as er,Qg as tr,Qi as nr,Qn as rr,Qo as ir,Qp as ar,Qr as or,Qv as sr,Qw as cr,RD as lr,RO as ur,RT as dr,Ra as fr,Rd as pr,Rf as mr,Rp as hr,Ru as gr,Rv as _r,Rw as vr,Rx as yr,Ry as br,SD as xr,SE as Sr,Sc as Cr,Sf as wr,Sg as Tr,Sh as Er,Sm as Dr,Sn as Or,So as kr,Sp as Ar,Su as jr,Sx as Mr,TD as Nr,Tg as Pr,Tm as Fr,To as Ir,Tp as Lr,Tr as Rr,Tx as zr,UD as Br,US as Vr,U_ as Hr,Ua as Ur,Uf as Wr,Uh as Gr,Ui as Kr,Uo as qr,Ur as Jr,Uw as Yr,VD as Xr,Va as Zr,Vf as Qr,Vg as $r,Vm as ei,Vo as ti,Vp as ni,Vr as ri,Vs as ii,Vw as ai,Vx as oi,WD as si,WE as ci,WO as li,WS as ui,W_ as di,Wa as fi,Wf as pi,Wh as mi,Wo as hi,Wp as gi,Wr as _i,Ws as vi,Wv as yi,Ww as bi,XD as xi,XE as Si,Xa as Ci,Xb as wi,Xh as Ti,Xi as Ei,Xo as Di,Xp as Oi,Xs as ki,Xw as Ai,Xy as ji,YC as Mi,YE as Ni,YO as Pi,YT as Fi,Y_ as Ii,Yc as Li,Yg as Ri,Yo as zi,Ys as Bi,Yt as Vi,Yw as Hi,Yx as Ui,Yy as Wi,ZS as Gi,Z_ as Ki,Zg as qi,Zo as Ji,Zr as Yi,Zt as Xi,Zw as Zi,_C as Qi,_O as $i,_i as ea,_l as ta,_m as na,_n as ra,_o as ia,aD as aa,aT as oa,aa as sa,ac as ca,ag as la,ao as ua,ap as da,ax as fa,b as pa,bC as ma,bD as ha,bT as ga,bf as _a,bh as va,bi as ya,bl as ba,bm as xa,bu as Sa,cD as Ca,ch as wa,ci as Ta,cl as Ea,co as Da,cr as Oa,cv as ka,cx as Aa,d_ as ja,dd as Ma,df as Na,dg as Pa,dl as Fa,dn as Ia,do as La,dp as Ra,du as za,dv as Ba,dx as Va,eE as Ha,eS as Ua,el as Wa,eo as Ga,er as Ka,ev as qa,ew as Ja,ey as Ya,fC as Xa,fE as Za,fO as Qa,fh as $a,fl as eo,fv as to,fx as no,gC as ro,gE as io,gO as ao,gT as oo,gc as so,gh as co,gl as lo,gm as uo,go as fo,gp as po,gv as mo,gx as ho,hC as go,hD as _o,hE as g,hO as vo,hc as yo,hl as bo,hm as xo,ho as So,hu as Co,hw as _,hx as wo,iT as To,ia as Eo,ib as Do,il as Oo,in as ko,io as Ao,iv as jo,iw as Mo,ix as No,j as Po,jC as Fo,jD as Io,jE as Lo,jO as Ro,j_ as zo,jg as Bo,ji as Vo,jo as Ho,jp as Uo,js as Wo,jv as Go,jx as Ko,kD as qo,kO as Jo,kT as Yo,k_ as Xo,kc as Zo,km as Qo,kp as $o,ku as es,lC as ts,lE as ns,lS as rs,lT as is,lc as as,ll as os,lm as ss,lo as cs,lr as ls,lt as us,lv as ds,lx as fs,mC as ps,mD as ms,mE as hs,mO as gs,mT as _s,ma as vs,mg as ys,mh as bs,ml as xs,mm as Ss,mn as Cs,mo as ws,mp as Ts,mr as Es,mx as Ds,nE as Os,nT as ks,nl as As,nn as js,no as Ms,nr as Ns,nt as Ps,nv as Fs,oT as Is,ob as Ls,oh as Rs,oi as zs,oo as Bs,ot as Vs,ox as Hs,pC as Us,pb as Ws,ph as Gs,pl as Ks,pm as qs,pn as Js,pp as Ys,pu as Xs,px as Zs,qS as Qs,q_ as $s,qa as ec,qf as tc,qo as nc,qp as rc,qs as ic,qw as ac,qy as oc,rO as sc,rS as cc,rT as lc,r_ as uc,ri as dc,rl as fc,rm as pc,rw as mc,rx as hc,sg as gc,sh as _c,si as vc,sl as yc,so as bc,sx as xc,tC as Sc,tT as Cc,tc as wc,tl as Tc,tm as Ec,to as Dc,tr as Oc,tv as kc,tw as Ac,tx as jc,uC as Mc,uD as Nc,uS as v,uT as Pc,ud as Fc,uf as Ic,ug as Lc,ui as Rc,ul as zc,un as Bc,uo as Vc,ur as Hc,us as Uc,uu as Wc,uv as Gc,ux as Kc,vO as qc,vS as Jc,vh as Yc,vi as Xc,vm as Zc,vn as Qc,vp as $c,vv as el,wD as tl,wc as nl,wm as rl,wp as il,wu as al,wx as ol,xg as sl,xl as cl,xm as ll,xo as ul,xp as dl,xu as fl,yC as pl,yD as ml,yg as hl,yh as gl,yl as _l,ym as vl,yo as yl,ys as bl,yx as xl,z as Sl,zD as Cl,za as wl,zd as Tl,zf as El,zg as Dl,zh as Ol,zm as kl,zo as Al,zp as jl,zx as Ml}from"./wildermon.js";import{a as Nl,c as Pl,g as Fl,i as Il,n as Ll,o as Rl,s as zl,t as Bl}from"./keeper.js";import{$c as Vl,$f as Hl,$i as Ul,$m as Wl,$p as Gl,$s as Kl,Ac as ql,Af as Jl,Ag as Yl,Ai as Xl,Al as Zl,Am as Ql,Ap as $l,B_ as eu,Bd as tu,Bf as nu,Bh as y,Bi as ru,Bn as iu,Bu as au,Cg as ou,Ci as su,Cr as cu,D_ as b,Dc as lu,Dd as uu,Dg as du,Di as fu,Do as pu,Ds as mu,Du as hu,Ea as gu,Ec as _u,Ed as vu,Eg as yu,Ei as bu,Eo as xu,F_ as Su,Fa as Cu,Fc as wu,Fd as Tu,Fh as Eu,Fr as Du,Gc as Ou,Gd as ku,Gi as Au,Gp as ju,Gu as Mu,Hc as Nu,Hf as Pu,Hh as Fu,Hi as Iu,Hm as Lu,Hp as Ru,Hu as zu,I_ as x,Ic as Bu,Ih as Vu,Ip as Hu,Ir as Uu,Ja as Wu,Jc as Gu,Jd as Ku,Ji as qu,Jl as Ju,Jn as Yu,Jo as Xu,Kc as Zu,Kf as Qu,Kh as $u,Ki as ed,Km as td,Kp as nd,Ku as rd,L_ as id,Lf as ad,Lh as od,Lm as sd,Lo as cd,Ls as S,Lu as ld,Md as ud,Mg as dd,Mh as fd,Mi as pd,Mm as md,Mp as hd,Nd as gd,Ng as _d,Ni as vd,Nm as yd,Np as bd,Ns as xd,Oc as Sd,Of as Cd,Os as wd,P_ as Td,Pc as Ed,Pd as Dd,Pi as Od,Pm as kd,Qf as Ad,Qg as jd,Qi as Md,Qn as Nd,Qp as Pd,Qr as Fd,Qs as Id,Rc as Ld,Rd,Rf as zd,Ri as Bd,Rl as Vd,Rr as Hd,Ru as Ud,S_ as Wd,Sc as Gd,Sd as Kd,Sg as qd,Si as Jd,Sp as Yd,Su as Xd,T_ as C,Tc as Zd,Tf as Qd,Ti as $d,To as ef,Ud as tf,Uf as nf,Um as rf,Uo as af,Up as of,Uu as sf,Vc as cf,Vf as lf,Vm as uf,Vr as df,Vu as ff,Wi as pf,Wo as mf,Wu as hf,Xa as gf,Xc as _f,Xd as vf,Xh as w,Xl as yf,Xn as bf,Xp as xf,Ya as Sf,Yc as Cf,Yf as wf,Yl as Tf,Ym as Ef,Yn as Df,Yp as Of,Yu as kf,Zc as Af,Zd as jf,Zf as Mf,Zl as Nf,Zn as Pf,Zp as Ff,__ as T,_c as If,_f as Lf,_i as Rf,_l as zf,_m as Bf,_s as Vf,a_ as Hf,aa as Uf,ac as Wf,am as Gf,ap as Kf,bf as qf,bh as Jf,bi as Yf,bm as Xf,br as Zf,bs as Qf,ca as $f,ci as ep,cl as tp,cs as np,da as rp,di as ip,dp as ap,ds as op,ea as sp,ef as cp,eh as lp,ei as up,eo as dp,fd as fp,ff as pp,fh as mp,fi as hp,fl as gp,fm as _p,fs as vp,g_ as yp,gd as bp,gf as E,gi as xp,gl as Sp,go as Cp,hd as wp,hf as Tp,i_ as Ep,ia as Dp,ih as Op,il as kp,j_ as Ap,jc as jp,jd as Mp,jg as Np,ji as Pp,jl as Fp,jo as Ip,kc as Lp,kd as Rp,kh as zp,ki as Bp,kl as Vp,ko as D,ks as Hp,li as Up,ls as Wp,mc as Gp,mf as Kp,ml as qp,mm as Jp,mp as Yp,ms as O,mu as Xp,na as Zp,ng as Qp,ni as $p,np as em,o_ as tm,oo as nm,op as rm,pd as im,pl as am,pm as om,pp as sm,pu as cm,qf as lm,qi as um,ql as dm,qn as fm,qo as pm,ra as mm,rf as hm,rh as gm,s_ as _m,si as vm,ss as ym,ta as bm,ti as xm,tp as Sm,uh as Cm,ui as wm,um as Tm,va as Em,vc as Dm,vi as Om,vl as km,vm as Am,vu as jm,w_ as k,wo as Mm,wu as Nm,xa as Pm,xf as Fm,xg as Im,xi as Lm,xm as Rm,xr as zm,y_ as A,yc as Bm,yd as Vm,yf as Hm,yh as Um,yi as Wm,ys as Gm,zc as Km,zd as qm,zf as Jm,zi as Ym,zm as Xm,zo as Zm,zp as Qm,zr as $m,zu as eh}from"./beasts.js";import{$i as th,Bi as nh,Ca as rh,Di as ih,Ea as ah,Ei as oh,Gi as sh,Hi as ch,Ii as lh,Ji as uh,Ki as dh,Li as fh,Ni as ph,Oa as mh,Pa as hh,Qo as gh,Sa as _h,Ta as vh,Ti as yh,Ua as bh,Vi as xh,Wa as Sh,Wi as j,Xi as Ch,Ya as wh,Yi as Th,Yo as Eh,Zi as Dh,Zo as Oh,_a as kh,aa as Ah,ao as jh,ba as Mh,ca as Nh,da as Ph,di as Fh,do as Ih,es as Lh,fi as Rh,fo as zh,ga as Bh,go as Vh,hi as Hh,ho as Uh,ia as Wh,io as Gh,ji as Kh,ka as qh,ki as Jh,la as Yh,li as Xh,ma as Zh,mo as Qh,oa as $h,oo as eg,pa as tg,pi as ng,po as rg,qi as ig,rs as ag,sa as og,ua as sg,ui as cg,va as lg,wa as ug,xa as dg,xo as fg,ya as pg,yi as mg,zi as hg,zn as gg}from"./sprites.js";import{n as _g}from"./life.js";import"./view.js";import{Cr as M,Dr as vg,Dt as yg,Er as bg,In as xg,Lt as Sg,M as Cg,Or as wg,Qn as Tg,Qt as Eg,Rt as Dg,St as Og,Tr as kg,Tt as Ag,Zt as jg,_ as Mg,_r as Ng,cr as Pg,ct as Fg,dt as Ig,en as Lg,f as Rg,fr as zg,ft as Bg,gn as Vg,ir as Hg,lr as Ug,m as Wg,or as Gg,ot as Kg,pr as qg,pt as Jg,qn as Yg,r as Xg,rr as Zg,sr as Qg,st as $g,ur as e_,ut as t_,v as n_,vr as r_,wn as i_,wr as a_,wt as o_,x as s_,yn as c_}from"./watch.js";import{S as l_,c as u_}from"./runecut-art.js";var d_={skills:{get:()=>1}},f_=$t(Object.entries(Jo).filter(([,e])=>e>1).sort((e,t)=>e[1]-t[1]||(e[0]<t[0]?-1:1))[0][0]),p_=[Ce,lt,ze,qo,lr,xn,Bn,Io,Ne,si,ms,ml,tl,_o,ha,Xr,Nr,Br],m_=50,h_=k(zp.filter(e=>e.yields.endsWith(`_shards`)).map(e=>S(e.yields).name.toLowerCase())),g_=Kg.find(e=>`ore:below`in e.fx),__=Mi.filter(e=>e.hearth).map(e=>T(e.name)+` `+e.name.toLowerCase()),v_=di.filter(e=>e.ages),y_=et.get(`grape_wine`)?.ages,b_=Object.keys(op).filter(e=>ut(e)&&!Ki(e)&&e!==`dye`).map(e=>op[e]),x_=e=>ta.find(t=>t.id===e)?.label??e,S_=Mi.filter(e=>es().includes(e.id)&&e.bill.length).map(e=>T(e.name)+` `+e.name.toLowerCase()),C_=Mi.filter(e=>((e.capacity??0)>0||(e.heft??0)>0)&&!ns(e.id,e)).map(e=>T(e.name)+` `+e.name.toLowerCase()),w_=()=>{let e=u_.filter(e=>Sg.has(e.kind)).map(e=>`the ${e.label.toLowerCase()}`);return e.length>1?`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`:e.join(``)},T_=e=>Fg(`farmer`).find(t=>e in t.fx)?.name??e,E_=()=>{let e=rm.get(zh),t=(nf.find(t=>t.id===e?.laidIn)?.name??``).toLowerCase();return`<p><b>${fg()}</b>: settlement entrance.</p>
     <ul>
       <li>Build: point at a tile edge on the ground, <b>Plan fence</b>, <b>${e?.name}</b>; feed with <b>Build fence</b>.
       Material: ${t} only. Bill: ${L(Object.entries(Qm(e?.laidIn??``,zh).total))}.</li>
       <li>No door, no lock, see-through. People, carts and wildermon pass. Nothing rests on its lintel.</li>
       <li>Lights while a citizen stands within ${Uh} of a tile of the middle of its opening: the founder, or a rank
-      with <b>${_.gate.label}</b>, of a settlement whose border takes in the tile on either side.
-      Strangers, ranks without ${_.gate.label} and wildermon do not light it.</li>
+      with <b>${g.gate.label}</b>, of a settlement whose border takes in the tile on either side.
+      Strangers, ranks without ${g.gate.label} and wildermon do not light it.</li>
       <li>Light up: ${Vh} s. Go out: ${rg} s after the last citizen leaves.</li>
       <li>Lit after dark: light ${Qh} tiles round its opening. No other effect.</li>
       <li>Island: the member lists of settlements with a rune gate are sent to every player ashore.</li>
-    </ul>`},D_=()=>{let e=Kf.filter(e=>e.low).map(e=>e.name.toLowerCase()).map(e=>`${T(e)} ${e}`);return e.length<2?e[0]??``:`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`},O_=()=>k(Object.entries(Yp(Jm.id,`roof`,bd(void 0)).total).map(([e,t])=>`${t} ${Pt(e,t)}`)),k_=()=>k(Object.entries(Qm(Jm.id,`solid`).total).map(([e,t])=>`${t} ${Pt(e,t)}`)),A_=()=>sm(Yp(zd.id),Pt,zd.id),j_=()=>k(Object.values(zd.extra??{}).map(e=>e.toLowerCase())),M_=()=>k(Kf.filter(e=>Hu(Jm,{wall:e.id})).map(e=>e.id===`solid`?`solid wall`:e.name.toLowerCase())),N_=()=>Fg(`farmer`).filter(e=>!(`rotate:plant_seed`in e.fx)&&Object.keys(e.fx).some(e=>/:(plant_seed|harvest_crop)$/.test(e)||e.startsWith(`plus:`))),P_=()=>`${+(450/60).toFixed(1)} minutes`,N=e=>`×${+e.toFixed(2)}`,P=e=>{for(let t of[2,3,4,5,6,8,10,12,20]){let n=Math.round(e*t);if(n>=1&&n<t&&Math.abs(e*t-n)<1e-6)return`${n}/${t}`}return b(e)},F=e=>{let t=Math.round(e),n=(e,t)=>`${e} ${t}${e===1?``:`s`}`;if(t<90)return n(t,`second`);if(t<600)return n(Math.round(t/30)/2,`minute`);let r=Math.round(t/60);if(r<60)return n(r,`minute`);if(r<120)return r===60?n(1,`hour`):`${n(1,`hour`)} ${n(r-60,`minute`)}`;let i=Math.round(r/15)/4;return i>=24&&i%24==0?n(i/24,`day`):n(i,`hour`)},I=(e,t)=>Hp(e,t,!0);function F_(){let e=ba.map(e=>{let t=rs[e],n=e===`dark`?`a weapon, armour or a shield (wielded or worn)`:e===`ice`?`armour (worn)`:C((t?.into??[]).map(e=>e.replace(/_/g,` `)));return`<li><b>${A(e)}</b> into ${n}: ${(t?.label??``).toLowerCase()} ${t?.say(1)??``} at strength 100%.</li>`}).join(`
+    </ul>`},D_=()=>{let e=Kf.filter(e=>e.low).map(e=>e.name.toLowerCase()).map(e=>`${T(e)} ${e}`);return e.length<2?e[0]??``:`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`},O_=()=>k(Object.entries(Yp(Jm.id,`roof`,bd(void 0)).total).map(([e,t])=>`${t} ${gr(e,t)}`)),k_=()=>k(Object.entries(Qm(Jm.id,`solid`).total).map(([e,t])=>`${t} ${gr(e,t)}`)),A_=()=>sm(Yp(zd.id),gr,zd.id),j_=()=>k(Object.values(zd.extra??{}).map(e=>e.toLowerCase())),M_=()=>k(Kf.filter(e=>Hu(Jm,{wall:e.id})).map(e=>e.id===`solid`?`solid wall`:e.name.toLowerCase())),N_=()=>Fg(`farmer`).filter(e=>!(`rotate:plant_seed`in e.fx)&&Object.keys(e.fx).some(e=>/:(plant_seed|harvest_crop)$/.test(e)||e.startsWith(`plus:`))),P_=()=>`${+(450/60).toFixed(1)} minutes`,N=e=>`×${+e.toFixed(2)}`,P=e=>{for(let t of[2,3,4,5,6,8,10,12,20]){let n=Math.round(e*t);if(n>=1&&n<t&&Math.abs(e*t-n)<1e-6)return`${n}/${t}`}return b(e)},F=e=>{let t=Math.round(e),n=(e,t)=>`${e} ${t}${e===1?``:`s`}`;if(t<90)return n(t,`second`);if(t<600)return n(Math.round(t/30)/2,`minute`);let r=Math.round(t/60);if(r<60)return n(r,`minute`);if(r<120)return r===60?n(1,`hour`):`${n(1,`hour`)} ${n(r-60,`minute`)}`;let i=Math.round(r/15)/4;return i>=24&&i%24==0?n(i/24,`day`):n(i,`hour`)},I=(e,t)=>Hp(e,t,!0);function F_(){let e=Lc.map(e=>{let t=Pa[e],n=e===`dark`?`a weapon, armour or a shield (wielded or worn)`:e===`ice`?`armour (worn)`:C((t?.into??[]).map(e=>e.replace(/_/g,` `)));return`<li><b>${A(e)}</b> into ${n}: ${(t?.label??``).toLowerCase()} ${t?.say(1)??``} at strength 100%.</li>`}).join(`
       `);return`<li><b>Infuse into</b> (a mote's menu, at an enchanter's plinth): 3 motes of one element into a thing it goes into, one element at a time, for 7 days;
-      trains elementalism a full action. Strength = elementalism ÷ 100 × motes' QL ÷ 100 (×${1+Zi} for the element you are attuned to) of each element's most:</li>
+      trains elementalism a full action. Strength = elementalism ÷ 100 × motes' QL ÷ 100 (×${1+gc} for the element you are attuned to) of each element's most:</li>
       ${e}
-      <li><b>Attunement</b>: the element you collected most of over the last 7 days: +1 mote a swirl of it, +${b(Zi)} strength infusing it.</li>
-      <li><b>Sense mote swirls</b> (a tile's menu, once an hour): swirls within 20 + ${$a} × elementalism tiles (${Wi(100)} at 100) on the map for
-      10 minutes; trains elementalism.</li>`}function I_(){let e=Un.filter(e=>e.deep);return`<li>Beam reach: speed ×${Js(0)} at Sailing 0, ×${Js(100)} at 100. A turn through the wind (a tack or a gybe): ${ma(1)} s at ×${so} speed at Sailing 1,
-      ${ma(100)} s at 100.</li>
-      <li>Gale: wind over ${ka}. Below Sailing 30 a hull takes 1 damage per 10 tiles sailed or rowed in one. A rowing boat does not put out in a gale.</li>
-      <li>Training: per tile at the helm; a gale tile ×2, a close-hauled tile ×${na}.</li>
-      <li>Hold of the boat at your helm: ×${Ss(100)} at Sailing 100 (×(1 + ${Ao} × Sailing ÷ 100), in whole things).</li>
-      <li><b>Rigging set</b> (${B(`make_${Uc}`)}): <b>Fit the rigging</b> to a sailing boat or caravel: speed +${b(us)}, 10° closer to the wind.</li>
-      <li>Sails: the QL of the sailcloth they were made of: speed +${b(Ra)} at QL 100, in proportion below.</li>
+      <li><b>Attunement</b>: the element you collected most of over the last 7 days: +1 mote a swirl of it, +${b(gc)} strength infusing it.</li>
+      <li><b>Sense mote swirls</b> (a tile's menu, once an hour): swirls within 20 + ${ys} × elementalism tiles (${hl(100)} at 100) on the map for
+      10 minutes; trains elementalism.</li>`}function I_(){let e=l.filter(e=>e.deep);return`<li>Beam reach: speed ×${wo(0)} at Sailing 0, ×${wo(100)} at 100. A turn through the wind (a tack or a gybe): ${Mr(1)} s at ×${Ds} speed at Sailing 1,
+      ${Mr(100)} s at 100.</li>
+      <li>Gale: wind over ${Kc}. Below Sailing 30 a hull takes 1 damage per 10 tiles sailed or rowed in one. A rowing boat does not put out in a gale.</li>
+      <li>Training: per tile at the helm; a gale tile ×2, a close-hauled tile ×${xc}.</li>
+      <li>Hold of the boat at your helm: ×${ho(100)} at Sailing 100 (×(1 + ${Hs} × Sailing ÷ 100), in whole things).</li>
+      <li><b>Rigging set</b> (${B(`make_${no}`)}): <b>Fit the rigging</b> to a sailing boat or caravel: speed +${b(Va)}, 10° closer to the wind.</li>
+      <li>Sails: the QL of the sailcloth they were made of: speed +${b(Zs)} at QL 100, in proportion below.</li>
       <li>From a boat over water deeper than ${w(40)} m: a line brings up only ${k(e.map(e=>`${e.name.toLowerCase()} (${w(e.depth)} m, fishing ${e.level})`))};
-      chance a fish stays on ×${zs}. A net there: ×${Dc} the fish of one from the shore.</li>
-      <li><b>Sound the depth</b> (from a boat, ${F(j(f.get(`sound_depth`)?.baseTime??0,20))}): depth of every water tile within 5 tiles, on the map for
-      5 minutes; trains Sailing.</li>`}function L_(){return`<li>Rope per lay-up (${Jt.map(e=>c.get(e)?.label.toLowerCase()).join(`, `)}): ${yc(0)}, +1 per 30 levels of ropemaking (${yc(100)} at 100).</li>
-      <li>Ropemaking jobs: time per action ×${_a(100).toFixed(2)} at 100 (−${b(Ac)} per level), after the floor.</li>
-      <li>Failed lay-up above ropemaking 50: ${b(Mi)} of its fibre damaged (rounded up), the rest untouched.</li>
-      <li><b>Rope walk</b> (${B(`make_${Cs}`)}; ${v(Cs).w}×${v(Cs).h} subtiles): a lay-up within ${e} tiles of it: time ×${lc}, +5 QL.</li>
-      <li>Rope QL into what it is built into, by mass of rope and thick rope: boats ${b(te)}, traps ${b(Ba)}.</li>
+      chance a fish stays on ×${Aa}. A net there: ×${fs} the fish of one from the shore.</li>
+      <li><b>Sound the depth</b> (from a boat, ${F(j(s.get(`sound_depth`)?.baseTime??0,20))}): depth of every water tile within 5 tiles, on the map for
+      5 minutes; trains Sailing.</li>`}function L_(){return`<li>Rope per lay-up (${Ai.map(e=>f.get(e)?.label.toLowerCase()).join(`, `)}): ${is(0)}, +1 per 30 levels of ropemaking (${is(100)} at 100).</li>
+      <li>Ropemaking jobs: time per action ×${Pc(100).toFixed(2)} at 100 (−${b(lc)} per level), after the floor.</li>
+      <li>Failed lay-up above ropemaking 50: ${b(Zi)} of its fibre damaged (rounded up), the rest untouched.</li>
+      <li><b>Rope walk</b> (${B(`make_${To}`)}; ${_(To).w}×${_(To).h} subtiles): a lay-up within ${Ac} tiles of it: time ×${oa}, +5 QL.</li>
+      <li>Rope QL into what it is built into, by mass of rope and thick rope: boats ${b(Cc)}, traps ${b(ks)}.</li>
       <li><b>Twine</b>: ${B(`make_twine`)}, 3 a go. <b>Sailcloth</b>: ${B(`make_sailcloth`)} at a loom; the sails of a sailing boat
       (${V(`make_sailing_boat`,`sailcloth`)}) and a caravel (${V(`make_caravel`,`sailcloth`)}).</li>
-      <li><b>Hammock</b> (${B(`make_hammock`)}): a bed, rest ${ac} (bed ${v(`bed`).bed}, tent ${v(`tent`).bed}).</li>
-      <li><b>Bell rope</b> (${B(`make_${ln}`)}): carried, needed to ring a bell; heard within 10 tiles + ${dt} per QL
-      (${wo(100)} at QL 100): workers further off are not called, citizens further off not told.</li>
-      <li><b>Lead rope</b> (${B(`make_${Bi}`)}): carried, mount a tamed wildermon with no saddle and bridle; speed ×${Ti}.</li>
-      <li><b>Twine snare</b> (${B(`make_twine_snare`)}): holds up to taming ${qi.twine_snare.holds}, reach ${qi.twine_snare.reach} tiles; used up by its first catch.</li>`}var L=e=>mu(e,!0),R_=e=>{let t=R(e);return`<b>${t.label}</b>, ${B(e)} into ${I(t.result,t.count??1)}`},z_=`+${+(Sn*100).toFixed(4)}%`,B_=`${z_} per soul strength level over 20`,V_=(e,t)=>`+${eu(e,t,1).toFixed(1)}`,H_=Array.from({length:5},(e,t)=>1+t),U_=[1,50,100],W_=mf.get(`short_sword`),G_=[1,30,50],K_=e=>String(+e.toFixed(2)),q_=[0,50,100],J_=e=>Math.round(Gc(q_[1],ds[0],e)),Y_=()=>{let e=nf.find(e=>e.id===`stained_glass`);return e?$l(e):``},X_=e=>rm.get(e)?.fittings?.find(([e])=>e===`glass`)?.[1]??0,R=e=>{let t=c.get(e);if(!t)throw Error(`The help names a recipe there is not: ${e}`);return t},Z_={garment:`a garment`,banner:`a banner`,sail:`a sailing boat`,ship:`a caravel`,wall:`a side of a wall`,floor:`a tile of floor`},Q_=e=>{let t=Mp[e];if(!t)throw Error(`The help names an enchantment there is not: ${e}`);return jf(t,hm(t,100))},z=e=>x.get(e)?.name??e,$_=[0,1],ev=`${b($_[0])}–${b($_[1])}: from brushing and feeding; raises breeding odds`;function tv(){let t=[[1,20],[20,40],[50,50],[90,100]],n=Kg.find(e=>`burn:secs`in e.fx),r=Kg.find(e=>`burn:rate`in e.fx),i=wi&&n&&r?` Swung by a Kindler: counts as their burn. Lasts ${N(wi.fx.long)} as long while ${wi.name} holds
-      (${wi.fx.secs} s); +${b(n.fx[`burn:secs`]-1)} duration with ${n.name}; +${b(r.fx[`burn:rate`]-1)}
-      damage a second with ${r.name}.`:``,a=ud.map(e=>`<li><b>${e.name}</b>: ${B(`make_${e.scroll}`)}; on ${tu[e.on]}.
-      QL 100: ${Mc(e,100)} Scales with QL; QL 50: ${Mc(e,50)}
-      ${e.effect===`burn`?i:``}</li>`).join(``),o=ud[0];return`<h4>Scrolls</h4>
+      <li><b>Hammock</b> (${B(`make_hammock`)}): a bed, rest ${Hi} (bed ${_(`bed`).bed}, tent ${_(`tent`).bed}).</li>
+      <li><b>Bell rope</b> (${B(`make_${Wt}`)}): carried, needed to ring a bell; heard within 10 tiles + ${ac} per QL
+      (${Is(100)} at QL 100): workers further off are not called, citizens further off not told.</li>
+      <li><b>Lead rope</b> (${B(`make_${o}`)}): carried, mount a tamed wildermon with no saddle and bridle; speed ×${cr}.</li>
+      <li><b>Twine snare</b> (${B(`make_twine_snare`)}): holds up to taming ${vl.twine_snare.holds}, reach ${vl.twine_snare.reach} tiles; used up by its first catch.</li>`}var L=e=>mu(e,!0),R_=e=>{let t=R(e);return`<b>${t.label}</b>, ${B(e)} into ${I(t.result,t.count??1)}`},z_=`+${+(zn*100).toFixed(4)}%`,B_=`${z_} per soul strength level over 20`,V_=(e,t)=>`+${eu(e,t,1).toFixed(1)}`,H_=Array.from({length:5},(e,t)=>1+t),U_=[1,50,100],W_=mf.get(`short_sword`),G_=[1,30,50],K_=e=>String(+e.toFixed(2)),q_=[0,50,100],J_=e=>Math.round(ma(q_[1],ro[0],e)),Y_=()=>{let e=nf.find(e=>e.id===`stained_glass`);return e?$l(e):``},X_=e=>rm.get(e)?.fittings?.find(([e])=>e===`glass`)?.[1]??0,R=e=>{let t=f.get(e);if(!t)throw Error(`The help names a recipe there is not: ${e}`);return t},Z_={garment:`a garment`,banner:`a banner`,sail:`a sailing boat`,ship:`a caravel`,wall:`a side of a wall`,floor:`a tile of floor`},Q_=e=>{let t=Mp[e];if(!t)throw Error(`The help names an enchantment there is not: ${e}`);return jf(t,hm(t,100))},z=e=>x.get(e)?.name??e,$_=[0,1],ev=`${b($_[0])}–${b($_[1])}: from brushing and feeding; raises breeding odds`;function tv(){let e=[[1,20],[20,40],[50,50],[90,100]],t=Kg.find(e=>`burn:secs`in e.fx),n=Kg.find(e=>`burn:rate`in e.fx),r=or&&t&&n?` Swung by a Kindler: counts as their burn. Lasts ${N(or.fx.long)} as long while ${or.name} holds
+      (${or.fx.secs} s); +${b(t.fx[`burn:secs`]-1)} duration with ${t.name}; +${b(n.fx[`burn:rate`]-1)}
+      damage a second with ${n.name}.`:``,i=ud.map(e=>`<li><b>${e.name}</b>: ${B(`make_${e.scroll}`)}; on ${tu[e.on]}.
+      QL 100: ${dc(e,100)} Scales with QL; QL 50: ${dc(e,50)}
+      ${e.effect===`burn`?r:``}</li>`).join(``),a=ud[0];return`<h4>Scrolls</h4>
     <ul>
-      <li>Written at the crafting window with <b>enchanting</b>, one recipe per enchantment, at ${U(`make_${o.scroll}`)}.</li>
-      <li>Every scroll shut until its <b>Formula</b> is read: greyed, padlocked, "${s(c.get(`make_${o.scroll}`))}".
+      <li>Written at the crafting window with <b>enchanting</b>, one recipe per enchantment, at ${U(`make_${a.scroll}`)}.</li>
+      <li>Every scroll shut until its <b>Formula</b> is read: greyed, padlocked, "${Ec(f.get(`make_${a.scroll}`))}".
       A Formula: per butchering, ${k(cf(`formula`).map(e=>`${d[e.kind]?.name.toLowerCase()??e.kind} ${b(e.odds)}`))}; one not read first.
       <b>${Km.formula.label}</b>: opens it for good, Formula used up; already open: not read ("${Km.formula.known}").</li>
       <li>Quality (QL): the usual craft check, capped at the papyrus sheet's QL.</li>
       <li>Failure: motes lost; the sheet takes 25 damage (spread over its pile's sheets); a sheet that would reach 100 is used up.</li>
     </ul>
-    <ul>${a}</ul>
+    <ul>${i}</ul>
     <h4>Enchanter's plinth</h4>
     <ul>
-      <li>Enchant is done standing within ${e} tiles of the middle of an <b>enchanter's plinth</b> on the ground; writing a scroll needs none.</li>
+      <li>Enchant is done standing within ${Ac} tiles of the middle of an <b>enchanter's plinth</b> on the ground; writing a scroll needs none.</li>
       <li>Bill: ${B(`make_${Rp}`)}. Built with a trowel at ${U(`make_${Rp}`)}. Gathers moss like a statue.</li>
       <li>Night light: ${bp} tiles at rest, ${wp} tiles while somebody enchants at it.</li>
     </ul>
     <h4>Enchant</h4>
     <ul>
-      <li><b>Enchant</b> on a scroll in the pack, then pick the target in the pack. Melee weapon: ${$i()} (not a bow or thrown weapon).
-      Bow: ${k(Ai.map(e=>S(e).name.toLowerCase()))}.</li>
+      <li><b>Enchant</b> on a scroll in the pack, then pick the target in the pack. Melee weapon: ${vc()} (not a bow or thrown weapon).
+      Bow: ${k(Yi.map(e=>S(e).name.toLowerCase()))}.</li>
       <li>Chance: average of enchanting and scroll QL, as a percent; min ${b(Dd)}, max ${b(Tu)}
-      (${t.map(([e,t])=>`${b(vf(e,t))} at enchanting ${e} with a QL ${t} scroll`).join(`; `)}).</li>
+      (${e.map(([e,t])=>`${b(vf(e,t))} at enchanting ${e} with a QL ${t} scroll`).join(`; `)}).</li>
       <li>Enchantment QL: that average × ${E} to ${Number((E+Lf).toFixed(2))}, + 1; capped at the scroll's QL and the
       weapon's QL. The log names the cap that held.</li>
       <li>Failure: 30 damage to the weapon; ${b(gd)} chance it breaks outright. A weapon at 100 damage is gone.</li>
       <li>The scroll is used up either way.</li>
-      <li>One enchantment per weapon, shown in its name (Sword (${o.name})) and on Examine with its QL.</li>
-      <li>Trains <b>enchanting</b> every action; a failed action ${b(Ke)} as much.</li>
+      <li>One enchantment per weapon, shown in its name (Sword (${a.name})) and on Examine with its QL.</li>
+      <li>Trains <b>enchanting</b> every action; a failed action ${b(Zt)} as much.</li>
     </ul>
     <h4>Weapon effects</h4>
     <ul>
@@ -78,7 +78,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>On every blow with the weapon: ${k(ud.filter(e=>e.effect===`swing`||e.effect===`crit`||e.effect===`smite`).map(e=>e.name))}.</li>
       <li>Gale: % off swing time (${Q_(`gale`)} at QL 100), applied last, multiplies with tired or wounded arms and a Berserker's Wild Strength or Adrenaline.</li>
       <li>Nightblade: points added to critical chance (${Q_(`nightblade`)} at QL 100), on top of skill and a Skirmisher's Keen Edge.</li>
-      <li>Sunstrike: multiplies with every other damage change. Hostile monsters: ${Ps()}.</li>
+      <li>Sunstrike: multiplies with every other damage change. Hostile monsters: ${Ta()}.</li>
       <li>Leeching: health on top of a Berserker's Thirst for Blood.</li>
       <li>Farsight: multiplies with the bow's range, its maker's mark and an Archer's Long Draw.</li>
       <li>Worn pieces add up: ${k(ud.filter(e=>Ku[e.effect]!==void 0).map(e=>`${e.name} to ${b(Ku[e.effect]??0)} at most`))} in total; each multiplies with every other change to a blow
@@ -91,7 +91,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Tools</h4>
     <ul>
-      <li>Action tools: ${k([...Do()].map(e=>S(e).name.toLowerCase()))}. A weapon takes
+      <li>Action tools: ${k([...zs()].map(e=>S(e).name.toLowerCase()))}. A weapon takes
       ${k(ud.filter(e=>e.on===`tool`).map(e=>e.name))} only if it is one of these.</li>
       <li>Several of a tool carried: the one best at the action is used, and its enchantment counts.</li>
       <li>Swiftwork: % off time per action (${Q_(`swiftwork`)} at QL 100) after the floor; multiplies with time-per-action perks, a piece standing near and Steady Hands.</li>
@@ -141,7 +141,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Traps, nets, beds</h4>
     <ul>
-      <li>Snarecraft: multiplies a trap's catch chance after its QL, the wildermon's wariness and timid or hunter; max ${cp(po)}.
+      <li>Snarecraft: multiplies a trap's catch chance after its QL, the wildermon's wariness and timid or hunter; max ${cp(Zc)}.
       Creel: multiplies fish chance after maker's mark. Enchanted in place or in the pack; kept through pickup and set-down.</li>
       <li>Netmender: multiplies a drag's average haul after a Fisher's Full Net and the net's maker's mark; its fish % × 5 off
       drag wear on the net, alongside Truesteel and perks.</li>
@@ -155,78 +155,78 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       fighting at any distance from you, as with Love's Steady Herd.</li>
       <li>Both go on the saddle or bridle in the pack, ride on the mount when saddled and return to the pack with the tack.
       An enchanted saddle or bridle is its own pile, never merged with plain ones.</li>
-    </ul>`}function nv(){let t=Object.values(d).filter(e=>e.milk),n=t.filter(e=>xo(e.id)>=5).map(e=>e.name),r=t.filter(e=>xo(e.id)<5),i=S(`milk_bucket`),a=e=>{let t=S(e),n=Uu.filter(t=>dv(e,t)>0).map(t=>`${b(dv(e,t))} ${$m[t].toLowerCase()}`);return`${t.drink?`${b(t.drink)} of thirst`:`${b(t.food??0)} of the food bar`}, ${k(n)}`},o=e=>P((S(e).decay??1)/(i.decay??1));return`
+    </ul>`}function nv(){let e=Object.values(d).filter(e=>e.milk),t=e.filter(e=>na(e.id)>=5).map(e=>e.name),n=e.filter(e=>na(e.id)<5),r=S(`milk_bucket`),i=e=>{let t=S(e),n=Uu.filter(t=>dv(e,t)>0).map(t=>`${b(dv(e,t))} ${$m[t].toLowerCase()}`);return`${t.drink?`${b(t.drink)} of thirst`:`${b(t.food??0)} of the food bar`}, ${k(n)}`},a=e=>P((S(e).decay??1)/(r.decay??1));return`
     <h3>Milk, butter and cheese</h3>
     <h4>Milking</h4>
     <ul>
-      <li>Who: a tamed, grown female ${C(t.map(e=>e.name))}. Action: <b>Milk</b>, once ${b(Gs)} of its milk has come back; takes all of it.</li>
-      ${t.map(e=>`<li>${e.name}: milk back in full in ${F(1/(e.fleece??1))}.</li>`).join(``)}
-      ${n.length?`<li>${C(n)}: fills an empty bucket per milking: <b>bucket of milk</b>, 5 litres.</li>`:``}
-      ${r.map(e=>`<li>${e.name}: ${xo(e.id)} litres per milking, into an empty bucket or a
+      <li>Who: a tamed, grown female ${C(e.map(e=>e.name))}. Action: <b>Milk</b>, once ${b(xo)} of its milk has come back; takes all of it.</li>
+      ${e.map(e=>`<li>${e.name}: milk back in full in ${F(1/(e.fleece??1))}.</li>`).join(``)}
+      ${t.length?`<li>${C(t)}: fills an empty bucket per milking: <b>bucket of milk</b>, 5 litres.</li>`:``}
+      ${n.map(e=>`<li>${e.name}: ${na(e.id)} litres per milking, into an empty bucket or a
       <b>part bucket of milk</b>; full at 5 litres, the excess lost; quality (QL) averaged by litres.</li>`).join(``)}
     </ul>
     <h4>What milk makes</h4>
     <ul>
-      <li>Bucket of milk: ${i.charges??0} drinks, each ${a(`milk_bucket`)}.</li>
+      <li>Bucket of milk: ${r.charges??0} drinks, each ${i(`milk_bucket`)}.</li>
       <li>Barrel: keeps its QL, averaged by litres with milk already there (see Brewing).</li>
       <li>Cheese: pressed in a clay bowl (${U(`make_cheese`)}): ${H(`make_cheese`)} <b>cheeses</b>. Returns a <b>bucket of whey</b>
       (5 litres).</li>
-      <li>Butter: churned within ${e} tiles of a <b>butter churn</b> on the ground (${U(no)}): ${H(no)}
+      <li>Butter: churned within ${Ac} tiles of a <b>butter churn</b> on the ground (${U(Ss)}): ${H(Ss)}
       pats of <b>butter</b>. Returns the bucket empty. Churn: ${(x.get(R(`make_butter_churn`).skill)?.name??``).toLowerCase()},
-      ${B(`make_${Pa}`)}.</li>
+      ${B(`make_${qs}`)}.</li>
       <li>Failed cheese or butter: bucket of milk damaged by its QL (see Crafting, <i>Failure</i>).</li>
       <li>Pastry: ${V(`bake_pastry`,`butter`)} pats of butter + ${V(`bake_pastry`,`dough`)} round of dough, at a lit fire or oven
       (${U(`bake_pastry`)}): ${H(`bake_pastry`)} <b>pastries</b>.</li>
     </ul>
     <h4>Food values</h4>
     <ul>
-      <li>Cheese: ${a(`cheese`)}. Butter (pat): ${a(`butter`)}. Pastry: ${a(`pastry`)}.</li>
-      <li>Rot rate on the ground, against a bucket of milk: cheese ${o(`cheese`)}, butter ${o(`butter`)}.</li>
+      <li>Cheese: ${i(`cheese`)}. Butter (pat): ${i(`butter`)}. Pastry: ${i(`pastry`)}.</li>
+      <li>Rot rate on the ground, against a bucket of milk: cheese ${a(`cheese`)}, butter ${a(`butter`)}.</li>
     </ul>
     <h4>Whey</h4>
     <ul>
-      <li>Feed to any wildermon you keep: fills ${b(vs)} of its hunger (one item of its own diet: ${b(Is)}). Bucket returned empty.</li>
+      <li>Feed to any wildermon you keep: fills ${b(uo)} of its hunger (one item of its own diet: ${b(Da)}). Bucket returned empty.</li>
       <li>Drink: ${b(S(`whey_bucket`).drink??0)} of thirst a litre. Can be poured into a barrel or tipped out. Rots as fast as a bucket of milk.</li>
-    </ul>`}var rv=[25,50,100],B=(e,t=!0)=>mu(R(e).inputs.map(e=>[e.item,e.count??1]),t),V=(e,t)=>{let n=R(e).inputs.find(e=>e.item===t);if(!n)throw Error(`The help says ${e} takes ${t}, and it does not.`);return n.litres??n.count??1},iv=e=>{let t=R(e).inputs.find(e=>e.litres);if(!t)throw Error(`The help says ${e} takes a liquid, and it does not.`);return`${t.litres} L ${op[Qf[t.item].liquid]}`},H=e=>R(e).count??1,U=e=>{let t=R(e);return`${(x.get(t.skill)?.name??t.skill).toLowerCase()} ${t.difficulty??0}`},W=e=>{let t=Xf.get(e);if(!t)throw Error(`The help names a material there is not: ${e}`);return t},av=e=>Eu[e],ov=e=>1-$u(av(e).roll,1),sv=e=>{let t=0;for(let n=1;n<=48;n++){if(t=Math.min(12,t+e),t>=8)return n;t=Math.max(0,t-1)}return null},cv=e=>`${e} time${e===1?``:`s`}`,lv=2,uv=[1,2],dv=(e,t)=>S(e).feeds?.[t]??0,fv=rm.get(`counter`)??{factor:1,fittings:[]},pv=fv.fittings?.find(([e])=>e===`hinge`)?.[1]??0,G=100,mv=1,hv=3600,gv=()=>k((c.get(`brew_cooling_draught`)?.inputs??[]).map(e=>e.litres?`${e.litres} L from a ${S(e.item).name.toLowerCase()}`:Hp(e.item,e.count??1,!0))),K=e=>`${String(Math.floor(e)).padStart(2,`0`)}:${String(Math.round(e%1*60)).padStart(2,`0`)}`,_v=Object.values(d).filter(e=>e.glow),vv=Object.values(d).filter(e=>e.wound===`burn`),yv=18/24,q=e=>x.get(e)?.start??1,J=100,bv=100,xv=D.plate.burden*W(`iron`).weight,Sv=e=>Math.round(100/(Qd(e)*W(`copper`).wear)/10)*10,Cv=80,wv=90,Tv=e=>Math.ceil(Cv/Xt(e).healed),Ev=e=>`${+(Cv*Xt(e).cost).toFixed(1)} points`,Dv=Object.values(kf),Ov=`${E} to ${+(E+Lf).toFixed(2)} times`,kv=1,Av=e=>String(+(e/10).toFixed(2)),jv=rm.get(`railing`)??{factor:0},Mv=()=>{let e=[...new Set(nf.map(e=>e.heft))].sort((e,t)=>e-t),t=e=>e.length<2?e[0]??``:`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`;return e.map(n=>`${nu[n]} (${k(nf.filter(e=>e.heft===n).map(e=>e.name.toLowerCase()))}) goes over ${n===e[0]?`anything`:n===e[e.length-1]?`${nu[n]} only`:t(e.filter(e=>e>=n).map(e=>nu[e]))}`).join(`; `)},Nv=()=>[`log`,`marble`].map(e=>`${L(Object.entries(ap(e).needed))} in ${e}`).join(`, `),Y=O.map((e,t)=>t).slice(1),Pv=O.findIndex(e=>e.name===`supreme`),Fv=(()=>{let e=O.map((e,t)=>+(t===0||t===Pv)),t=O.map((e,t)=>t===0?2:0);return{units:e.reduce((e,t)=>e+t,0),step:O[Pv].name,more:Id(e)[Pv]-Id(t)[Pv]}})(),Iv=go.get(`study_book`)?.baseTime??0,Lv=(id.find(e=>e.id===`papyrusmaking`)?.name??`papyrusmaking`).toLowerCase(),Rv=50,[zv,Bv]=tr,Vv=f.get(`plan_wall`),Hv=f.get(`demolish_bridge`),Uv=f.get(`demolish_aqueduct`),Wv=f.get(`set_aqueduct_mote`),Gv=e=>Math.ceil(14/e),Kv=e=>`${T(e)} ${e.toLowerCase()}`,X=e=>f.get(e)?.label??e,qv=e=>`${Ff(Gl(e))} (${Gl(e)})`,Jv=e=>{let t=Math.floor(nd/e.length),n={red:0,yellow:0,blue:0,ql:50};return e.forEach((r,i)=>{n[r]=i===0?nd-t*(e.length-1):t}),n},Yv={...Jv([`red`,`blue`]),ql:38},Xv=e=>k(ar(e).map(e=>`${Tm(e.grams)} kg of ${S(e.from).name.toLowerCase()} (${e.count})`)),Zv=2,Qv=26,$v=75,ey=[...new Set(pu.map(e=>e.slot))],ty=Object.values(D).filter(e=>!pu.some(t=>t.cls===e.id&&c.get(`make_${t.id}`)?.inputs.some(e=>e.item===`dragon_scale`))),ny=[...new Set(af.map(e=>e.kind))],ry=af.filter(e=>e.ammo&&c.get(`make_${e.id}`)?.inputs.some(e=>e.item===`bow_string`)),iy=Object.values(d).filter(e=>e.butcher?.feather||e.shearYield===`feather`),ay=hl[hl.length-1],oy=e=>qd.find(t=>t.id===e)?.level??0,sy=d.orse.speed*Yi(0),cy=Math.min(5,d.orse.speed*Yi(J)),ly=k(Object.entries(xa).map(([e,t],n)=>`level ${e} ${n===0?`wants `:``}${k(t.map(e=>`${e.label[0].toLowerCase()}${e.label.slice(1)}`))}`)),uy=[...new Set(Object.values(d).filter(e=>!e.monster).map(e=>e.workRange))].sort((e,t)=>e-t),dy=(()=>{let e=new Map;for(let t of Object.values(d))t.rangePerStep&&t.rangePerStep!==10&&e.set(t.rangePerStep,[...e.get(t.rangePerStep)??[],`a ${t.name}`]);return k([...e.entries()].sort((e,t)=>e[0]-t[0]).map(([e,t])=>`${k(t).replace(/ and ([^,]*)$/,` or $1`)} ${e}`))})(),fy=k([0,20,40,J].map((e,t)=>t===0?`${js(e)} pass below 20`:`${js(e)} at ${e}`)),py=e=>e&&`${e[0].toLowerCase()}${e.slice(1)}`,my=Object.values(d).filter(e=>e.monster),hy=my.map(e=>e.notice??7).sort((e,t)=>e-t),gy=np.filter(e=>!Np.some(t=>e===`${t}_lump`)),_y=af.find(e=>e.id===`composite_bow`)??af[0],vy=[...ry].sort((e,t)=>(t.range??0)-(e.range??0))[0]??af[0],yy=pu.filter(e=>e.cls===`scale`).reduce((e,t)=>e+V(`make_${t.id}`,`dragon_scale`),0),by=cd.reduce((e,t)=>e+V(`make_${t}`,`obsidian`),0),xy=()=>k(Object.keys(bn).map(e=>`${S(e).name.toLowerCase()} (${B(Kt(e))})`)),Sy=W(Rm.toLowerCase()).note,Cy=nf.find(e=>e.id===Qu),wy=Object.fromEntries(l.map(e=>{let t=gn.filter(t=>t.tier===e).map(e=>Math.max(...Object.values(e.effects).map(e=>Math.abs((e??1)-1))));return[e,[Math.min(...t),Math.max(...t)]]})),Ty=zp.filter(e=>mp[e.yields]!==void 0).map(e=>({...e,level:mp[e.yields]})).sort((e,t)=>e.level-t.level),Ey=e=>e.replace(/ (vein|seam)$/,``).toLowerCase(),Dy=[1,50,90,99],Oy=e=>eu(e,lh,1),ky=e=>String(Number(Oy(e).toPrecision(Oy(e)>=.1?2:1))),Ay=()=>{let e=v(Po).bill.map(([e,t])=>`<b>${t} × ${S(e).name.toLowerCase()}</b>`);return`${e.slice(0,-1).join(`, `)} and ${e[e.length-1]}`},jy=Ka[0]?.class,My=jy?n[jy].length:0,Ny=My?Rs/My:0,Py=My?`the nodes you bought or the perks you took`:`the perks you took`,Fy=e=>Ka.find(t=>t.rank===e)?.cost??0,Iy=e=>`${Fy(e)} point${Fy(e)===1?``:`s`}`,Ly=(e,t)=>Ka.find(n=>n.channel===e&&n.rank===t)?.note??``,Ry=pr.filter(e=>Ec.has(e.id)&&e.kind===`craft`),zy=Ry.length?Fg(Ry[0].id)[0]:void 0,By=pr.filter(e=>Ec.has(e.id)&&e.kind===`combat`),Vy=By.length?Fg(By[0].id).map(e=>Zr.get(e.id)).find(e=>e!==void 0):void 0,Hy=e=>Fg(`forester`).find(t=>t.name===e)?.fx??{},Uy=2*(Hy(`Clear Brush`).clear_brush??0)+1,Wy=e=>Fg(`farmer`).find(t=>t.name===e)?.fx??{},Gy=e=>Fg(`cook`).find(t=>t.name===e)?.fx??{},Ky=e=>Fg(`fisher`).find(t=>t.name===e)?.fx??{},qy=e=>Fg(`tailor`).find(t=>t.name===e)?.fx??{},Jy=e=>Fg(`herdsman`).find(t=>t.name===e)?.fx??{},Yy=2*(Wy(`Sow a Patch`).sow_patch??0)+1,Xy=[...new Set(ls.map(e=>Object.keys(e.muls).length))].sort((e,t)=>e-t),Zy=e=>Object.entries(xs(e)?.muls??{}).map(([e,t])=>`${Fi[e].note.toLowerCase()} ${Hc(t)}`).join(`, `),Qy=x.get(`awareness`)?.start??20,$y=`${+(oh*100).toFixed(3)}%`,eb=b(nh(80)),tb=80,nb=e=>+e.toFixed(2),rb=Object.keys(Wp).filter(e=>Wp[e].holds),ib=Ys.filter(e=>c.get(`make_${e.id}`)?.skill===`fine_carpentry`),ab=ib.filter(e=>e.capacity&&!e.liquid).sort((e,t)=>(e.capacity??0)-(t.capacity??0)),ob=Object.keys(Mf).length,sb=Ys.filter(e=>e.boat),cb=v(`rowing_boat`),lb=v(`sailing_boat`),ub=v(`caravel`),db=v(`large_cart`),fb=v(`wagon`),pb=Ys.filter(e=>e.liquid).sort((e,t)=>(e.liquid??0)-(t.liquid??0)),mb=v(`craft_bin`).heft??0,hb=v(`seed_bin`).heft??0,gb=v(`sprout_bin`).heft??0,_b=11,vb=(Fo.Gold??0)/(Fo.Silver??1),yb=5,bb=[...dd].filter(e=>!Np.includes(e)),xb=40,Sb=Wr.get(`cider`)??_t[0],Cb=od.filter(e=>e.fruit),Z=e=>S(e).name.toLowerCase(),wb=Jf.filter(e=>e.yields),Tb=Vp.map(e=>`in ${e} <b>${k(Cb.filter(t=>gi(t.fruit??``,e)).map(e=>e.name.toLowerCase()))}</b>`),Eb=e=>e.filter(([e])=>tn[e]).map(([e])=>`<b>${Z(e)}</b> in ${k(Ht(e))}`).join(`; `),Db=e=>k(e.filter(([e])=>!tn[e]).map(([e])=>Z(e))),Ob=i.concat(Ic).filter(([e])=>e.endsWith(`_seed`)).every(([e])=>!tn[e]),kb=e=>e.replace(/^The /,`the `),Ab=e=>(zp.find(t=>t.yields===e)?.name??e).replace(/ (vein|seam)$/,``).toLowerCase(),jb=td.map(e=>({R:e,trees:e.trees.filter(e=>od[e]?.fruit).map(e=>od[e].name.toLowerCase())})).filter(e=>e.trees.length),Mb=[`deep pink`,`pale pink`,`white`].map(e=>[e,Cb.filter(t=>Xh[t.fruit??``]?.family===e).map(e=>e.name.toLowerCase())]),Nb=gt.flatMap(e=>[it(e,1),it(e,G)]),Pb=Math.min(...Nb),Fb=Math.max(...Nb),Ib=e=>{let t=yu.find(t=>t.id===e);if(!t)throw Error(`The help names a mould there is not: ${e}`);return`poured at the smelter and beaten out on an anvil, ${`${t.lumps} lump${t.lumps===1?``:`s`} of metal`} ${t.per?`to ${t.per}`:`to each`}`},Lb=e=>{let t=e=>e.speed*$u(e.roll,1);return 60*t(av(y.Slabs))/t(av(e))},Rb={ql:50,force:.6},zb=k([Math.PI/2,Math.PI,Pi,0].map(e=>(lb.boat?sh(lb.boat,Rb.ql,20,ha(Rb.force)*t(e),0):0).toFixed(1))),Bb=Array.from({length:4},(e,t)=>t+2),Vb=()=>oe.filter(e=>e.blood===!1).map(e=>e.label),Hb=tc(gn.filter(e=>e.effects.tough!==void 0).slice(0,1).map(e=>e.id),{tough:4})[0]??``,Ub=()=>{let e=Object.values(Tr).map(e=>`<b>${e.label}</b> (${e.means})`);return`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`},Wb=50,Gb=`kemma.sheela.salva.carra.tanna.grista.wicka.brambo.grazza.siffa.potta.cindra.hoppa.simma.relka.bedda.wurla.sprigga.ambra.petta.scurra.rippa.chissa.mudda.flecha.papra.glossa.dippa.ulva.dowse.glimmip.dulla.spitta.crakka.awla.scorcha.leecha.frosta.whirla`.split(`.`),Kb=()=>[`make_bandage`,`make_cover_${rd[0]}`,`make_salve_${rd[0]}`].map(e=>{let t=c.get(e),n=t.count??1;return`${S(t.result).name.toLowerCase()}s ${n} to ${n+u.leecha.n}`}).join(`, `),Q=e=>{let t=d[e]?.stages;return t?`${t[0].name} at ${Ii[0]}, ${t[1].name} at ${Ii[1]}`:`none`},qb=[`thumpa`,`sparra`],Jb=[`lungra`,`stona`,`whispet`,`crumbud`],Yb=[`whispet`,`crumbud`],Xb={kemma:`a brushing puts in ${b(Da(1,1))} care (${ev}) at no husbandry and ${b(Da(100,100))} at 100, as a keeper of its skill with a brush as good. Evolves: ${Q(`kemma`)}`,sheela:`a full fleece gives 3 wool and a full crop of feathers 6, and a milking a bucket of milk; evolves: ${Q(`sheela`)}`,salva:`a QL ${Wb} dressing puts back ${b(cs(1,Wb))} of a life at no first aid and ${b(cs(100,Wb))} at 100. Evolves: ${Q(`salva`)}; ${p(`salva`).toLowerCase()}`,hoppa:`it tries ${k(_t.map(e=>e.name.toLowerCase()))} in that order. Evolves: ${Q(`hoppa`)}; ${p(`hoppa`).toLowerCase()}`,simma:`it tries ${Ea().length} recipes in the order the recipes are listed, from ${S(c.get(Ea()[0]).result).name.toLowerCase()} on. Evolves: ${Q(`simma`)}; ${p(`simma`).toLowerCase()}`,relka:`a relic comes out at what its pieces were worth less their damage, times ${b(sn(1))} at no restoration and ${b(sn(100))} at 100`,ambra:`1 tar a pine a day`,petta:`it leaves every tile within 3 of a skep or a hive to the bees`,tanna:`a hide and 1 L lye per leather. Evolves: ${Q(`tanna`)}; ${p(`tanna`).toLowerCase()}`,dulla:`evolves: ${Q(`dulla`)}; ${p(`dulla`).toLowerCase()}`,brambo:`evolves: ${Q(`brambo`)}; ${p(`brambo`).toLowerCase()}`,carra:`evolves: ${Q(`carra`)}; ${p(`carra`).toLowerCase()}`,awla:`evolves: ${Q(`awla`)}; ${p(`awla`).toLowerCase()} (${c.get(`make_shafts`).count} to ${c.get(`make_shafts`).count+u.awla.n})`,cindra:`evolves: ${Q(`cindra`)}; ${p(`cindra`).toLowerCase()}`,flecha:`evolves: ${Q(`flecha`)}; ${p(`flecha`).toLowerCase()}`,scurra:`evolves: ${Q(`scurra`)}; ${p(`scurra`).toLowerCase()}`,glossa:`evolves: ${Q(`glossa`)}; ${p(`glossa`).toLowerCase()} (${c.get(`make_mortar`).count} to ${c.get(`make_mortar`).count+u.glossa.n})`,crakka:`evolves: ${Q(`crakka`)}; ${p(`crakka`).toLowerCase()} (${c.get(`mix_concrete`).count??1} to ${(c.get(`mix_concrete`).count??1)+u.crakka.n})`,leecha:`evolves: ${Q(`leecha`)}; ${p(`leecha`).toLowerCase()} (${Kb()})`,chissa:`evolves: ${Q(`chissa`)}; ${p(`chissa`).toLowerCase()} (${c.get(`make_stone_brick`).count??1} to ${(c.get(`make_stone_brick`).count??1)+u.chissa.n})`,scorcha:`evolves: ${Q(`scorcha`)}; ${p(`scorcha`).toLowerCase()} (bronze ${c.get(`make_bronze`).count??1} to ${(c.get(`make_bronze`).count??1)+u.scorcha.n})`,frosta:`evolves: ${Q(`frosta`)}; ${p(`frosta`).toLowerCase()} (${c.get(`make_cheese`).count??1} to ${(c.get(`make_cheese`).count??1)+u.frosta.n})`,spitta:`evolves: ${Q(`spitta`)}; ${p(`spitta`).toLowerCase()} (${or[2]} to ${or[2]+u.spitta.n} a trip)`,whirla:`evolves: ${Q(`whirla`)}; ${p(`whirla`).toLowerCase()} (butter ${(c.get(`churn_butter`).count??1)*or[2]} to ${(c.get(`churn_butter`).count??1)*(or[2]+u.whirla.n)} a cycle)`};function Zb(){let e=e=>{let t=Oe[e],n=hl.find(e=>e.result===t)?.name??``;return`<b>${S(t).name}</b> (restored from ${T(n)} ${n})`},t=l[l.length-1];return`<p>${Object.keys(Oe).length} relics restore into items used on a wildermon of yours, out of its crate and beside you,
+    </ul>`}var rv=[25,50,100],B=(e,t=!0)=>mu(R(e).inputs.map(e=>[e.item,e.count??1]),t),V=(e,t)=>{let n=R(e).inputs.find(e=>e.item===t);if(!n)throw Error(`The help says ${e} takes ${t}, and it does not.`);return n.litres??n.count??1},iv=e=>{let t=R(e).inputs.find(e=>e.litres);if(!t)throw Error(`The help says ${e} takes a liquid, and it does not.`);return`${t.litres} L ${op[Qf[t.item].liquid]}`},H=e=>R(e).count??1,U=e=>{let t=R(e);return`${(x.get(t.skill)?.name??t.skill).toLowerCase()} ${t.difficulty??0}`},W=e=>{let t=Xf.get(e);if(!t)throw Error(`The help names a material there is not: ${e}`);return t},av=e=>Eu[e],ov=e=>1-$u(av(e).roll,1),sv=e=>{let t=0;for(let n=1;n<=48;n++){if(t=Math.min(12,t+e),t>=8)return n;t=Math.max(0,t-1)}return null},cv=e=>`${e} time${e===1?``:`s`}`,lv=2,uv=[1,2],dv=(e,t)=>S(e).feeds?.[t]??0,fv=rm.get(`counter`)??{factor:1,fittings:[]},pv=fv.fittings?.find(([e])=>e===`hinge`)?.[1]??0,G=100,mv=1,hv=3600,gv=()=>k((f.get(`brew_cooling_draught`)?.inputs??[]).map(e=>e.litres?`${e.litres} L from a ${S(e.item).name.toLowerCase()}`:Hp(e.item,e.count??1,!0))),K=e=>`${String(Math.floor(e)).padStart(2,`0`)}:${String(Math.round(e%1*60)).padStart(2,`0`)}`,_v=Object.values(d).filter(e=>e.glow),vv=Object.values(d).filter(e=>e.wound===`burn`),yv=18/24,q=e=>x.get(e)?.start??1,J=100,bv=100,xv=D.plate.burden*W(`iron`).weight,Sv=e=>Math.round(100/(Qd(e)*W(`copper`).wear)/10)*10,Cv=80,wv=90,Tv=e=>Math.ceil(Cv/Mt(e).healed),Ev=e=>`${+(Cv*Mt(e).cost).toFixed(1)} points`,Dv=Object.values(kf),Ov=`${E} to ${+(E+Lf).toFixed(2)} times`,kv=1,Av=e=>String(+(e/10).toFixed(2)),jv=rm.get(`railing`)??{factor:0},Mv=()=>{let e=[...new Set(nf.map(e=>e.heft))].sort((e,t)=>e-t),t=e=>e.length<2?e[0]??``:`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`;return e.map(n=>`${nu[n]} (${k(nf.filter(e=>e.heft===n).map(e=>e.name.toLowerCase()))}) goes over ${n===e[0]?`anything`:n===e[e.length-1]?`${nu[n]} only`:t(e.filter(e=>e>=n).map(e=>nu[e]))}`).join(`; `)},Nv=()=>[`log`,`marble`].map(e=>`${L(Object.entries(ap(e).needed))} in ${e}`).join(`, `),Y=O.map((e,t)=>t).slice(1),Pv=O.findIndex(e=>e.name===`supreme`),Fv=(()=>{let e=O.map((e,t)=>+(t===0||t===Pv)),t=O.map((e,t)=>t===0?2:0);return{units:e.reduce((e,t)=>e+t,0),step:O[Pv].name,more:Id(e)[Pv]-Id(t)[Pv]}})(),Iv=el.get(`study_book`)?.baseTime??0,Lv=(id.find(e=>e.id===`papyrusmaking`)?.name??`papyrusmaking`).toLowerCase(),Rv=50,[zv,Bv]=St,Vv=s.get(`plan_wall`),Hv=s.get(`demolish_bridge`),Uv=s.get(`demolish_aqueduct`),Wv=s.get(`set_aqueduct_mote`),Gv=e=>Math.ceil(14/e),Kv=e=>`${T(e)} ${e.toLowerCase()}`,X=e=>s.get(e)?.label??e,qv=e=>`${Ff(Gl(e))} (${Gl(e)})`,Jv=e=>{let t=Math.floor(nd/e.length),n={red:0,yellow:0,blue:0,ql:50};return e.forEach((r,i)=>{n[r]=i===0?nd-t*(e.length-1):t}),n},Yv={...Jv([`red`,`blue`]),ql:38},Xv=e=>k(Et(e).map(e=>`${Tm(e.grams)} kg of ${S(e.from).name.toLowerCase()} (${e.count})`)),Zv=2,Qv=26,$v=75,ey=[...new Set(pu.map(e=>e.slot))],ty=Object.values(D).filter(e=>!pu.some(t=>t.cls===e.id&&f.get(`make_${t.id}`)?.inputs.some(e=>e.item===`dragon_scale`))),ny=[...new Set(af.map(e=>e.kind))],ry=af.filter(e=>e.ammo&&f.get(`make_${e.id}`)?.inputs.some(e=>e.item===`bow_string`)),iy=Object.values(d).filter(e=>e.butcher?.feather||e.shearYield===`feather`),ay=Me[Me.length-1],oy=e=>qd.find(t=>t.id===e)?.level??0,sy=d.orse.speed*bl(0),cy=Math.min(5,d.orse.speed*bl(J)),ly=k(Object.entries(Rc).map(([e,t],n)=>`level ${e} ${n===0?`wants `:``}${k(t.map(e=>`${e.label[0].toLowerCase()}${e.label.slice(1)}`))}`)),uy=[...new Set(Object.values(d).filter(e=>!e.monster).map(e=>e.workRange))].sort((e,t)=>e-t),dy=(()=>{let e=new Map;for(let t of Object.values(d))t.rangePerStep&&t.rangePerStep!==10&&e.set(t.rangePerStep,[...e.get(t.rangePerStep)??[],`a ${t.name}`]);return k([...e.entries()].sort((e,t)=>e[0]-t[0]).map(([e,t])=>`${k(t).replace(/ and ([^,]*)$/,` or $1`)} ${e}`))})(),fy=k([0,20,40,J].map((e,t)=>t===0?`${No(e)} pass below 20`:`${No(e)} at ${e}`)),py=e=>e&&`${e[0].toLowerCase()}${e.slice(1)}`,my=Object.values(d).filter(e=>e.monster),hy=my.map(e=>e.notice??7).sort((e,t)=>e-t),gy=np.filter(e=>!Np.some(t=>e===`${t}_lump`)),_y=af.find(e=>e.id===`composite_bow`)??af[0],vy=[...ry].sort((e,t)=>(t.range??0)-(e.range??0))[0]??af[0],yy=pu.filter(e=>e.cls===`scale`).reduce((e,t)=>e+V(`make_${t.id}`,`dragon_scale`),0),by=cd.reduce((e,t)=>e+V(`make_${t}`,`obsidian`),0),xy=()=>k(Object.keys(jl).map(e=>`${S(e).name.toLowerCase()} (${B(Oi(e))})`)),Sy=W(Rm.toLowerCase()).note,Cy=nf.find(e=>e.id===Qu),wy=Object.fromEntries(p.map(e=>{let t=Dl.filter(t=>t.tier===e).map(e=>Math.max(...Object.values(e.effects).map(e=>Math.abs((e??1)-1))));return[e,[Math.min(...t),Math.max(...t)]]})),Ty=zp.filter(e=>mp[e.yields]!==void 0).map(e=>({...e,level:mp[e.yields]})).sort((e,t)=>e.level-t.level),Ey=e=>e.replace(/ (vein|seam)$/,``).toLowerCase(),Dy=[1,50,90,99],Oy=e=>eu(e,lh,1),ky=e=>String(Number(Oy(e).toPrecision(Oy(e)>=.1?2:1))),Ay=()=>{let e=_(wn).bill.map(([e,t])=>`<b>${t} × ${S(e).name.toLowerCase()}</b>`);return`${e.slice(0,-1).join(`, `)} and ${e[e.length-1]}`},jy=Fs[0]?.class,My=jy?kc[jy].length:0,Ny=My?ka/My:0,Py=My?`the nodes you bought or the perks you took`:`the perks you took`,Fy=e=>Fs.find(t=>t.rank===e)?.cost??0,Iy=e=>`${Fy(e)} point${Fy(e)===1?``:`s`}`,Ly=(e,t)=>Fs.find(n=>n.channel===e&&n.rank===t)?.note??``,Ry=qa.filter(e=>ds.has(e.id)&&e.kind===`craft`),zy=Ry.length?Fg(Ry[0].id)[0]:void 0,By=qa.filter(e=>ds.has(e.id)&&e.kind===`combat`),Vy=By.length?Fg(By[0].id).map(e=>st.get(e.id)).find(e=>e!==void 0):void 0,Hy=e=>Fg(`forester`).find(t=>t.name===e)?.fx??{},Uy=2*(Hy(`Clear Brush`).clear_brush??0)+1,Wy=e=>Fg(`farmer`).find(t=>t.name===e)?.fx??{},Gy=e=>Fg(`cook`).find(t=>t.name===e)?.fx??{},Ky=e=>Fg(`fisher`).find(t=>t.name===e)?.fx??{},qy=e=>Fg(`tailor`).find(t=>t.name===e)?.fx??{},Jy=e=>Fg(`herdsman`).find(t=>t.name===e)?.fx??{},Yy=2*(Wy(`Sow a Patch`).sow_patch??0)+1,Xy=[...new Set(Ba.map(e=>Object.keys(e.muls).length))].sort((e,t)=>e-t),Zy=e=>Object.entries(mo(e)?.muls??{}).map(([e,t])=>`${n[e].note.toLowerCase()} ${to(t)}`).join(`, `),Qy=x.get(`awareness`)?.start??20,$y=`${+(oh*100).toFixed(3)}%`,eb=b(nh(80)),tb=80,nb=e=>+e.toFixed(2),rb=Object.keys(Wp).filter(e=>Wp[e].holds),ib=Mi.filter(e=>f.get(`make_${e.id}`)?.skill===`fine_carpentry`),ab=ib.filter(e=>e.capacity&&!e.liquid).sort((e,t)=>(e.capacity??0)-(t.capacity??0)),ob=Object.keys(Mf).length,sb=Mi.filter(e=>e.boat),cb=_(`rowing_boat`),lb=_(`sailing_boat`),ub=_(`caravel`),db=_(`large_cart`),fb=_(`wagon`),pb=Mi.filter(e=>e.liquid).sort((e,t)=>(e.liquid??0)-(t.liquid??0)),mb=_(`craft_bin`).heft??0,hb=_(`seed_bin`).heft??0,gb=_(`sprout_bin`).heft??0,_b=11,vb=(Tn.Gold??0)/(Tn.Silver??1),yb=5,bb=[...dd].filter(e=>!Np.includes(e)),xb=40,Sb=et.get(`cider`)??di[0],Cb=od.filter(e=>e.fruit),Z=e=>S(e).name.toLowerCase(),wb=Jf.filter(e=>e.yields),Tb=Vp.map(e=>`in ${e} <b>${k(Cb.filter(t=>Qn(t.fruit??``,e)).map(e=>e.name.toLowerCase()))}</b>`),Eb=e=>e.filter(([e])=>Lt[e]).map(([e])=>`<b>${Z(e)}</b> in ${k(wi(e))}`).join(`; `),Db=e=>k(e.filter(([e])=>!Lt[e]).map(([e])=>Z(e))),Ob=jc.concat(hc).filter(([e])=>e.endsWith(`_seed`)).every(([e])=>!Lt[e]),kb=e=>e.replace(/^The /,`the `),Ab=e=>(zp.find(t=>t.yields===e)?.name??e).replace(/ (vein|seam)$/,``).toLowerCase(),jb=td.map(e=>({R:e,trees:e.trees.filter(e=>od[e]?.fruit).map(e=>od[e].name.toLowerCase())})).filter(e=>e.trees.length),Mb=[`deep pink`,`pale pink`,`white`].map(e=>[e,Cb.filter(t=>Xh[t.fruit??``]?.family===e).map(e=>e.name.toLowerCase())]),Nb=ui.flatMap(e=>[Qs(e,1),Qs(e,G)]),Pb=Math.min(...Nb),Fb=Math.max(...Nb),Ib=e=>{let t=yu.find(t=>t.id===e);if(!t)throw Error(`The help names a mould there is not: ${e}`);return`poured at the smelter and beaten out on an anvil, ${`${t.lumps} lump${t.lumps===1?``:`s`} of metal`} ${t.per?`to ${t.per}`:`to each`}`},Lb=e=>{let t=e=>e.speed*$u(e.roll,1);return 60*t(av(y.Slabs))/t(av(e))},Rb={ql:50,force:.6},zb=k([Math.PI/2,Math.PI,t,0].map(e=>(lb.boat?sh(lb.boat,Rb.ql,20,Mc(Rb.force)*Sc(e),0):0).toFixed(1))),Bb=Array.from({length:4},(e,t)=>t+2),Vb=()=>mn.filter(e=>e.blood===!1).map(e=>e.label),Hb=Ri(Dl.filter(e=>e.effects.tough!==void 0).slice(0,1).map(e=>e.id),{tough:4})[0]??``,Ub=()=>{let e=Object.values(_e).map(e=>`<b>${e.label}</b> (${e.means})`);return`${e.slice(0,-1).join(`, `)} or ${e[e.length-1]}`},Wb=50,Gb=`kemma.sheela.salva.carra.tanna.grista.wicka.brambo.grazza.siffa.potta.cindra.hoppa.simma.relka.bedda.wurla.sprigga.ambra.petta.scurra.rippa.chissa.mudda.flecha.papra.glossa.dippa.ulva.dowse.glimmip.dulla.spitta.crakka.awla.scorcha.leecha.frosta.whirla`.split(`.`),Kb=()=>[`make_bandage`,`make_cover_${rd[0]}`,`make_salve_${rd[0]}`].map(e=>{let t=f.get(e),n=t.count??1;return`${S(t.result).name.toLowerCase()}s ${n} to ${n+m.leecha.n}`}).join(`, `),Q=e=>{let t=d[e]?.stages;return t?`${t[0].name} at ${r[0]}, ${t[1].name} at ${r[1]}`:`none`},qb=[`thumpa`,`sparra`],Jb=[`lungra`,`stona`,`whispet`,`crumbud`],Yb=[`whispet`,`crumbud`],Xb={kemma:`a brushing puts in ${b(Wc(1,1))} care (${ev}) at no husbandry and ${b(Wc(100,100))} at 100, as a keeper of its skill with a brush as good. Evolves: ${Q(`kemma`)}`,sheela:`a full fleece gives 3 wool and a full crop of feathers 6, and a milking a bucket of milk; evolves: ${Q(`sheela`)}`,salva:`a QL ${Wb} dressing puts back ${b(za(1,Wb))} of a life at no first aid and ${b(za(100,Wb))} at 100. Evolves: ${Q(`salva`)}; ${u(`salva`).toLowerCase()}`,hoppa:`it tries ${k(di.map(e=>e.name.toLowerCase()))} in that order. Evolves: ${Q(`hoppa`)}; ${u(`hoppa`).toLowerCase()}`,simma:`it tries ${Uc().length} recipes in the order the recipes are listed, from ${S(f.get(Uc()[0]).result).name.toLowerCase()} on. Evolves: ${Q(`simma`)}; ${u(`simma`).toLowerCase()}`,relka:`a relic comes out at what its pieces were worth less their damage, times ${b(Ht(1))} at no restoration and ${b(Ht(100))} at 100`,ambra:`1 tar a pine a day`,petta:`it leaves every tile within 3 of a skep or a hive to the bees`,tanna:`a hide and 1 L lye per leather. Evolves: ${Q(`tanna`)}; ${u(`tanna`).toLowerCase()}`,dulla:`evolves: ${Q(`dulla`)}; ${u(`dulla`).toLowerCase()}`,brambo:`evolves: ${Q(`brambo`)}; ${u(`brambo`).toLowerCase()}`,carra:`evolves: ${Q(`carra`)}; ${u(`carra`).toLowerCase()}`,awla:`evolves: ${Q(`awla`)}; ${u(`awla`).toLowerCase()} (${f.get(`make_shafts`).count} to ${f.get(`make_shafts`).count+m.awla.n})`,cindra:`evolves: ${Q(`cindra`)}; ${u(`cindra`).toLowerCase()}`,flecha:`evolves: ${Q(`flecha`)}; ${u(`flecha`).toLowerCase()}`,scurra:`evolves: ${Q(`scurra`)}; ${u(`scurra`).toLowerCase()}`,glossa:`evolves: ${Q(`glossa`)}; ${u(`glossa`).toLowerCase()} (${f.get(`make_mortar`).count} to ${f.get(`make_mortar`).count+m.glossa.n})`,crakka:`evolves: ${Q(`crakka`)}; ${u(`crakka`).toLowerCase()} (${f.get(`mix_concrete`).count??1} to ${(f.get(`mix_concrete`).count??1)+m.crakka.n})`,leecha:`evolves: ${Q(`leecha`)}; ${u(`leecha`).toLowerCase()} (${Kb()})`,chissa:`evolves: ${Q(`chissa`)}; ${u(`chissa`).toLowerCase()} (${f.get(`make_stone_brick`).count??1} to ${(f.get(`make_stone_brick`).count??1)+m.chissa.n})`,scorcha:`evolves: ${Q(`scorcha`)}; ${u(`scorcha`).toLowerCase()} (bronze ${f.get(`make_bronze`).count??1} to ${(f.get(`make_bronze`).count??1)+m.scorcha.n})`,frosta:`evolves: ${Q(`frosta`)}; ${u(`frosta`).toLowerCase()} (${f.get(`make_cheese`).count??1} to ${(f.get(`make_cheese`).count??1)+m.frosta.n})`,spitta:`evolves: ${Q(`spitta`)}; ${u(`spitta`).toLowerCase()} (${Dt[2]} to ${Dt[2]+m.spitta.n} a trip)`,whirla:`evolves: ${Q(`whirla`)}; ${u(`whirla`).toLowerCase()} (butter ${(f.get(`churn_butter`).count??1)*Dt[2]} to ${(f.get(`churn_butter`).count??1)*(Dt[2]+m.whirla.n)} a cycle)`};function Zb(){let e=e=>{let t=Rr[e],n=Me.find(e=>e.result===t)?.name??``;return`<b>${S(t).name}</b> (restored from ${T(n)} ${n})`},t=p[p.length-1];return`<p>${Object.keys(Rr).length} relics restore into items used on a wildermon of yours, out of its crate and beside you,
     from its menu. Used up whatever the result; refused and kept when it would do nothing.</p>
     <ul>
-      <li>${e(`use_ancient_comb`)}: one age back. Old to grown (full pace (speed multiplier) and pull again, from ${b(er.old.speed)} pace and ${b(er.old.pull)} pull).
+      <li>${e(`use_ancient_comb`)}: one age back. Old to grown (full pace (speed multiplier) and pull again, from ${b(xt.old.speed)} pace and ${b(xt.old.pull)} pull).
       Grown to young: cannot be worked, ridden or harnessed until grown again. Not on a young one.</li>
       <li>${e(`use_ancient_file`)}: 1 in 20: one rarity step up (${k(O.map(e=>e.name||`ordinary`))}).
-      Every blood figure over an ordinary one's: ${k(O.slice(1).map(e=>Oi(e.blood)))} at ${k(O.slice(1).map(e=>e.name))}.
+      Every blood figure over an ordinary one's: ${k(O.slice(1).map(e=>qi(e.blood)))} at ${k(O.slice(1).map(e=>e.name))}.
       Not on ${T(O[O.length-1].name)} ${O[O.length-1].name} one.</li>
       <li>${e(`use_ancient_lamp`)}: replaces its lowest-rarity trait (random among ties) with a random trait it does not carry
-      (the outgoing one included), same rarity; 1 in 20: the rarity above (${k(l.slice(1).map((e,t)=>`${l[t]} to ${e}`))}).
-      Never lower; at ${t}: another ${t} trait. Fewer than 3 traits: fills the empty slot with ${T(l[0])} ${l[0]} trait,
-      1 in 20 ${T(l[1])} ${l[1]} one. Fighting blood: ${b(En)} chance, as in the wild.</li>
-      <li>${e(`use_ancient_pot`)}: +1 point in a random one of its ${pn.length} base stats under 10:
-      ${k(pn.map(e=>`${e.name.toLowerCase()} (${e.says})`))}. Each point: +${b(fl)} of that stat over kind and blood;
-      max 10 points (+${b(fl*10)}). Not on one with every stat at 10.</li>
-      <li>${e(`use_ancient_collar`)}: upkeep (hunger rate) −${b(en)}, for good. Once per wildermon. Shown on its card.</li>
-      <li>${e(`use_ancient_brace`)}: action (task) speed +${b(Cl)} a use, up to 50 uses (+${b(Cl*50)}).
+      (the outgoing one included), same rarity; 1 in 20: the rarity above (${k(p.slice(1).map((e,t)=>`${p[t]} to ${e}`))}).
+      Never lower; at ${t}: another ${t} trait. Fewer than 3 traits: fills the empty slot with ${T(p[0])} ${p[0]} trait,
+      1 in 20 ${T(p[1])} ${p[1]} one. Fighting blood: ${b(Un)} chance, as in the wild.</li>
+      <li>${e(`use_ancient_pot`)}: +1 point in a random one of its ${wl.length} base stats under 10:
+      ${k(wl.map(e=>`${e.name.toLowerCase()} (${e.says})`))}. Each point: +${b(ke)} of that stat over kind and blood;
+      max 10 points (+${b(ke*10)}). Not on one with every stat at 10.</li>
+      <li>${e(`use_ancient_collar`)}: upkeep (hunger rate) −${b(It)}, for good. Once per wildermon. Shown on its card.</li>
+      <li>${e(`use_ancient_brace`)}: action (task) speed +${b(Zr)} a use, up to 50 uses (+${b(Zr*50)}).
       Shown on its card.</li>
       <li>${e(`use_bronze_mirror`)}: its next covering's young (twins: both) get its best trait (highest rarity; first listed on a tie) at that rarity,
       in place of a draw; never taken by a mutation. Both parents mirrored: the dam's, then the sire's unless the young already carries that name.
       One mark at a time; used up at that covering. Not on one already mirrored or with no traits. Shown on its card and in the pairing preview.</li>
-      <li>${e(`use_ancient_bridle`)}: speed ridden +${b(ti)}, past the speed cap; in a team, +${b(ti)} × its share of the team.
+      <li>${e(`use_ancient_bridle`)}: speed ridden +${b(Ur)}, past the speed cap; in a team, +${b(Ur)} × its share of the team.
       For good. Once per wildermon. Shown on its card.</li>
     </ul>
     <p>Old pots and files restored before these existed stay a plain clay pot or file; an old lamp restored before is an ancient lamp.</p>
     <p>Four relics restore into items used on you and your things:</p>
     <ul>
-      <li>${tx(Ge)}: Hone with it, on a damaged tool or weapon in your pack: all damage off, QL kept. Not on an unrestored find, nor ${ex()}. Used up.</li>
-      <li>${tx(Ir)}: Open: 5 seeds of one of ${Bt.length} crops at random, at the jar's QL. Used up. Open, All (N): one jar a go, N: jars carried, up to 100.</li>
-      <li>${tx(ke)}: carried: rare chance ×2 on your next ${al} crafts and forgings (an anvil's casting work). One go each;
+      <li>${tx(Rn)}: Hone with it, on a damaged tool or weapon in your pack: all damage off, QL kept. Not on an unrestored find, nor ${ex()}. Used up.</li>
+      <li>${tx(ol)}: Open: 5 seeds of one of ${Si.length} crops at random, at the jar's QL. Used up. Open, All (N): one jar a go, N: jars carried, up to 100.</li>
+      <li>${tx(zr)}: carried: rare chance ×2 on your next ${We} crafts and forgings (an anvil's casting work). One go each;
       its name says the goes left; used up after the last.</li>
-      <li>${tx(Hr)}: Skills window, <i>Rune tablet +${1 .toFixed(1)}</i> on a skill under 50: that skill +${1 .toFixed(1)}. Used up.</li>
+      <li>${tx(Re)}: Skills window, <i>Rune tablet +${1 .toFixed(1)}</i> on a skill under 50: that skill +${1 .toFixed(1)}. Used up.</li>
     </ul>
-    <p>${hl.filter(e=>Gm.has(e.result)).length} relics restore into gear, worn or wielded as ${T(Z(`helm`))} ${Z(`helm`)} and ${T(Z(Qb.id))} ${Z(Qb.id)} (armour, damage, reach, weight):</p>
+    <p>${Me.filter(e=>Gm.has(e.result)).length} relics restore into gear, worn or wielded as ${T(Z(`helm`))} ${Z(`helm`)} and ${T(Z(Qb.id))} ${Z(Qb.id)} (armour, damage, reach, weight):</p>
     <ul>
       <li>${tx(Mm)}: head slot, plate. Worn: sight radius +3 tiles.</li>
       <li>${tx(ef)}: swing time ×${xu} a ${Z(Qb.id)}'s: ${$b.swing} seconds against ${Qb.swing}, before skill.</li>
       <li>Neither: Improve, Repair, repair kit, ancient whetstone, a mender in the stores. Refused: <i>${Gp({id:Mm})}</i></li>
     </ul>
-    <p>Helms and short swords restored before these existed stay a plain helm and short sword.</p>`}var Qb=mf.get(`short_sword`),$b=mf.get(ef),ex=(e=!0)=>C([...[...Gm].map(e=>`${T(Z(e))} ${Z(e)}`),...e?[`a trophy`]:[]]);function tx(e){let t=hl.find(t=>t.result===e)?.name??``;return`<b>${S(e).name}</b> (restored from ${T(t)} ${t})`}var $=e=>ss(mc.get(e)?.keys[0]??``),nx=e=>{let t=R(e);return`<b>${t.label}</b>${t.tool?` (${Z(t.tool)})`:``}`},rx=e=>`<b>${R(e).label}</b> (${k(R(e).inputs.map(e=>Z(e.item)))})`,ix=e=>{let t=f.get(e)?.tool;return`<b>${X(e)}</b>${t?` (${Z(t)})`:``}`},ax={tree:()=>`Right-click a tree: ${ix(`cut_down`)}`,plank:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>): ${nx(`make_planks`)}, ${H(`make_planks`)} planks a log`,fire:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>): ${nx(`make_shafts`)}, 2 shafts; right-click the ground: <b>Set furniture down</b> → <b>${bh.campfire.name}</b>; right-click the fire: ${ix(`light_campfire`)}`,cook:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>), next to a lit fire: ${rx(`cook_meat`)}, ${rx(`bake_potato`)}`,crate:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>): ${nx(`make_log_crate`)}; right-click the ground: ${ix(`place_crate`)}`,deed:()=>`Right-click the ground: ${ix(`found_settlement`)} (${Z(`deed_stake`)}, in the pack)`};function ox(){let e=Qi[0],t=q(`taming`),n=Ha().filter(e=>(ic({def:e,stage:0})??1/0)<=t).length;return`
+    <p>Helms and short swords restored before these existed stay a plain helm and short sword.</p>`}var Qb=mf.get(`short_sword`),$b=mf.get(ef),ex=(e=!0)=>C([...[...Gm].map(e=>`${T(Z(e))} ${Z(e)}`),...e?[`a trophy`]:[]]);function tx(e){let t=Me.find(t=>t.result===e)?.name??``;return`<b>${S(e).name}</b> (restored from ${T(t)} ${t})`}var $=e=>Ra(da.get(e)?.keys[0]??``),nx=e=>{let t=R(e);return`<b>${t.label}</b>${t.tool?` (${Z(t.tool)})`:``}`},rx=e=>`<b>${R(e).label}</b> (${k(R(e).inputs.map(e=>Z(e.item)))})`,ix=e=>{let t=s.get(e)?.tool;return`<b>${X(e)}</b>${t?` (${Z(t)})`:``}`},ax={tree:()=>`Right-click a tree: ${ix(`cut_down`)}`,plank:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>): ${nx(`make_planks`)}, ${H(`make_planks`)} planks a log`,fire:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>): ${nx(`make_shafts`)}, 2 shafts; right-click the ground: <b>Set furniture down</b> → <b>${bh.campfire.name}</b>; right-click the fire: ${ix(`light_campfire`)}`,cook:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>), next to a lit fire: ${rx(`cook_meat`)}, ${rx(`bake_potato`)}`,crate:()=>`Crafting (<kbd>${$(`win_craft`)}</kbd>): ${nx(`make_log_crate`)}; right-click the ground: ${ix(`place_crate`)}`,deed:()=>`Right-click the ground: ${ix(`found_settlement`)} (${Z(`deed_stake`)}, in the pack)`};function ox(){let e=_c[0],t=q(`taming`),n=js().filter(e=>(Vi({def:e,stage:0})??1/0)<=t).length;return`
     <h3>First hour</h3>
     <ul>
       <li><b>Goals</b>: Journal (<kbd>${$(`win_journal`)}</kbd>), Goals tab, chapter <b>${e.name}</b>: ${e.goals.length} goals</li>
@@ -250,7 +250,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Guiding Light supply</b>: a tame step whose kind eats nothing in season: its favourite food, enough to tame it ${b(qh)} of the time at its own chance, one offering a try. Issued: no sale, no trade, kept at death. Once a step.</li>
       <li><b>Guiding Light supply, crate</b>: on reaching a tame step or a taming detour's step, ${S(lg).name.toLowerCase()} ×1 for each one of them, short of the empty ones in your pack. Needed to tame a second wildermon while one follows you; used only by a tame that takes. Issued. Once a step.</li>
       <li><b>Skills</b>: ${vh.length}: ${k(vh.map(e=>(x.get(e)?.name??e).toLowerCase()))}.</li>
-    </ul>`}function cx(){let e=Ay(),t=Ub();return`${ox()}${sx()}
+    </ul>`}function cx(){let t=Ay(),o=Ub();return`${ox()}${sx()}
     <h3>Getting around</h3>
     <p>Movement is by clicking only. Keys move the <i>view</i>. Walking paths round obstacles.</p>
     <table>
@@ -342,30 +342,30 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Right-click a person</h4>
     <ul>
-      <li><b>Invite to a settlement</b> (you founded it, or your rank there holds ${_.invite.label}); <b>Ask to be a friend</b>; <b>Write</b>.</li>
+      <li><b>Invite to a settlement</b> (you founded it, or your rank there holds ${g.invite.label}); <b>Ask to be a friend</b>; <b>Write</b>.</li>
       <li>Also in the <b>Social</b> window (<kbd>Y</kbd>): <b>Waiting</b> (needs your yes or no), <b>Friends</b> (everybody you know and where), <b>Letters</b>.</li>
     </ul>
     <h4>Citizenship</h4>
     <ul>
-      <li>Accepting an invitation: you join on the settlement's <b>rank for newcomers</b> (${Ya} until the founder picks another); permissions are that rank's
+      <li>Accepting an invitation: you join on the settlement's <b>rank for newcomers</b> (${hs} until the founder picks another); permissions are that rank's
       (<b>Who may do what on a settlement</b>, below). Disbanding and setting wildermon to work: founder only, never a rank.</li>
       <li>Limits: found <b>one</b> settlement; be a citizen of <b>3</b> others.</li>
       <li>Borders you may work inside are drawn at the same weight as your own.</li>
       <li>Leaving frees the place at once. An invitation you had no room for stays open.</li>
-      <li>Who may invite: the founder and ranks with <b>${_.invite.label}</b>; anyone may be invited, citizens of other settlements included.</li>
+      <li>Who may invite: the founder and ranks with <b>${g.invite.label}</b>; anyone may be invited, citizens of other settlements included.</li>
       <li>Friends tab: <b>Invite</b> beside everybody not on the member list (friends, fellow citizens, everybody ashore). Shows <b>Citizen of 3</b> (disabled)
       for somebody already a citizen of 3 others' settlements; <b>Asked</b> while unanswered.</li>
       <li>Citizen of 3 yourself: <b>Move in</b> is disabled until you leave one.</li>
       <li>Can invite to several settlements: pick which at the top of the Friends tab; the right-click menu has an Invite for each.</li>
       <li><b>Ask to join</b>: right-click another player's settlement totem, standing on its land. Answered under <b>Waiting</b> by its founder and any rank with
-      <b>${_.invite.label}</b>: <b>Let in</b> (rank for newcomers) or <b>No</b>. Your own requests: same tab, <b>Withdraw</b>.</li>
+      <b>${g.invite.label}</b>: <b>Let in</b> (rank for newcomers) or <b>No</b>. Your own requests: same tab, <b>Withdraw</b>.</li>
     </ul>
     <h4>Ranks and removal</h4>
     <ul>
       <li>Set rank: Settlement window, <b>Ranks</b> tab, <b>Citizens</b>. Founder: any rank to anybody else.
-      <b>${_.set_ranks.label}</b>: to somebody ranked below you, a rank below your own. Nobody changes the founder's rank or their own.
+      <b>${g.set_ranks.label}</b>: to somebody ranked below you, a rank below your own. Nobody changes the founder's rank or their own.
       The ranked citizen is told the new rank's permissions.</li>
-      <li><b>Send away</b> (Social window, beside a name): removes from the member list. Founder: anybody. <b>${_.send_away.label}</b>: anybody ranked below you.</li>
+      <li><b>Send away</b> (Social window, beside a name): removes from the member list. Founder: anybody. <b>${g.send_away.label}</b>: anybody ranked below you.</li>
       <li><b>Leave</b>: right-click its land, <b>Leave</b> under its name; or the button in the Settlement or People window. Off the member list at once; you are then a
       stranger: may walk it, may shape nothing; only stores you made still open. The founder is told. Only a new invitation lets you back.</li>
     </ul>
@@ -420,7 +420,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Notices</h4>
     <ul>
       <li>Newest first, with poster and time.</li>
-      <li>Post: founder and ranks with <b>${_.notices.label}</b>; max 200 characters (runs of spaces and line breaks count as one space).
+      <li>Post: founder and ranks with <b>${g.notices.label}</b>; max 200 characters (runs of spaces and line breaks count as one space).
       Same people may <b>Take down</b> any notice.</li>
       <li>Kept: newest 20; posting another drops the oldest.</li>
       <li>Delivery, once per citizen: ashore, in the event log at once; not ashore for more than 3 days,
@@ -428,8 +428,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Work</h4>
     <ul>
-      <li>Set: founder and ranks with <b>${_.work.label}</b>. A thing (anything a settlement crate takes: everything but coins and crates), a count from one to
-      ${Wo}, optional minimum quality (QL) (whole number up to ${re}). Max 8 open at once. Same people may <b>Take down</b> any.</li>
+      <li>Set: founder and ranks with <b>${g.work.label}</b>. A thing (anything a settlement crate takes: everything but coins and crates), a count from one to
+      ${Lo}, optional minimum quality (QL) (whole number up to ${dn}). Max 8 open at once. Same people may <b>Take down</b> any.</li>
       <li>Deliver: any citizen, within 3 tiles of the settlement totem: <b>Deliver</b> on a work, or <b>Deliver work</b> in the settlement's menu
       (opens this tab).</li>
       <li>Moves every matching item from your pack (that thing, at the work's QL or better; not worn, held, kept back, in a bag or holding anything) into
@@ -454,7 +454,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Name icons</h4>
     <ul>
-      <li>Before a player's name: trade on a round stone (${pr.filter(e=>e.kind===`craft`).length}), class on a shield (${pr.filter(e=>e.kind!==`craft`).length}). None taken: none shown.</li>
+      <li>Before a player's name: trade on a round stone (${qa.filter(e=>e.kind===`craft`).length}), class on a shield (${qa.filter(e=>e.kind!==`craft`).length}). None taken: none shown.</li>
       <li>Where: chat lines, names over players, Social lists. Hover: trade or class name.</li>
       <li><b>New</b>: a sprout after them, for 7 days from the day they came ashore. Hover: <i>${Ih(3)}</i>.</li>
       <li>Off switch: Settings, Interface, <b>Name icons</b>.</li>
@@ -503,7 +503,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Raised by work only. Eating, drinking and moving items in and out of crates, bags and barrels cost wind and teach nothing.</li>
       <li>Start at 20. Each is raised only by the things listed. One action there = one action in a skill, before the curve and multipliers.</li>
-      <li>Every raise: the same one in ${Yt} knack chance as an action in a skill; the knack lands on that characteristic.</li>
+      <li>Every raise: the same one in ${ji} knack chance as an action in a skill; the knack lands on that characteristic.</li>
     </ul>
     <table>
       <tr><td><b>Body strength</b></td><td>Hit damage. Raised by ${Rg(`body_strength`)}.</td></tr>
@@ -519,7 +519,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Swimming</b>: deep-water speed and wind cost. Learned while out of your depth.</li>
       <li>Both log only whole points. Current value: Skills window (<kbd>K</kbd>).</li>
       <li>Skills window: click a skill for a slider per effect. Left end: the skill's starting value. Right end: 100. Marker: your level.</li>
-      <li>Skills window, top: <b>Sleep bonus</b> on/off and stored (also <b>${ss(mc.get(`sleep_bonus`)?.keys[0]??``)}</b> and the status panel). On: skill gain ${N(2)} on every skill while any is stored, drains in real time. Gained by Sleep in a bed (<i>Beds</i>).</li>
+      <li>Skills window, top: <b>Sleep bonus</b> on/off and stored (also <b>${Ra(da.get(`sleep_bonus`)?.keys[0]??``)}</b> and the status panel). On: skill gain ${N(2)} on every skill while any is stored, drains in real time. Gained by Sleep in a bed (<i>Beds</i>).</li>
     </ul>
     <h3>What you can see</h3>
     <table>
@@ -533,14 +533,14 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Awareness, and how far that circle reaches</h4>
     <ul>
       <li><b>Awareness</b>: a characteristic. <b>Starts at ${Qy}</b>.</li>
-      <li>Sight range: 15 tiles on the flat at 100. At ${Qy}: ${b(Fa(Qy))}
-      (${Math.round(15*Fa(Qy))} tiles against 15). Scales with the square root of the level.</li>
+      <li>Sight range: 15 tiles on the flat at 100. At ${Qy}: ${b(Js(Qy))}
+      (${Math.round(15*Js(Qy))} tiles against 15). Scales with the square root of the level.</li>
       <li>Per level over 20: monster notice range −${$y} (−${eb} at 100); tracking range +${$y} (+${eb} at 100);
-      hit chance +${$y} × darkness, over ${b(Ho)} dark or underground (+${eb} at 100 in full dark).
+      hit chance +${$y} × darkness, over ${b(Fo)} dark or underground (+${eb} at 100 in full dark).
       Animal husbandry to read a trait: one level less per 10 levels over 20 (−${Fm(100)} at 100).</li>
       <li>Raised by ${Rg(`awareness`)}.</li>
       <li>${S(Mm).name} worn: sight +3 tiles, after everything else.</li>
-      <li>Height adds distance; ridges hide what is behind; a wood blocks sight ${Math.ceil(1/as)} trees deep;
+      <li>Height adds distance; ridges hide what is behind; a wood blocks sight ${Math.ceil(1/Ia)} trees deep;
       <b>darkness takes ${P(Kp)} of sight</b>.</li>
       <li>Your settlement is in sight while you hold it; your wildermon see from wherever they work.</li>
       <li>Walls: only <b>solid</b> ones block sight. Window, bay, door, double door, arch, gate: seen through. Fence, half wall: seen over.</li>
@@ -550,11 +550,11 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Creatures far from everybody are stored as their region's count and respawn when somebody comes; never in anybody's sight.
       The island's total wildlife stays the same.</li>
-      <li><b>Turnover</b>: a wild wildermon stays until between ${F(Gt)} and ${F(2*Gt)} old (set by its own number), then goes at
+      <li><b>Turnover</b>: a wild wildermon stays until between ${F(Di)} and ${F(2*Di)} old (set by its own number), then goes at
       its region's next restock; the region is refilled from every kind at current weights.</li>
       <li><b>Reset</b>: every 3 days at the tree rollover, every wild wildermon that can turn over goes, whatever its age, and every region restocks at current weights.</li>
       <li>Never goes while tamed or kept, fighting or fought, struck in the last ${F(8)}, trapped, harnessed, ridden, tied to a post, stunned,
-      marked, offered food in the last ${F(ui)}, or being acted on. Monsters do not turn over.</li>
+      marked, offered food in the last ${F(Jt)}, or being acted on. Monsters do not turn over.</li>
     </ul>
     <h3>Windows</h3>
     <table>
@@ -595,41 +595,41 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Earn <b>points</b> off the best skill covered. Tree: <b>${My} columns of ${Ny}</b>.</li>
       <li>A column is one <b>channel</b> (one rule number); each card names it and the change: ${[`hands`,`aim`,`knit`].map((e,t)=>`<i>${Ly(e,[1,1,Ny][t])}</i>`).join(`, `)}.</li>
       <li>Lower nodes: ${Iy(1)} each; top node: ${Fy(Ny)}. Lower first.</li>
-      <li>Better lower (shown as a minus): ${k(Object.values(Fi).filter(e=>e.lower).map(e=>e.note.toLowerCase()))}.</li>
+      <li>Better lower (shown as a minus): ${k(Object.values(n).filter(e=>e.lower).map(e=>e.note.toLowerCase()))}.</li>
     </ul>`:``}
     ${zy?`<h4>Perk trades</h4>
     <ul>
       <li>${k(Ry.map(e=>`the ${e.name}`))}. No tree, no points.</li>
-      <li><b>${Oa.length} perk tiers of 3</b>. First opens with the trade; others at ${k(Oa.slice(1).map(String))} in its
+      <li><b>${Gc.length} perk tiers of 3</b>. First opens with the trade; others at ${k(Gc.slice(1).map(String))} in its
       main skill. Take <b>one</b> of the 3 per perk tier.</li>
       <li>Each card states the change, e.g. ${zy.name}: <i>${zy.note}</i></li>
       <li>Perks are kept while the trade is held.</li>
     </ul>`:``}
     ${Vy?`<h4>Fighting classes</h4>
     <ul>
-      <li>${k(By.map(e=>`the ${e.name}`))}. ${ks.length} class tiers, opened by <b>class level</b>.</li>
-      <li>Class level: 1 on taking the class (first class tier open); others at ${k(ks.slice(1).map(String))}.
+      <li>${k(By.map(e=>`the ${e.name}`))}. ${jo.length} class tiers, opened by <b>class level</b>.</li>
+      <li>Class level: 1 on taking the class (first class tier open); others at ${k(jo.slice(1).map(String))}.
       Rises on the skill curve with every blow or shot that lands on a creature while held; a killing blow 6 times as much.</li>
       <li>Each class tier: <b>2 spells and a passive</b>; take one. Passive: always on.</li>
       <li>Spell: on the spell bar; costs <b>stamina</b> (% of a full bar); own cooldown in seconds.
-      ${Vy.name}: <i>${un(Vy)} ${Vy.note}</i></li>
+      ${Vy.name}: <i>${Gt(Vy)} ${Vy.note}</i></li>
       <li>Putting the class down removes its level, spells and their bar places.</li>
     </ul>`:``}
     <h4>Rites</h4>
     <ul>
       <li>Fighting classes only. Pushes ${k(Xy.map(String)).replace(` and `,` or `)} channels much harder for a fixed number of seconds;
       paid from <b>favour</b> (as prayer); then a cooldown. The card gives every figure.</li>
-      <li>Some swap one channel for another: ${xs(`redhour`)?.name} is <i>${Zy(`redhour`)}</i>.</li>
+      <li>Some swap one channel for another: ${mo(`redhour`)?.name} is <i>${Zy(`redhour`)}</i>.</li>
       <li>Shown at the head of its class's ${My?`tree or class tiers`:`class tiers`}, with the reason when it cannot be called.</li>
     </ul>
     <h4>Taking up and changing</h4>
     <ul>
-      <li><b>What it offers</b> on every card: its ${Oa.length} perk or class tiers with their opening skill or class level, and a fighting class's
+      <li><b>What it offers</b> on every card: its ${Gc.length} perk or class tiers with their opening skill or class level, and a fighting class's
       rite${My?`, or its ${My} columns with each node's cost and effect`:``}. Read from the rulebook.</li>
       <li><b>Take up</b> and <b>Take this one</b> confirm first, listing what goes, the cost and which perks close.</li>
       <li>Spent points, purse and altar state are the island's answer; a disabled button's reason is the island's own.</li>
       <li>Changing a trade or class: one <b>Bauble of Regret</b> (<i>Take (Bauble of Regret)</i> on another card in a held slot); ${Py} for the old one are lost. The other slot is unchanged. No silver.</li>
-      <li><b>Bauble of Regret</b>: ${b(Ft)} of trowel finds, whole. In the pack, a held trade's or class's card shows <i>Undo</i>: breaks the bauble,
+      <li><b>Bauble of Regret</b>: ${b(_r)} of trowel finds, whole. In the pack, a held trade's or class's card shows <i>Undo</i>: breaks the bauble,
       removes it and ${Py} for it, leaves the slot empty. The other slot is unchanged. Also undoes a patron or a path (<b>Faith</b> window).</li>
     </ul>
     <h4>Window layout</h4>
@@ -680,7 +680,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Search boxes</h4>
     <ul>
       <li>Inventory: name and kind. Recipe book: product, skill, workplace and ingredients at once (<i>leather</i>, <i>mason</i>: the oven and the well;
-      <i>nail</i>: all ${Ol.filter(e=>e.inputs.some(e=>e.item===`nail`)).length} recipes that use nails).</li>
+      <i>nail</i>: all ${ni.filter(e=>e.inputs.some(e=>e.item===`nail`)).length} recipes that use nails).</li>
       <li>Match count at the foot. <kbd>Esc</kbd> clears.</li>
     </ul>
     <h3>The ledger</h3>
@@ -691,9 +691,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>The journal</h3>
     <ul>
-      <li><b>Journal</b> (<kbd>J</kbd>): ${Eo.length} goals in ${Qi.length} chapters, from the first tree felled to a skill at ${Ns}.</li>
+      <li><b>Journal</b> (<kbd>J</kbd>): ${Rs.length} goals in ${_c.length} chapters, from the first tree felled to a skill at ${wa}.</li>
       <li>Optional; no rewards. Each ticks itself when done, is logged, and stays ticked.</li>
-      <li>After ${Qi[0].name}: <b>${Qi[1].name}</b>: ${Qi[1].goals.map(e=>e.text.toLowerCase()).join(`; `)}. Click a goal for how.</li>
+      <li>After ${_c[0].name}: <b>${_c[1].name}</b>: ${_c[1].goals.map(e=>e.text.toLowerCase()).join(`; `)}. Click a goal for how.</li>
     </ul>
     <h3>Crafting</h3>
     <ul>
@@ -706,7 +706,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Failure</h4>
     <ul>
       <li>Failed craft: nothing used up, nothing handed back. Each unit it would have used, off the stacks it would have used: damage by that stack's QL,
-      ${mi}, straight line between.</li>
+      ${Xn}, straight line between.</li>
       <li>Only the units it would have used: a pile's damage rises by that over its count. Reaching 100 damage: those units gone.</li>
       <li>Litre inputs: that damage as a share of the litres it would have taken, lost, to the whole litre; the vessel undamaged.</li>
       <li>Every recipe with a skill check, smelting, alloys, cooking, kilns and glass included; the anvil, brewing and dye recipes the same.
@@ -715,7 +715,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>What is at hand</h4>
     <ul>
       <li>Crafts and station work that use materials take from: pack, then bags on your back, then your stores within <b>3 tiles</b>, nearest first.</li>
-      <li>A run of goes started on a stack: the next stack of the same thing and wood or metal once it is used up; stops when none is left (${Pc(1,`log`,`Pine`)}), not on in another wood or metal.</li>
+      <li>A run of goes started on a stack: the next stack of the same thing and wood or metal once it is used up; stops when none is left (${pc(1,`log`,`Pine`)}), not on in another wood or metal.</li>
       <li>At stations: mould or anvil metal, smelter ore and scrap, kiln clay, fuel for a campfire, smelter, kiln or oven, a casting at an anvil,
       improving stock, brew ingredients. Stacks in a store are marked with the store's name on the station's menu.</li>
       <li>Tools must be carried (moulds, files and so on).</li>
@@ -757,19 +757,19 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Brewing</h3>
     <ul>
-      <li>Fill a barrel (right-click it: <b>Fill with water</b>): to the brim at a shore within 1 tile; from a well or fountain within reach, what it holds. Stand at it, <b>set a brew going</b>. ${_t.length} brews:
-      ${k(_t.map(e=>`<b>${e.name.toLowerCase()}</b>: ${I(e.input,e.count)} + ${e.litres} litres of water, ${F(e.time)}`))}.</li>
+      <li>Fill a barrel (right-click it: <b>Fill with water</b>): to the brim at a shore within 1 tile; from a well or fountain within reach, what it holds. Stand at it, <b>set a brew going</b>. ${di.length} brews:
+      ${k(di.map(e=>`<b>${e.name.toLowerCase()}</b>: ${I(e.input,e.count)} + ${e.litres} litres of water, ${F(e.time)}`))}.</li>
       <li>Yield: litres of drink = litres of water.</li>
       <li>While working: cannot be drawn off; cannot be hurried. Then draw into a bucket and drink from that.</li>
-      <li><b>${li}</b> (right-click a barrel: ${ei.get(`set_brew_spring`)?.label}; 1 water mote used up): brew time ×${$t},
-      ${k(_t.map(e=>`${e.name.toLowerCase()} ${F(e.time*$t)}`))}. Workers' brews too. Not while working; once a barrel ("${at}"); lost when the barrel is picked up.</li>
-      <li>Brew quality (QL): half the ingredients' QL + half your <b>brewing</b>. Failed brew: ingredients damaged by their QL (${mi}); water lost: that damage as a share of the brew's litres, by the barrel's QL, to the whole litre.</li>
+      <li><b>${qt}</b> (right-click a barrel: ${Hr.get(`set_brew_spring`)?.label}; 1 water mote used up): brew time ×${Ft},
+      ${k(di.map(e=>`${e.name.toLowerCase()} ${F(e.time*Ft)}`))}. Workers' brews too. Not while working; once a barrel ("${$s}"); lost when the barrel is picked up.</li>
+      <li>Brew quality (QL): half the ingredients' QL + half your <b>brewing</b>. Failed brew: ingredients damaged by their QL (${Xn}); water lost: that damage as a share of the brew's litres, by the barrel's QL, to the whole litre.</li>
     </ul>
     <h4>Ageing</h4>
     <ul>
       <li>${k(v_.map((e,t)=>`<b>${t?e.name.toLowerCase():e.name}</b>`))} gain QL per island day (${F(jd)}) kept after finishing;
       4 times as much in a barrel in a <b>cellar</b>; capped over the brewed QL; max QL 100.</li>
-      ${Xe.map(({ageing:e,brews:t})=>`<li>${k(t.map(e=>e.name.toLowerCase()))}: ${e.rate} QL a day (${e.rate*4} in a cellar),
+      ${tn.map(({ageing:e,brews:t})=>`<li>${k(t.map(e=>e.name.toLowerCase()))}: ${e.rate} QL a day (${e.rate*4} in a cellar),
       up to ${e.cap} QL more; reached in ${e.cap/e.rate} days out of a cellar, ${e.cap/(e.rate*4)} in one.</li>`).join(``)}
       <li>Ages until the barrel is empty. Examine the barrel: time kept, QL gained, current QL. Drinks are at the current QL.</li>
       <li>A barrel poured into stops ageing (drawing off and pouring back cannot pass the cap).</li>
@@ -803,8 +803,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li><b>Fishing rod</b>: ${B(`make_fishing_rod`)}. Stand at water and fish.</li>
       <li>Line reach: 3 tiles; casts into the deepest water in reach. Inland: no catch.</li>
-      <li>${Un.length} fish at ${new Set(Un.map(e=>e.depth)).size} depths:
-      ${k(Un.map(e=>`<b>${e.name.toLowerCase()}</b> ${e.depth>0?`from ${w(e.depth)} m deep`:`in any water`}${e.level>Un[0].level?`, fishing ${e.level}`:``}`))}.
+      <li>${l.length} fish at ${new Set(l.map(e=>e.depth)).size} depths:
+      ${k(l.map(e=>`<b>${e.name.toLowerCase()}</b> ${e.depth>0?`from ${w(e.depth)} m deep`:`in any water`}${e.level>l[0].level?`, fishing ${e.level}`:``}`))}.
       Shallow beaches give perch at most; deep water right off a bank gives everything.</li>
       <li>Cooked over a fire; helpings by size: pike ${H(`cook_pike`)}, sturgeon ${H(`cook_sturgeon`)}.</li>
     </ul>
@@ -813,16 +813,16 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Bare hook: whatever passes, mostly minnows.</li>
       <li><b>Worms</b> (dug from damp dirt with a shovel; marshes have many): <b>perch</b>. Live <b>minnow</b> or raw <b>meat</b>: <b>pike</b>.
       Whole <b>perch</b>: <b>sturgeon</b>. Corn: a weak bait.</li>
-      <li>Cook with Bait Maker: cuts <b>offal</b> from every carcass; draws ${k((Be.get(`offal`)?.favours??[]).map(e=>`${S(e).name.toLowerCase()}`))}.</li>
+      <li>Cook with Bait Maker: cuts <b>offal</b> from every carcass; draws ${k((Nn.get(`offal`)?.favours??[]).map(e=>`${S(e).name.toLowerCase()}`))}.</li>
       <li>The best bait in the pack goes on automatically; the menu names it.</li>
-      <li>Deep enough water, skill for all: sturgeon is ${b(Tn(`sturgeon`))} of bites on a bare hook, ${b(Tn(`sturgeon`,`perch`))} on perch.</li>
+      <li>Deep enough water, skill for all: sturgeon is ${b(Hn(`sturgeon`))} of bites on a bare hook, ${b(Hn(`sturgeon`,`perch`))} on perch.</li>
     </ul>
     <h4>Net and creel</h4>
     <ul>
       <li><b>Net</b>: ${B(`make_net`)}, knotted with a needle. <b>Dragged</b> through wadeable water: several small fish a haul; big fish escape.</li>
-      <li><b>Creel</b>: ${B(`make_creel`)}. <b>Sink it in water</b> off a bank and bait it; fishes unattended. Holds ${qi.creel.hold??0};
-      about <b>${Math.round(1/Ls)} fish per baiting</b>. Emptied from the bank. Best possible creel, kept baited and emptied:
-      about ${Math.round(hv/45*oo(G))} fish an hour.</li>
+      <li><b>Creel</b>: ${B(`make_creel`)}. <b>Sink it in water</b> off a bank and bait it; fishes unattended. Holds ${vl.creel.hold??0};
+      about <b>${Math.round(1/Oa)} fish per baiting</b>. Emptied from the bank. Best possible creel, kept baited and emptied:
+      about ${Math.round(hv/45*Es(G))} fish an hour.</li>
       <li>Tailor with Fisher's Friend: their nets haul ${b((qy(`Fisher's Friend`)[`catch:fishing_net`]??1)-1)} more on average; their creels
       ${b((qy(`Fisher's Friend`)[`catch:creel`]??1)-1)} likelier to catch per check.</li>
       <li><b>${d.wadd.name}</b>: set to a settlement or work post, fishes the banks in its range and carries the catch home.</li>
@@ -831,7 +831,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li><b>Smoke the</b> <i>fish</i> at a lit campfire: same fish, same quality (QL), rots ${b(1-(Ky(`Smoke Fish`)[`rot:trout`]??1))} slower anywhere.</li>
       <li><b>Fishing Journal</b>: examining water shows depth, each fish's % of bites with the bait they would use, and how often a biting fish stays on with their rod.</li>
-      <li><b>Fish pond</b> (${B(`make_fish_pond`)}, with a shovel), on their settlement: stocks one fish per ${F(dr)} up to ${v(`fish_pond`).pond};
+      <li><b>Fish pond</b> (${B(`make_fish_pond`)}, with a shovel), on their settlement: stocks one fish per ${F(Ja)} up to ${_(`fish_pond`).pond};
       take fish out like comb from a hive; nothing goes in.</li>
     </ul>
     <h3>Fruit trees</h3>
@@ -842,12 +842,12 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       ${td.filter(e=>e.treeless).map(e=>`<li>${A(kb(e.name))}: no trees grow or seed on their own.</li>`).join(``)}
       <li>Spring flowers: ${Mb.map(([e,t])=>`${e} on ${k(t)}`).join(`; `)}.</li>
       <li>A <b>sprout</b> (forestry) planted anywhere grows the tree.</li>
-      <li><b>Prune</b> (${f.get(`prune`)?.skill}, ${f.get(`prune`)?.tool}): ${k(Vu.filter(e=>e.pruned!==null).map(e=>`${e.name.toLowerCase()} to ${Vu[e.pruned].name.toLowerCase()}`))};
+      <li><b>Prune</b> (${s.get(`prune`)?.skill}, ${s.get(`prune`)?.tool}): ${k(Vu.filter(e=>e.pruned!==null).map(e=>`${e.name.toLowerCase()} to ${Vu[e.pruned].name.toLowerCase()}`))};
       +1 log of the tree's kind${Vu.some(e=>e.pruned!==null&&Qp(e)===0)?`, none off a ${k(Vu.filter(e=>e.pruned!==null&&Qp(e)===0).map(e=>e.name.toLowerCase()))}`:``}.</li>
       <li><b>${d.plucka.name}</b> on a settlement: picks bearing trees into the crate.</li>
       <li><b>Seasons</b>: ${Tb.join(`; `)}. Out of season, <b>Pick fruit</b> gives nothing and names the next season; a plucka skips the tree;
       <b>Examine</b> gives its seasons and whether it is in season.</li>
-      <li>Bushes: <b>Harvest</b> with a sickle cuts ${wb.map(e=>`${Z(e.yields??``)} off a ${e.name.toLowerCase()} only in ${k(Ht(e.yields??``))}`).join(`; `)}.</li>
+      <li>Bushes: <b>Harvest</b> with a sickle cuts ${wb.map(e=>`${Z(e.yields??``)} off a ${e.name.toLowerCase()} only in ${k(wi(e.yields??``))}`).join(`; `)}.</li>
       <li>Yield per picking: sapling none; mature about 3; old about 5; more with forestry. A few minutes to regrow.</li>
       <li>${A(I(`apple`,V(`make_apple_pie`,`apple`)))} + a dough: ${H(`make_apple_pie`)} <b>apple pies</b> (the best food).
       ${A(I(`cherry`,V(`make_cherry_preserves`,`cherry`)))}: ${H(`make_cherry_preserves`)} jars of <b>preserves</b> (needs its Recipe read).
@@ -857,37 +857,37 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Forester</h4>
     <ul>
       <li><b>Coppice</b> (hatchet): a mature or older tree back to young, for ${Hy(`Coppice`).coppice??0} logs; it keeps growing.</li>
-      <li><b>Tap resin</b> (carving knife): ${Hy(`Tap Resin`).tap_resin??0} tar from a living ${od[qs].name.toLowerCase()}, once a day per tree;
+      <li><b>Tap resin</b> (carving knife): ${Hy(`Tap Resin`).tap_resin??0} tar from a living ${od[Co].name.toLowerCase()}, once a day per tree;
       the day starts at the daily reset (${K(13)} UTC).</li>
       <li><b>Clear brush</b> (sickle): every bush and reed in the ${Uy}&times;${Uy} tiles round the chosen one, at once;
-      bushes leave ${Eu[ne[y.Bush]].name.toLowerCase()}, reeds ${Eu[ne[y.Reed]].name.toLowerCase()}.</li>
+      bushes leave ${Eu[un[y.Bush]].name.toLowerCase()}, reeds ${Eu[un[y.Reed]].name.toLowerCase()}.</li>
     </ul>
     <h3>Vineyards</h3>
     <ul>
-      <li>Wild vines: in ${Zc.toLowerCase()}es. <b>${x_(xc)}</b> (${S(Fs).name.toLowerCase()} in pack): ${I(Vc,1)};
+      <li>Wild vines: in ${ba.toLowerCase()}es. <b>${x_(os)}</b> (${S(Ea).name.toLowerCase()} in pack): ${I(eo,1)};
       again once the bush regrows, as after a harvest.</li>
       <li><b>Trellis</b>: ${B(`make_trellis`)} (${U(`make_trellis`)}, ${S(R(`make_trellis`).tool??``).name.toLowerCase()}).
-      ${_s()} ${nl()} Turn: moves to the next side of its tile with such a wall; refused where there is none.</li>
-      <li><b>${x_(Ws)}</b> at its foot: roots only where the trellis stands on ${Gn()}.</li>
-      <li>Bears from 3 days after planting, only in <b>${Na}</b>; <b>${x_(to)}</b> out of season gives nothing and says how long.</li>
-      <li>In ${Na}: picked ${ll(1)}; grapes = 6 &times; (${is} + ${Ki} &divide; 130), rounded:
-      ${_l(1)} at the start, ${_l(50)} at ${Ki} 50, ${_l(100)} at 100.</li>
-      <li>Cutting, planting and picking train ${Ki}. Picking a trellis up loses its vine.</li>
-      <li><b>Grape wine</b>: ${I(Sa,Wr.get(`grape_wine`)?.count??0)} + ${Wr.get(`grape_wine`)?.litres} litres of water in a barrel,
-      ${F(Wr.get(`grape_wine`)?.time??0)}. Ages${y_===Wr.get(`wine`)?.ages?` as cherry wine`:``}: ${y_?.rate} quality (QL) a day,
+      ${lo()} ${Ve()} Turn: moves to the next side of its tile with such a wall; refused where there is none.</li>
+      <li><b>${x_(bo)}</b> at its foot: roots only where the trellis stands on ${ae()}.</li>
+      <li>Bears from 3 days after planting, only in <b>${Ks}</b>; <b>${x_(xs)}</b> out of season gives nothing and says how long.</li>
+      <li>In ${Ks}: picked ${Ee(1)}; grapes = 6 &times; (${Fa} + ${_l} &divide; 130), rounded:
+      ${cl(1)} at the start, ${cl(50)} at ${_l} 50, ${cl(100)} at 100.</li>
+      <li>Cutting, planting and picking train ${_l}. Picking a trellis up loses its vine.</li>
+      <li><b>Grape wine</b>: ${I(zc,et.get(`grape_wine`)?.count??0)} + ${et.get(`grape_wine`)?.litres} litres of water in a barrel,
+      ${F(et.get(`grape_wine`)?.time??0)}. Ages${y_===et.get(`wine`)?.ages?` as cherry wine`:``}: ${y_?.rate} quality (QL) a day,
       ${(y_?.rate??0)*4} in a cellar, up to ${y_?.cap} QL more (see Brewing).</li>
     </ul>
     <h3>Farming</h3>
     <ul>
       <li><b>Till</b> (rake in pack): grass or dirt into a field.</li>
       <li>Seeds: foraging (vegetables, starches) and botanizing (spices, fibres)${Ob?`, every season`:``}. A field's menu offers <b>Sow</b> for each carried.</li>
-      <li>${pi.length} growth stages: ${k(pi)}. Time per growth stage by crop (mint fastest, corn slowest).</li>
-      <li><b>Tend</b>: once per growth stage. Untended: ${cc(0).produce} crop. Tended every growth stage: <b>${cc(3).produce} crops</b>.
-      Seed, either way: ${ga()} per harvest (settlement workers too).</li>
-      <li>Crop look, ${k(pi.slice(0,3))}: not tended this growth stage: pale soil, weeds. Tended: dark soil, water in the furrows.</li>
+      <li>${Yn.length} growth stages: ${k(Yn)}. Time per growth stage by crop (mint fastest, corn slowest).</li>
+      <li><b>Tend</b>: once per growth stage. Untended: ${aa(0).produce} crop. Tended every growth stage: <b>${aa(3).produce} crops</b>.
+      Seed, either way: ${Nc()} per harvest (settlement workers too).</li>
+      <li>Crop look, ${k(Yn.slice(0,3))}: not tended this growth stage: pale soil, weeds. Tended: dark soil, water in the furrows.</li>
       <li>Tending and tilling train <b>Farming</b>; farming sets harvest quality (QL).</li>
       <li>Harvesting leaves the field tilled (resowable; a ${d.seavic.name} can run one alone).</li>
-      <li><b>${zd.name}</b>: a floor that farms as a field, ${Ms(1)} in every season while open to the sky or under glass (see Building).</li>
+      <li><b>${zd.name}</b>: a floor that farms as a field, ${Ca(1)} in every season while open to the sky or under glass (see Building).</li>
     </ul>
     <h4>Farmer patches</h4>
     <ul>
@@ -898,15 +898,15 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Seasons</h4>
     <ul>
-      <li>Field growth: ${k(Vp.map(e=>`${Ms(ps[e])} in ${e}`))}.</li>
+      <li>Field growth: ${k(Vp.map(e=>`${Ca(ao[e])} in ${e}`))}.</li>
       <li>Winter: crops <b>hold their growth stage until spring</b>; nothing dies; sowing, tending and harvesting still work. A growth stage running into winter finishes after it.
-      Before the first spring: ${Ms(1)}.</li>
+      Before the first spring: ${Ca(1)}.</li>
       <li>Hovering a field: real time to the next growth stage; in winter, time until spring.</li>
     </ul>
     <h4>Planter</h4>
     <ul>
-      <li>One crop, <b>${Ms(Hs)} in every season</b>, winter included, indoors or out. Cotton growth stage: ${F(Qt.cotton.stageSeconds)} in a spring field,
-      ${F(Qt.cotton.stageSeconds/Hs)} in a planter.</li>
+      <li>One crop, <b>${Ca(vo)} in every season</b>, winter included, indoors or out. Cotton growth stage: ${F(Pt.cotton.stageSeconds)} in a spring field,
+      ${F(Pt.cotton.stageSeconds/vo)} in a planter.</li>
       <li>Sow, tend and harvest from its menu: the field's seeds, growth stages and yields. <b>Pull it up</b>: what grows goes back into the soil.</li>
       <li>Farmer perks that work on it: ${k(N_().map(e=>e.name))}; ${T_(`rotate:plant_seed`)} reads the planter's own last crop.
       Fields only: ${k([`sow_patch`,`tend_patch`,`harvest_patch`].map(T_))}.</li>
@@ -915,17 +915,17 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>Campfires and cooking</h3>
     <ul>
       <li><b>Campfire</b>: right-click the ground, <b>Set furniture down</b> → <b>${bh.campfire.name}</b>; 2 shafts; a 2 by 2 block of the tile's spots, on dry open ground where nothing stands.</li>
-      <li>Fuel, burn time a piece: ${To.map(e=>`${e.said} ${F(e.secs)}`).join(`, `)}. Then <b>Light</b>.</li>
+      <li>Fuel, burn time a piece: ${Ls.map(e=>`${e.said} ${F(e.secs)}`).join(`, `)}. Then <b>Light</b>.</li>
       <li>Peat: dug off a peat bed with a shovel; free.</li>
       <li><b>Cook</b> at a lit fire: cooked meat fills ${b(S(`cooked_meat`).food??0)} of the food bar (raw ${b(S(`meat`).food??0)}); baked potatoes;
       roast onions and nuts; with a <b>clay bowl</b>: berry compote, meat and vegetable stew.</li>
       <li><b>Cottage pie</b> (${U(`make_cottage_pie`)}, clay bowl, lit fire, its Recipe read): ${B(`make_cottage_pie`)}; makes ${H(`make_cottage_pie`)}, ${b(S(`cottage_pie`).food??0)} food each.</li>
-      <li><b>Recipes</b>: ${k(Ci(`recipe`).map(e=>Sc(e).toLowerCase()))}: shut until read. Crafting window: greyed, padlocked, "${s(Ci(`recipe`)[0])}".
-      A Recipe: ${b(Jo)} per butchering of a ${C(Wn.map(e=>d[e]?.name.toLowerCase()??e))} carcass; one not read first. <b>Read recipe</b>: opens it for good, Recipe used up; already open: not read.
+      <li><b>Recipes</b>: ${k(ar(`recipe`).map(e=>ss(e).toLowerCase()))}: shut until read. Crafting window: greyed, padlocked, "${Ec(ar(`recipe`)[0])}".
+      A Recipe: ${b(Vo)} per butchering of a ${C(ie.map(e=>d[e]?.name.toLowerCase()??e))} carcass; one not read first. <b>Read recipe</b>: opens it for good, Recipe used up; already open: not read.
       Simma: does not cook them.</li>
-      <li><b>Oven</b> recipes: a ${Yr.oven} within reach; a brazier does not count. Campfire recipes: a lit fire, oven or brazier.</li>
-      <li><b>Ferments</b>: a go seals a <b>${S(St).name.toLowerCase()}</b>, named for what it makes, at the go's QL and rarity; its vessel used up.
-      <b>Open</b> when ready: the dish at that QL, the vessel back at QL 20; sooner: time left. Some only in a cellar: "${Nt}"</li>
+      <li><b>Oven</b> recipes: a ${at.oven} within reach; a brazier does not count. Campfire recipes: a lit fire, oven or brazier.</li>
+      <li><b>Ferments</b>: a go seals a <b>${S(gi).name.toLowerCase()}</b>, named for what it makes, at the go's QL and rarity; its vessel used up.
+      <b>Open</b> when ready: the dish at that QL, the vessel back at QL 20; sooner: time left. Some only in a cellar: "${hr}"</li>
       <li><b>Serve</b> a dish for a group: 1 share to each other player in reach, nearest first; the rest to you.</li>
       <li>Cooking recipes: in the crafting window, unlocked next to a lit fire. Failed dish: ingredients damaged by their QL.</li>
       <li>Burns fuel in real time; goes cold when out. Unlit: take apart for the wood.</li>
@@ -941,8 +941,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>The oven</h3>
     <ul>
-      <li><b>Oven</b>: masonry, ${B(`make_oven`)}, with a trowel; set down on a block of ${v(`oven`).w*v(`oven`).h} spots.</li>
-      <li>Fuel: anything a fire takes, peat and coal included; holds ${F(Ni)}. Then light it.</li>
+      <li><b>Oven</b>: masonry, ${B(`make_oven`)}, with a trowel; set down on a block of ${_(`oven`).w*_(`oven`).h} spots.</li>
+      <li>Fuel: anything a fire takes, peat and coal included; holds ${F(e)}. Then light it.</li>
       <li>Lit: a cooking fire for every Cook recipe; dishes that burn over an open flame come out right, and better.</li>
       <li>Leaves ashes like any fire; raked out the same way.</li>
     </ul>
@@ -955,8 +955,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Charges: <b>1 a QL</b> of the smelter, up to ${wd({ql:100})} at QL 100; × its rarity's (Rarity). Fuel as a campfire (coal burns longest); light; charge with ore. Smelt time per piece: longer for fine ore and harder metal, shorter in a better smelter.
       Draw the lumps off when done.</li>
       <li>Lumps of one metal merge into one lump; quality (QL) = average weighted by size.</li>
-      <li><b>Melt down</b> (lit smelter): anything cast from metal or hafted to a cast head. Lumps back: ${P(pa)} of its metal, at least ${Fr({uid:0,id:`coin`,ql:1,dmg:0,count:1,extra:`Iron`},1)}.
-      QL: ${P(xl)} of its QL, less its damage. Heat: ${P($c)} of ore's. All of a stack: what fits in the smelter (its charges); the rest stays in the pack.
+      <li><b>Melt down</b> (lit smelter): anything cast from metal or hafted to a cast head. Lumps back: ${P(jr)} of its metal, at least ${al({uid:0,id:`coin`,ql:1,dmg:0,count:1,extra:`Iron`},1)}.
+      QL: ${P(fl)} of its QL, less its damage. Heat: ${P(Sa)} of ore's. All of a stack: what fits in the smelter (its charges); the rest stays in the pack.
       Work done: told to whoever put it in, count and QL per kind.</li>
       <li><b>Alloys</b> at a hot smelter: bronze, brass, pewter, electrum, <b>steel</b> (${B(`make_steel`)}). QL from the input metal; skill only sets how little is lost.</li>
     </ul>
@@ -969,9 +969,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>${S(_d).name}</b> needed: firing a mould, pouring one, casting an anvil, smithing a casting, fitting a padlock.</li>
       <li><b>Anvil mould</b>, poured at the smelter: an anvil of that metal from ${du.get(`anvil_mould`).lumps} lumps; set down on 4 spots of a tile.</li>
       <li>Other moulds, <b>poured at the smelter</b> in any metal: a <b>casting</b> (shovel head casting, nail casting…) out with the lumps.</li>
-      <li>Pouring, a mould or an anvil: ${m(Yl)} at the metal's level, ${qd.map(e=>`${e.name.toLowerCase()} ${fa[e.id]}`).join(`, `)}. Smelting its ore: the same level in ${m(Pr)}.</li>
-      <li>Castings are finished at an <b>anvil</b> in the piece's own trade (${k(ho.map(e=>`<b>${m(e)}</b>`))}), at the metal's level in it. Skill sets success and QL,
-      with the casting (mould and metal QL) and the anvil. Failure: casting damaged by its QL (${mi}), not used up.</li>
+      <li>Pouring, a mould or an anvil: ${h(Yl)} at the metal's level, ${qd.map(e=>`${e.name.toLowerCase()} ${Ar[e.id]}`).join(`, `)}. Smelting its ore: the same level in ${h(il)}.</li>
+      <li>Castings are finished at an <b>anvil</b> in the piece's own trade (${k($c.map(e=>`<b>${h(e)}</b>`))}), at the metal's level in it. Skill sets success and QL,
+      with the casting (mould and metal QL) and the anvil. Failure: casting damaged by its QL (${Xn}), not used up.</li>
       ${yu.filter(e=>e.also).map(e=>`<li><b>${S(e.makes).name}</b>: casting + ${e.also?.count} × ${S(e.also?.item??``).name.toLowerCase()} at the anvil, spent on success.</li>`).join(``)}
       <li>Tool heads and blades: fit a shaft. Swords hit far harder than tools. A helm stops most of a cornered wildermon's damage.</li>
     </ul>
@@ -987,14 +987,14 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Glassblowing</b> (Artisan), at a hot smelter: ${k([`make_glass`,`make_glass_panel`,`make_bottle`,`make_stained_glass`].map(R_))}.</li>
       <li>Glazing: window ${X_(`window`)} glass panels; bay window ${X_(`bay`)}; glass solid wall ${k_()}; glass roof ${O_()} a tile.</li>
       <li>Failed glass, stained glass included: inputs damaged by their QL.</li>
-      <li><b>${d.glimmip.name}</b> line (settlement worker): ${Os.glass}. Any lit smelter, charged or not; does not light or fuel it. Lumps only.
+      <li><b>${d.glimmip.name}</b> line (settlement worker): ${Ao.glass}. Any lit smelter, charged or not; does not light or fuel it. Lumps only.
       Evolves: ${Q(`glimmip`)}.</li>
       <li><b>Bottle</b>: holds ${S(`bottle`).holds??0} of one food or drink; contents rot at ${P(S(`bottle`).shelter??1)} of the rate on the ground.</li>
       <li>Solid <b>stained glass</b> wall: ${L(nf.find(e=>e.id===`stained_glass`)?.bill??[])}; trowel; trains masonry. One firing glazes one wall.
       ${Y_()}</li>
       <li><b>Obsidian glass</b> solid wall: ${L(Cy.bill)}; a floor ${b(ad)} of that; trowel; trains masonry; ${Cy.storeys} storeys,
       ${Yd(Cy.heft)}. Opacity ${b(lm)}: what is behind or below shows at ${b(1-lm)}. Sight passes through. ${$l(Cy)}</li>
-      <li><b>${S(He).name}</b>: <b>Dye it</b>, ${Ro(1)} of dye a panel, one panel an action; keeps the colour; stacks apart from clear ones.</li>
+      <li><b>${S(Fn).name}</b>: <b>Dye it</b>, ${On(1)} of dye a panel, one panel an action; keeps the colour; stacks apart from clear ones.</li>
       <li>A window or bay window is the colour of the <b>last panel fitted</b> (a clear panel last: clear). Seen by everybody, inside and out.
       Stained glass walls keep their gem colours and take no dyed panel.</li>
     </ul>
@@ -1007,7 +1007,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Quality (QL) with a knife of QL <i>n</i>: your Butchering <i>n</i>% of the time; otherwise knife QL × ${E.toFixed(1)} to ${(E+Lf).toFixed(1)}, capped at your Butchering.
       Bare hands: Butchering × ${E.toFixed(1)} to ${(E+Lf).toFixed(1)}, + 1. The menu's <b>Butcher</b> line gives the range for your knife.</li>
       <li>Hides come off <b>raw</b>; useless until treated with lye.</li>
-      <li>${S(`fur`).name} in winter: ×${Dn} a carcass.</li>
+      <li>${S(`fur`).name} in winter: ×${Wn} a carcass.</li>
     </ul>
     <h3>Looking inside a building</h3>
     <ul>
@@ -1026,8 +1026,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>Settling and building</h3>
     <h4>Founding</h4>
     <ul>
-      <li><b>Settlement stake</b>: a shaft, carving knife. Use where you stand: a settlement ${_b} by ${_b} tiles round a settlement totem. Token at least ${Ia} tiles from every other settlement's token on one axis (borders at level 5 5 tiles apart), and at least 100 tiles from every runestone.</li>
-      <li><b>Preview settlement here</b> (tile menu, stake in the pack): border at level ${ao(null)} (${yr(ao(null))} by ${yr(ao(null))} tiles) and, fainter, at level 5 (${yr(5)} by ${yr(5)}), drawn on the ground; red where founding is refused. Log: the refusal, or allowed. Measured from every settlement on the island. Shown until the stake is spent or <b>Clear settlement preview</b>.</li>
+      <li><b>Settlement stake</b>: a shaft, carving knife. Use where you stand: a settlement ${_b} by ${_b} tiles round a settlement totem. Token at least ${Ys} tiles from every other settlement's token on one axis (borders at level 5 5 tiles apart), and at least 100 tiles from every runestone.</li>
+      <li><b>Preview settlement here</b> (tile menu, stake in the pack): border at level ${Ts(null)} (${de(Ts(null))} by ${de(Ts(null))} tiles) and, fainter, at level 5 (${de(5)} by ${de(5)}), drawn on the ground; red where founding is refused. Log: the refusal, or allowed. Measured from every settlement on the island. Shown until the stake is spent or <b>Clear settlement preview</b>.</li>
       <li>One settlement at a time. Building only on its land.</li>
       <li>Items left outside on settlement land: rot rate ${P(ym)} of that off it.</li>
     </ul>
@@ -1084,8 +1084,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       Its menu lists what is missing.</li>
       <li>Ground-floor tiles with no floor planned and no slab poured: <b>Till</b> with a rake into fields (all field rules, Farmer patches and perks included).</li>
       <li>With a field inside: no floor over the field, no roof but glass, no storey above. <b>Clear the field</b> packs it flat again.</li>
-      <li>Growth: <b>${Ms(1)} in every season</b>, winter included (open field: ${k(Vp.map(e=>`${Ms(ps[e])} in ${e}`))}).
-      Cotton growth stage: ${F(Qt.cotton.stageSeconds/1)} all year.</li>
+      <li>Growth: <b>${Ca(1)} in every season</b>, winter included (open field: ${k(Vp.map(e=>`${Ca(ao[e])} in ${e}`))}).
+      Cotton growth stage: ${F(Pt.cotton.stageSeconds/1)} all year.</li>
       <li>Last panel or wall in: crops continue at glasshouse growth speed from their progress. A roof tile or wall removed, or a tile added: field growth speed from there.</li>
       <li>Indoors: items left in it rot at ${P(lf)} of the open-air rate.</li>
     </ul>
@@ -1093,9 +1093,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li><b>Plan floor</b> offers <b>${zd.name.toLowerCase()}</b>, any storey: ${A_()} per tile; mallet; trains carpentry. ${$l(zd)}</li>
       <li>Ribbons: ${j_()} only. Hod carriers: timber and dirt only.</li>
-      <li>Finished: a field, no tilling. Sow, tend, harvest and patches from the bed's storey (all field rules and Farmer perks included). Picked on a pinned storey: walks you up to it first. Asked from another storey: "${Xa(1)}"</li>
-      <li>Growth: <b>${Ms(1)} in every season</b>, winter included, while open: nothing finished above it, or the nearest finished thing above a glass roof.</li>
-      <li>Covered (floor, staircase or roof not of glass above): "${zc}" Growing crop: holds its progress until uncovered.</li>
+      <li>Finished: a field, no tilling. Sow, tend, harvest and patches from the bed's storey (all field rules and Farmer perks included). Picked on a pinned storey: walks you up to it first. Asked from another storey: "${gs(1)}"</li>
+      <li>Growth: <b>${Ca(1)} in every season</b>, winter included, while open: nothing finished above it, or the nearest finished thing above a glass roof.</li>
+      <li>Covered (floor, staircase or roof not of glass above): "${Qa}" Growing crop: holds its progress until uncovered.</li>
       <li>One crop per storey of a tile: a bed over another bed or a field grows its own crop.</li>
       <li>Removed or relaid in another material: its crop goes with it. Settlement farm workers: beds on any storey a finished staircase reaches.</li>
     </ul>
@@ -1112,8 +1112,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Ground-floor wall type in ${k(nf.filter(e=>e.kind===`stone`&&Hu(e,{wall:`portcullis`})).map(e=>e.name.toLowerCase()))}; as wide as a double door.
       Bill: ${L(rm.get(`portcullis`)?.fittings??[])} over the stone's own (stone brick: ${L(Object.entries(Qm(`stone_brick`,`portcullis`).total))}).</li>
-      <li><b>Raise the portcullis</b>: ${Jc(`raise_portcullis`,j)}. <b>Lower the portcullis</b>: ${Jc(`lower_portcullis`,j)}.
-      From either side, within ${oa(`raise_portcullis`)} tile${oa(`raise_portcullis`)===1?``:`s`} of the tile beside it.</li>
+      <li><b>Raise the portcullis</b>: ${_a(`raise_portcullis`,j)}. <b>Lower the portcullis</b>: ${_a(`lower_portcullis`,j)}.
+      From either side, within ${wr(`raise_portcullis`)} tile${wr(`raise_portcullis`)===1?``:`s`} of the tile beside it.</li>
       <li>Down: nothing passes (people, carts, wildermon). Up: everything passes, carts included. Always see-through.</li>
       <li>Pointing at it (either side, any storey) shows up or down and padlocked.</li>
       <li>No padlock: anybody raises or lowers it. <b>Fit a padlock</b>: only its key holder and the settlement's founder raise, lower or take it down.</li>
@@ -1129,8 +1129,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Kept while you have a wall plan on that side running or queued (walking off pauses both). No plan left on that side (refused when reached, or cleared with
       <kbd>Esc</kbd>): request dropped.</li>
       <li>The next solid wall you plan on that side, on any storey, is the hidden door. Several sides can be requested and queued.</li>
-      <li>Lapses after ${F(ns)}: the plan stays a solid wall.</li>
-      <li>On finishing the plan: takes ${L(ya)} from your pack; the padlock becomes its key. Missing from the pack by then: solid wall.</li>
+      <li>Lapses after ${F(Na)}: the plan stays a solid wall.</li>
+      <li>On finishing the plan: takes ${L(Ic)} from your pack; the padlock becomes its key. Missing from the pack by then: solid wall.</li>
       <li>Key holder and settlement founder: a door (walk and see through; dashed seam and keyhole on its face; pointing says your key opens it).</li>
       <li>Everybody else: a solid wall (impassable, opaque, wall actions only; on an island their browser is told solid wall). Wildermon and carts never pass.</li>
     </ul>
@@ -1160,8 +1160,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Under a building with every ground-floor wall built. Dug a tile at a time, ${w(30)} m down (a full storey) in slices of ${w(kv)} m, by somebody inside that
       building (ground floor or its cellar); not through a wall from outside or from the next building's cellar.</li>
-      <li><b>${Vr.get(`dig_cellar`)?.label}</b>: shovel, Digging, a slice an action, a dirt per slice. At the rock:
-      <b>${Vr.get(`mine_cellar`)?.label}</b>: pickaxe, Mining; each slice gives what mining that rock gives (${h_} by stone, or ore where a vein runs under).</li>
+      <li><b>${Le.get(`dig_cellar`)?.label}</b>: shovel, Digging, a slice an action, a dirt per slice. At the rock:
+      <b>${Le.get(`mine_cellar`)?.label}</b>: pickaxe, Mining; each slice gives what mining that rock gives (${h_} by stone, or ore where a vein runs under).</li>
       <li>A vein needs its own Mining level${g_?`, ${g_.fx[`ore:below`]} less with ${g_.name}`:`, as a face of it does`}.</li>
       <li>Only where every tile corner has ${w(3)} m or more soil and the floor (${w(30)} m under the ground floor) is above the sea.
       Never under a poured foundation or a deck on piers.</li>
@@ -1186,7 +1186,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Filling in</h4>
     <ul>
       <li>Ground over a cellar: no digging, raising or levelling. A building over a cellar cannot be removed from the plan until every cellar tile is filled.</li>
-      <li><b>${Vr.get(`fill_cellar`)?.label}</b>: a dirt, clay or sand a slice an action, from the pack or something beside you; once everything down there is
+      <li><b>${Le.get(`fill_cellar`)?.label}</b>: a dirt, clay or sand a slice an action, from the pack or something beside you; once everything down there is
       carried out and the way down on that tile removed.</li>
     </ul>
     <h3>Jetties, balconies, railings and columns</h3>
@@ -1245,12 +1245,12 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Keeps its facing whatever the view. <b>Turn it</b>: ${P(1/ob)} round. Stairs and ladders: Q and E pick the climbing side (and the half on a
       ${Ad}, a half at a time).</li>
       <li>Storage (${ab.length} pieces): ${k(ab.map((e,t)=>`${e.name.endsWith(`s`)?``:`a `}${e.name.toLowerCase()} ${t===0?`takes `:``}${e.capacity}`))}
-      (plank crate: ${ja.plank.capacity}).</li>
+      (plank crate: ${Ws.plank.capacity}).</li>
       <li><b>Larder</b>: food and drink (raw or cooked), flour, dough and cornmeal only.</li>
       <li><b>Open</b> to see inside; <b>Put away</b> on a carried item while beside it. Must be empty to pick up.</li>
       <li>Drag a stack from the inventory onto a crate, cart, wagon or holding piece: goes in whole (Put away rules); walks there if out of reach.
       Not into a trash crate or market stall.</li>
-      <li>Dropped on a <b>${v(`crate_shelf`).name.toLowerCase()}</b>: into its crates in order of its ${v(`crate_shelf`).crates??0} spots, front row first,
+      <li>Dropped on a <b>${_(`crate_shelf`).name.toLowerCase()}</b>: into its crates in order of its ${_(`crate_shelf`).crates??0} spots, front row first,
       each taking what it has room for. Leftovers stay in your pack. Crates shut to you (somebody else's, padlocked, or a settlement store your rank cannot use) are skipped.</li>
     </ul>
     <h3>Shop counters</h3>
@@ -1260,10 +1260,10 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       solid log wall ${Qm(`log`,`solid`).needed.log??0}).</li>
       <li><b>Ground floor</b> only, in a wall with no building across it: that side is the <b>street</b>; no building is planned or added onto that tile afterwards.</li>
       <li>Impassable; carries a storey like any wall; does not block sight.</li>
-      <li>Owner: whoever planned it. Within <b>${ts} tiles</b> of the wall's middle, either side: <b>Set out on the counter</b> on a pack item, or drag the stack.
-      Holds <b>${va} things</b>, as a stall; a wildermon crate is the only furniture it takes.</li>
+      <li>Owner: whoever planned it. Within <b>${Ma} tiles</b> of the wall's middle, either side: <b>Set out on the counter</b> on a pack item, or drag the stack.
+      Holds <b>${Fc} things</b>, as a stall; a wildermon crate is the only furniture it takes.</li>
       <li>Prices: <b>Stall</b> tab of the <b>Market</b> window; unpriced items are not for sale.</li>
-      <li>Buyers: <b>street side only</b>, within ${ts} tiles, not inside any building (the shop's other rooms and next door included).
+      <li>Buyers: <b>street side only</b>, within ${Ma} tiles, not inside any building (the shop's other rooms and next door included).
       Right-click beside it: <b>Buy</b> (<b>Buy from</b> its keeper's counter where several sell onto the tile), or <b>Look at</b> and <b>Buy</b> on an item.</li>
       <li>Items and prices visible within <b>6 tiles</b>; further off, only the count.</li>
       <li>Silver goes to its <b>till</b>: keeper empties it from either side with <b>Take the takings</b>; items come back with <b>Take</b>.</li>
@@ -1280,15 +1280,15 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       that ground is in sight from as far as you can see.</li>
       <li><b>Take the lantern down</b>: back to the pack with its remaining candle, still lit if it was. Cannot be picked up with a lantern in it.</li>
       <li><b>Padlock</b>: without the key nobody fits or removes a lantern, adds a candle, puts it out or picks the piece up. Anybody may <b>strike a light</b>.</li>
-      <li>Not set down with its arm and lantern into a wall: <i>${Ut}</i> <b>Turn it</b> skips such facings.</li>
+      <li>Not set down with its arm and lantern into a wall: <i>${Ti}</i> <b>Turn it</b> skips such facings.</li>
       <li><b>Rune lantern post</b>: ${B(`make_rune_lantern`)} (${U(`make_rune_lantern`)}). No lantern: at night lights the ground for everybody as a lantern of its quality (QL),
       <b>${Kd(mv)} tiles at QL ${mv} to ${Kd(G)} at QL ${G}</b>, in sight from as far as you can see.
       No candle, no fuel, never goes out. Set down, turned, padlocked and picked up as any piece; not allowed in a cellar.</li>
     </ul>
     <h3>Memorial stones</h3>
     <ul>
-      <li><b>Memorial stone</b>: ${B(`make_${bt}`)} (${U(`make_${bt}`)}). Set down on a ${v(bt).w} by ${v(bt).h} block of subtiles.</li>
-      <li><b>Engrave</b>: within <b>${Hm} tiles</b>, ${S(ri).name.toLowerCase()} in pack; one line up to <b>72 characters</b>.
+      <li><b>Memorial stone</b>: ${B(`make_${mi}`)} (${U(`make_${mi}`)}). Set down on a ${_(mi).w} by ${_(mi).h} block of subtiles.</li>
+      <li><b>Engrave</b>: within <b>${Hm} tiles</b>, ${S(Gr).name.toLowerCase()} in pack; one line up to <b>72 characters</b>.
       ${A((x.get(`masonry`)?.name??`masonry`).toLowerCase())} work: trains it, wears the chisel like an action.</li>
       <li>Cleaned like chat: line breaks and tabs become spaces; runs of spaces become one. <b>Cut a new line</b> replaces it.</li>
       <li>Who may engrave: whoever set it down and anybody of the settlement it stands on; nobody muted by a keeper.</li>
@@ -1297,26 +1297,26 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Garden pieces</h3>
     <ul>
-      ${p_.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${v(e).w} by ${v(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
+      ${p_.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${_(e).w} by ${_(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
       <li><b>Plant pink, white, yellow or blue wildflowers</b> (${(x.get(`farming`)?.name??`farming`).toLowerCase()}, 6 s base): 2 wildflowers, one slot. <b>Pull up flowers</b>: empties every slot.</li>
-      <li><b>Trim into a ${C([...qe])}</b> (${fn}, ${S(br).name.toLowerCase()}, 12 s base). <b>Clip ${C([...Re])}</b> (10 s base): a full hedge.
-      <b>Prune</b> (${Mn}, ${S(Zn).name.toLowerCase()}, 15 s base): anyone.</li>
-      <li><b>Hang</b> a trophy, <b>Set down</b> a potted plant, <b>Take down</b> (3 s base): whoever set the piece down, or a citizen of its settlement. A trophy: ${C(Object.entries(Wp).filter(([,e])=>e.trophy).map(([,e])=>e.name.toLowerCase()))}, shown with its slayer's name; none in the pack: <i>${de.noTrophy}</i> Not picked up with something on it.</li>
+      <li><b>Trim into a ${C([...Qt])}</b> (${Cl}, ${S(fe).name.toLowerCase()}, 12 s base). <b>Clip ${C([...jn])}</b> (10 s base): a full hedge.
+      <b>Prune</b> (${Ge}, ${S(vt).name.toLowerCase()}, 15 s base): anyone.</li>
+      <li><b>Hang</b> a trophy, <b>Set down</b> a potted plant, <b>Take down</b> (3 s base): whoever set the piece down, or a citizen of its settlement. A trophy: ${C(Object.entries(Wp).filter(([,e])=>e.trophy).map(([,e])=>e.name.toLowerCase()))}, shown with its slayer's name; none in the pack: <i>${yn.noTrophy}</i> Not picked up with something on it.</li>
       <li>Growth for everybody alike: off the moment it was set down and the season. Picked up and set down again: grows again from then; keeps its flowers, shape, clip, prunes and kind.</li>
     </ul>
     <h3>Home pieces</h3>
     <ul>
-      ${qr.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${v(e).w} by ${v(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
-      <li><b>Add to compost</b> (3 s base): one stack, to 20. <b>Take compost</b> (4 s base): 2 days after the last thing in. <b>Spread compost</b> (${zt}, 5 s base): 1 compost, a sown field or planter, next harvest QL +10, once a crop.</li>
+      ${rt.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${_(e).w} by ${_(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
+      <li><b>Add to compost</b> (3 s base): one stack, to 20. <b>Take compost</b> (4 s base): 2 days after the last thing in. <b>Spread compost</b> (${xi}, 5 s base): 1 compost, a sown field or planter, next harvest QL +10, once a crop.</li>
       <li><b>Put on stand</b>, <b>Take off</b> (3 s base): one piece a slot. <b>Swap with worn</b> (6 s base): every slot; kept on: anything not armour, anything locked. Whoever set it down, or a rank that may use the crates on its settlement. Not picked up with armour on it.</li>
       <li><b>Open</b>, <b>Close</b> curtains: anyone, seen by everyone.</li>
     </ul>
     <h3>Furnishings</h3>
     <ul>
-      ${ua.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${v(e).w} by ${v(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
-      <li><b>Sit</b> (120 s base): a stone bench, a garden swing, a gazebo, a footstool; seats full: <i>${dl.seatsFull.replace(`{name}`,`Stone bench`).replaceAll(`{n}`,`2`)}</i> Stamina back ×${tt(Qs)} standing still's in a swing, ×${tt(fr)} on the rest. Moving gets you up.</li>
+      ${Or.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${_(e).w} by ${_(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
+      <li><b>Sit</b> (120 s base): a stone bench, a garden swing, a gazebo, a footstool; seats full: <i>${Oe.seatsFull.replace(`{name}`,`Stone bench`).replaceAll(`{n}`,`2`)}</i> Stamina back ×${sn(Fi)} standing still's in a swing, ×${sn(Ha)} on the rest. Moving gets you up.</li>
       <li><b>Add mixed grass</b> to a hay bale stack (4 s base): to 20. Feeds kept wildermon within 8 tiles, 1 a day each, before your stores.</li>
-      <li>Water trough: water carriers fill it; within 8 tiles a kept wildermon drinks 1 litre a day; care lasts ×${za}.</li>
+      <li>Water trough: water carriers fill it; within 8 tiles a kept wildermon drinks 1 litre a day; care lasts ×${Os}.</li>
       <li><b>Point an arm</b> (2 s base): a settlement or a Runestone on your map, up to 4. <b>Take down arm</b>. <b>Examine</b>: each arm's bearing and distance, read now.</li>
       <li><b>Name</b> a cairn (6 s base): up to 32 characters; whoever set it down, or a citizen of its settlement.</li>
       <li><b>Put in wildflowers</b>, <b>Take out wildflowers</b> (2 s base): to 3; after 7 days wilted, thrown out.</li>
@@ -1325,28 +1325,28 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Fittings</h3>
     <ul>
-      ${ye.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${v(e).w} by ${v(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
-      <li><b>Put in candles</b> (2 s base): 3 candles; burn ${Ap(an(E))} at QL ${E}, ${Ap(an(100))} at QL 100. <b>Strike a light</b>: a flame in hand or within reach. <b>Put it out</b>: the candles kept. Light: 3 tiles at night. Dye: one lantern a dyeing, first to last, up to 3.</li>
+      ${mt.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${_(e).w} by ${_(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
+      <li><b>Put in candles</b> (2 s base): 3 candles; burn ${Ap(Bt(E))} at QL ${E}, ${Ap(Bt(100))} at QL 100. <b>Strike a light</b>: a flame in hand or within reach. <b>Put it out</b>: the candles kept. Light: 3 tiles at night. Dye: one lantern a dyeing, first to last, up to 3.</li>
       <li>Moss boulder: <b>Scrub the moss</b> (a brush) back to bare; fully green again in 5 days. <b>Keep moss</b>, <b>Let workers scrub it</b>: whoever set it down; kept, a worker's scrub skips it.</li>
-      <li>Tree bench: on the tile of a ${fi()} tree; <b>Cut down</b> refused while it stands. <b>Sit</b>: 6 seats. Window seat: <b>Sit</b>: 2 seats.</li>
+      <li>Tree bench: on the tile of a ${Xt()} tree; <b>Cut down</b> refused while it stands. <b>Sit</b>: 6 seats. Window seat: <b>Sit</b>: 2 seats.</li>
       <li><b>Put on the shelf</b>, <b>Take</b> a herb (2 s base): to 12 herbs. Not picked up with herbs on it.</li>
-      <li><b>Practise</b> at a training dummy: a melee weapon in hand; swing time and stamina as a fight's; its skill gain ×${Cp} a landed blow's (${xi()}); no damage either way.</li>
+      <li><b>Practise</b> at a training dummy: a melee weapon in hand; swing time and stamina as a fight's; its skill gain ×${Cp} a landed blow's (${rr()}); no damage either way.</li>
       <li><b>Shoot</b> at an archery target: a bow in hand and arrows, within its range; draw time and stamina as a fight's; archery gain ×${Cp} a landed shot's. To 12 arrows. <b>Pull arrows</b> (3 s base): one in 4 broken, the rest back.</li>
       <li><b>Tie up</b>, <b>Untie</b> (3 s base): a boat within 1 tile of the post, one at a time; by whoever set the boat down or holds its key. Tied: <b>Take the helm</b> and <b>Pick it up</b> refused to anyone else; rowed further than 1 tile off, the tie holds nothing.</li>
       <li><b>Carve</b> a stone bust (10 s base): a citizen of the settlement it stands on, from its roll (Social window); whoever set it down, or a citizen.</li>
     </ul>
     <h3>Adornments</h3>
     <ul>
-      ${ko.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${v(e).w} by ${v(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
-      <li><b>${S(Ye).name}</b>: ${B(`make_${Ye}`)} (${U(`make_${Ye}`)}, ${R(`make_${Ye}`).baseTime} s base). ${S(`worker_nameplate`).description??``} <b>Hang a nameplate</b>, <b>Take down the nameplate</b> (3 s base): whoever set the bed down.</li>
-      <li><b>${h.footbridge.name}</b>: <b>Throw a bridge across</b>, ${h.footbridge.name.toLowerCase()}: ${h.footbridge.bill.map(([e,t])=>`${t} ${S(e).name.toLowerCase()}`).join(`, `)} a tile of deck (${h.footbridge.skill}). Deck: 1 tile, ends on the banks either side; walked, not driven.</li>
-      <li><b>Plant a water lily</b> (3 s base): a water lily root, up to 3. Botanize on a lily pond's tile or a tile beside it: the water's-edge finds (${We()}).</li>
+      ${Vs.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${_(e).w} by ${_(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
+      <li><b>${S(en).name}</b>: ${B(`make_${en}`)} (${U(`make_${en}`)}, ${R(`make_${en}`).baseTime} s base). ${S(`worker_nameplate`).description??``} <b>Hang a nameplate</b>, <b>Take down the nameplate</b> (3 s base): whoever set the bed down.</li>
+      <li><b>${sr.footbridge.name}</b>: <b>Throw a bridge across</b>, ${sr.footbridge.name.toLowerCase()}: ${sr.footbridge.bill.map(([e,t])=>`${t} ${S(e).name.toLowerCase()}`).join(`, `)} a tile of deck (${sr.footbridge.skill}). Deck: 1 tile, ends on the banks either side; walked, not driven.</li>
+      <li><b>Plant a water lily</b> (3 s base): a water lily root, up to 3. Botanize on a lily pond's tile or a tile beside it: the water's-edge finds (${Ln()}).</li>
       <li><b>Clear the ivy</b>: 1 ivy cutting a wall cleared. Ivy wall panel: its wall's ivy bare to full in 7 days, any finished wall; worker scrubs skip that wall.</li>
-      <li><b>Sweet peas</b>: ${k(Tc)}, or by season (${kt.spring} in spring, ${kt.summer} in summer).</li>
+      <li><b>Sweet peas</b>: ${k(us)}, or by season (${dr.spring} in spring, ${dr.summer} in summer).</li>
       <li><b>Sow</b> a herb spiral's slot (3 s base): a herb seed, 4 slots. <b>Pick</b> a ripe slot (3 s base): 2 herbs at your farming; regrows from sown.</li>
       <li><b>Name</b> a buoy (6 s base): up to 32 characters; whoever set it down, or a citizen of its settlement. Map: whoever set it down; and citizens of the settlement it floats on. Light: 2 tiles at night.</li>
-      <li>Cauldron hearth, lit: ${kr.map(e=>`${e.label} ×4`).join(`, `)}: inputs ×4, servings ×4, the go's base time; no pot or bowl.</li>
-      <li><b>Put on the rack</b>, <b>Take the cheese</b> (3 s base): to 8 cheeses; each +${Me.rate} QL a day, ×4 in a cellar, to +${Me.cap}. Not picked up with cheese on it.</li>
+      <li>Cauldron hearth, lit: ${xe.map(e=>`${e.label} ×4`).join(`, `)}: inputs ×4, servings ×4, the go's base time; no pot or bowl.</li>
+      <li><b>Put on the rack</b>, <b>Take the cheese</b> (3 s base): to 8 cheeses; each +${Yo.rate} QL a day, ×4 in a cellar, to +${Yo.cap}. Not picked up with cheese on it.</li>
       <li>Fur: labelled with the kind it was butchered off. Pelt rug: the kind of its first fur, its body and belly colours.</li>
       <li><b>Throw the stones</b> at a game table (2 s base): 1 to 6 points a throw; 2 players, seated or beside it, in turn; first to 12 wins. Winner: in both logs, a win on the table's tally.</li>
       <li>Gem lamp: light 2 tiles at night, in its gem's colour.</li>
@@ -1354,14 +1354,14 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Obsidian pieces</h3>
     <ul>
-      <li><b>${S(ms).name}</b>: ${S(`obsidian`).description??``} Used in every piece below.</li>
-      ${qc.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${v(e).w} by ${v(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
-      <li><b>Put in a candle</b> (2 s base): 1; burns ${Ap(ro(E))} at QL ${E}, ${Ap(ro(100))} at QL 100. <b>Strike a light</b>: a flame in hand or within reach. <b>Put it out</b>: the candle kept. Light: 3 tiles at night.</li>
+      <li><b>${S(oo).name}</b>: ${S(`obsidian`).description??``} Used in every piece below.</li>
+      ${ga.map(e=>`<li><b>${S(e).name}</b>: ${B(`make_${e}`)} (${U(`make_${e}`)}, ${R(`make_${e}`).baseTime} s base). ${_(e).w} by ${_(e).h} subtiles. ${S(e).description??``}</li>`).join(``)}
+      <li><b>Put in a candle</b> (2 s base): 1; burns ${Ap(Cs(E))} at QL ${E}, ${Ap(Cs(100))} at QL 100. <b>Strike a light</b>: a flame in hand or within reach. <b>Put it out</b>: the candle kept. Light: 3 tiles at night.</li>
       <li>Obsidian throne: <b>Sit</b>, 1 seat, the founder of the settlement it stands on only. <b>Examine</b>: that settlement's name, level, citizens (founder and roll) and workers, as they are now.</li>
-      <li><b>Name</b> an obsidian obelisk (6 s base): up to 32 characters; whoever set it down, or a citizen of its settlement. Glint: ${mo()}, island clock.</li>
-      <li>Fountains (${k(Zt.map(e=>S(e).name.toLowerCase()))}): each a well, and the foot of an aqueduct.</li>
+      <li><b>Name</b> an obsidian obelisk (6 s base): up to 32 characters; whoever set it down, or a citizen of its settlement. Glint: ${Qc()}, island clock.</li>
+      <li>Fountains (${k(Nt.map(e=>S(e).name.toLowerCase()))}): each a well, and the foot of an aqueduct.</li>
       <li>Obsidian vase: <b>Put in wildflowers</b>, <b>Take out wildflowers</b> (2 s base): to 3; after 7 days wilted.</li>
-      <li>Obsidian wind chime: silent under ${Math.round(ra*100)}% wind; chime volume ×${Za} at ${Math.round(ra*100)}%, rising evenly to ×${So(1)} at 100%.</li>
+      <li>Obsidian wind chime: silent under ${Math.round(xr*100)}% wind; chime volume ×${_s} at ${Math.round(xr*100)}%, rising evenly to ×${ra(1)} at 100%.</li>
       <li><b>Carve</b> an obsidian bust (10 s base): as a stone bust.</li>
       <li>Light, always on: lava lamp column 3 tiles at night; ember orb 1 tile by day to 4 at full night.</li>
     </ul>
@@ -1382,10 +1382,10 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li><b>Work post</b>: <b>${B(`make_work_post`,!0)}</b>, mallet. Driven in on any tile <b>outside your own borders</b> (refused inside).</li>
       <li><b>Set a wildermon to it</b> (its menu): <b>one</b>, following you within 4 tiles or in a crate in your pack or beside you (let out at the post). Same task and skill pay as on a settlement, measured from the post.</li>
-      <li>Range: <b>${Qa(1)} tiles round a rough post, ${Qa(G)} round the best</b>, whatever the wildermon's own range.</li>
+      <li>Range: <b>${vs(1)} tiles round a rough post, ${vs(G)} round the best</b>, whatever the wildermon's own range.</li>
       <li>Loads go into anything with room inside that circle; with nothing there, all the way home.</li>
       <li>Hungry: it eats the lowest-QL thing of its diet from a container <b>you made</b> inside that circle, as a settlement worker does from its settlement's.</li>
-      <li><b>Rots where it stands</b>: <b>${F(uc)}</b> (roughest) to <b>${F(ws)}</b> (best); leans as it goes; one warning near the end.</li>
+      <li><b>Rots where it stands</b>: <b>${F(sa)}</b> (roughest) to <b>${F(Eo)}</b> (best); leans as it goes; one warning near the end.</li>
       <li>Fallen, pulled up or stood down, its worker goes, first that applies: an empty <b>wildermon crate</b> in your pack; else <b>follows you</b>,
       set down beside you, if nothing does; else <b>works on your settlement</b> if a working slot is free; else back to the wild.</li>
       <li>Can be pulled up early; comes up as worn as it was.</li>
@@ -1397,27 +1397,27 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       Works its task within <b>its own work range of you</b>, measured from the tile you stand on as you move.</li>
       <li>Storage: crates and storage furniture you may put into, carts, wagons and boats included, within that range and <b>not on any settlement</b>; the cart you pull, what you drive and the boat you are in, wherever they are. Not stalls, trash crates, mailboxes, hives, ponds or barrels.</li>
       <li>Loads: the bin that takes them first, then the nearest store with room. No storage in reach: &ldquo;${M({why:`nostore`,n:d.rabba.workRange,around:!0},`forage`)}&rdquo; Full: &ldquo;${M({why:`full`,n:0,around:!0},`forage`)}&rdquo; Nothing is dropped.</li>
-      <li>Tasks: every gathering task, as on a post; and at the stores ${k(ml())}, makings out of storage in reach. Settlement only: guarding, stoking, sparring and every task at settlement stations, buildings or wildermon.</li>
+      <li>Tasks: every gathering task, as on a post; and at the stores ${k(je())}, makings out of storage in reach. Settlement only: guarding, stoking, sparring and every task at settlement stations, buildings or wildermon.</li>
       <li>Over 8 tiles past its range of you: walks to you.
-      Left behind (over <b>40</b> tiles from you, or no way through toward you): to your tile, or the nearest it may stand on within 8; working on. Neither: <b>${At}</b>, follows you.</li>
+      Left behind (over <b>40</b> tiles from you, or no way through toward you): to your tile, or the nearest it may stand on within 8; working on. Neither: <b>${fr}</b>, follows you.</li>
       <li><b>Stop</b> (status panel, or <b>Stop work around me</b> on its menu): back to following you; with another following you by then, as a post's worker goes. On the island it also stops when you go offline.</li>
       <li>Not counted against your settlement level's working slots.</li>
     </ul>
     <h3>Raw materials, worked materials, seed, sprouts, rubbish, and something to pull it in</h3>
     <ul>
-      <li><b>Raw material bin</b>: <b>${v(`bulk_bin`).capacity}</b> of unworked material from the ground, trees, veins or wildermon (ore, logs, dirt, sand, clay, shards, wool, hides).
+      <li><b>Raw material bin</b>: <b>${_(`bulk_bin`).capacity}</b> of unworked material from the ground, trees, veins or wildermon (ore, logs, dirt, sand, clay, shards, wool, hides).
       Refuses anything worked at a bench, kiln or smelter (bricks, planks, lumps) and food.</li>
       <li><b>Craft material bin</b>: same bill; takes exactly what the raw bin refuses: every bench, kiln or smelter product (planks, nails, ribbons, hinges, lumps, bricks,
       cloth, arrows). Together they take every material; neither takes tools, crops or meals.</li>
-      <li>Weighed, not counted (first of ${Ys.filter(e=>e.heft).length} such pieces): <b>${mb} kg</b>
+      <li>Weighed, not counted (first of ${Mi.filter(e=>e.heft).length} such pieces): <b>${mb} kg</b>
       (${Math.round(mb/S(`nail`).weight)} nails or ${Math.round(mb/S(`plank`).weight)} planks); no item-count limit. Stronger wood: proportionally more.</li>
-      <li><b>Seed bin</b>, <b>sprout bin</b>: ${v(`seed_bin`).w*v(`seed_bin`).h} subtile each, ${B(`make_seed_bin`)} apiece; weighed.
+      <li><b>Seed bin</b>, <b>sprout bin</b>: ${_(`seed_bin`).w*_(`seed_bin`).h} subtile each, ${B(`make_seed_bin`)} apiece; weighed.
       Seed bin <b>${hb} kg</b> (${Math.round(hb/S(`wheat_seed`).weight)} wheat seeds or ${Math.round(hb/S(`potato_seed`).weight)} seed potatoes): the
-      ${Xs.size} sowable seeds only. Sprout bin <b>${gb} kg</b> (${Math.round(gb/S(`sprout`).weight)} sprouts): sprouts only.</li>
+      ${Ni.size} sowable seeds only. Sprout bin <b>${gb} kg</b> (${Math.round(gb/S(`sprout`).weight)} sprouts): sprouts only.</li>
       <li><b>Trash crate</b>: destroys each stack put in, whole: <b>${Nu}</b> after put in, linear between.
       Timed per stack from put in, by you or a worker; a stack added to one already in it: goes with that one; taken out before its time: kept. Examine: this crate's time.
       <b>Put away</b> never picks it; use <b>Throw it in the trash</b> on the item.</li>
-      <li><b>Small cart</b>: holds ${v(`cart`).capacity}. <b>Take hold of it</b>: follows you until you <b>let go</b>. One cart at a time; not into water or over what it cannot roll over.</li>
+      <li><b>Small cart</b>: holds ${_(`cart`).capacity}. <b>Take hold of it</b>: follows you until you <b>let go</b>. One cart at a time; not into water or over what it cannot roll over.</li>
     </ul>
     <h3>Bridges</h3>
     <ul>
@@ -1427,16 +1427,16 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       middle of; everything between at least ${w(3)} m below the deck over its tile's middle (a gap, not a slope).</li>
       <li>End height: the tile's middle (mean of corners), or the top of a poured foundation or finished deck on piers; an upper-floor end at that floor's height.
       Ends within ${w(12)} m: a level deck at their mean.</li>
-      <li>${k(Object.values(h).filter(e=>e!==cn&&!e.material).map(e=>`<b>${e.name.toLowerCase()}</b> (${L(e.bill)} a span${e.tool===`trowel`?`, trowel`:``}): <b>${e.span}</b> tiles, ${e.carts?`carries a cart`:`foot traffic only`}`))}.</li>
+      <li>${k(Object.values(sr).filter(e=>e!==Ut&&!e.material).map(e=>`<b>${e.name.toLowerCase()}</b> (${L(e.bill)} a span${e.tool===`trowel`?`, trowel`:``}): <b>${e.span}</b> tiles, ${e.carts?`carries a cart`:`foot traffic only`}`))}.</li>
       <li>One bridge per wall material: max length its storeys + 4 tiles; bay (one arch or beam) at most its heft + 1 tiles, all bays one length;
       max drop under the deck its storeys; its tool and trade. Per span: a solid wall's bill a lane. Per pier (one between bays): a solid wall's bill a storey of drop there, rounded up.
-      ${k(Object.values(h).filter(e=>e.material).map(e=>`<b>${e.name.toLowerCase()}</b> ${e.span} tiles, bay ${e.bay}, drop ${e.storeys} storeys`))}.</li>
+      ${k(Object.values(sr).filter(e=>e.material).map(e=>`<b>${e.name.toLowerCase()}</b> ${e.span} tiles, bay ${e.bay}, drop ${e.storeys} storeys`))}.</li>
       <li>Lanes: up to 3: the line set out along; at 2, one more on the side picked; at 3, one more each side. Every lane's ends land as the line's,
       on the same storey within ${w(12)} m. 2 lanes: wagons cross. 3 lanes: furniture and stalls on the outer lanes of a finished deck.
       Furniture under a deck: <b>${w(20)} m</b> clearance.</li>
       <li><b>Ramp</b> (ends further apart): rises evenly, at most <b>${w(15)} m</b> per tile of deck, or refused with the tiles needed. A storey is ${w(30)} m:
-      one storey needs at least ${Xn(30)} tiles of deck;
-      ${(e=>`${e} storeys (ground to storey ${e+1}) at least ${Xn(e*30)}`)(2)}.
+      one storey needs at least ${ue(30)} tiles of deck;
+      ${(e=>`${e} storeys (ground to storey ${e+1}) at least ${ue(e*30)}`)(2)}.
       Ends may be on different storeys or one on the ground; you walk it at the storey you stepped on from and step off at the far end's storey. On any other storey, or the ground, you walk under it.
       Cost: a span's bill per tile of deck, fitted piece by piece: a go fits any one material it needs that is to hand. Carries a cart only with both ends on the ground. Drawbridges are always level.</li>
       <li>Ends may also be a finished upper floor (jetty floors included) or a finished deck on piers. Not inside a building on a ground floor laid on the ground,
@@ -1444,15 +1444,15 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>End storeys: near end, the storey you stand on; far end, the storey pinned on the storey control (Auto: the highest finished floor there).
       No finished floor at that storey: the highest finished floor under it, else the ground.</li>
       <li>Built a span at a time like a wall, one unit an action. Nothing crosses until the last span is decked.</li>
-      <li><b>${Hv?.label}</b>: half the materials back; within ${_r} tiles of the middle of either end. Either end on a settlement: founder and ranks with
-      ${_.shape.label} only; elsewhere anybody. Boats pass underneath.</li>
+      <li><b>${Hv?.label}</b>: half the materials back; within ${Ya} tiles of the middle of either end. Either end on a settlement: founder and ranks with
+      ${g.shape.label} only; elsewhere anybody. Boats pass underneath.</li>
     </ul>
     <h4>Drawbridge</h4>
     <ul>
-      <li>Open ground to open ground, neither end in a building, at most ${h.draw.span} tiles of deck. First span also takes ${L(h.draw.winch??[])}
+      <li>Open ground to open ground, neither end in a building, at most ${sr.draw.span} tiles of deck. First span also takes ${L(sr.draw.winch??[])}
       (hinge, gallows, winch, chains). Hinged at the end it was set out from, where its winch stands.</li>
-      <li>${oa(`raise_drawbridge`)===0?`On that tile`:`Within ${oa(`raise_drawbridge`)} tiles of that tile`}:
-      <b>Raise the drawbridge</b> ${Jc(`raise_drawbridge`,j)}; <b>Lower the drawbridge</b> ${Jc(`lower_drawbridge`,j)}.</li>
+      <li>${wr(`raise_drawbridge`)===0?`On that tile`:`Within ${wr(`raise_drawbridge`)} tiles of that tile`}:
+      <b>Raise the drawbridge</b> ${_a(`raise_drawbridge`,j)}; <b>Lower the drawbridge</b> ${_a(`lower_drawbridge`,j)}.</li>
       <li>Raised: nobody, no cart, no wildermon crosses; its hinge is shut; blocks sight. Only what is under the span remains; anybody on the deck as it rises is left in it.</li>
       <li>A moat or ditch under it blocks people only where too steep to climb: a tile falling more than ${w(60)} m corner to corner, or a step over ${w(32)} m
       between neighbouring tile middles, each +${Av(Nd)} m per climbing level. Water stops nobody (swum).</li>
@@ -1465,7 +1465,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>Aqueducts</h3>
     <h4>Setting out</h4>
     <ul>
-      <li>Carries a spring's water from a pond or pool to a basin up to <b>${cn.span}</b> tiles off, over whatever lies between.</li>
+      <li>Carries a spring's water from a pond or pool to a basin up to <b>${Ut.span}</b> tiles off, over whatever lies between.</li>
       <li>Right-click the target tile (a pool in a foundation, a pond, a tiered fountain, or a hollow holding <b>${w(3)} m</b> or more over no more than 576 corners):
       <b>Lead an aqueduct here</b> offers the first pond or pool straight out each way within an aqueduct's span, with the reason where one will not do.
       <b>Throw a bridge across</b> does not make one.</li>
@@ -1473,8 +1473,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       over its ground). Everything under it at least <b>${w(3)} m</b> below the channel bed.</li>
       <li>Refused: anything bridged or built in the way; a tree or bush under a span; a bridge at either end. On a settlement, only its builders lead water from or to it.</li>
       <li>One aqueduct per pond or pool: the first takes all its water; a second from the same water is refused.</li>
-      <li>Built like a bridge, a span at a time, a unit an action, trowel: ${L(cn.bill)} a span, masonry difficulty ${cn.difficulty}.</li>
-      <li><b>${Uv?.label}</b>: half back; within ${_r} tiles of the middle of either end; on a settlement, builders only.
+      <li>Built like a bridge, a span at a time, a unit an action, trowel: ${L(Ut.bill)} a span, masonry difficulty ${Ut.difficulty}.</li>
+      <li><b>${Uv?.label}</b>: half back; within ${Ya} tiles of the middle of either end; on a settlement, builders only.
       Gathers moss like a stone arch (see Ivy and moss on old stone).</li>
     </ul>
     <h4>Around it</h4>
@@ -1486,12 +1486,12 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Runs while a spring's pond or pool at its head stands at the channel's height or higher: <b>all</b> the water that would go over that lip goes along it; the stream beyond
       dries up, with every pond only it kept.</li>
-      <li>Channel: <b>${rt*4} m</b> wide, water <b>${w(1)} m</b> deep, at 4 tiles a second:
-      <b>${ur} litres a second</b> (${zn} a minute); ${1/4} s per span.</li>
+      <li>Channel: <b>${ln*4} m</b> wide, water <b>${w(1)} m</b> deep, at 4 tiles a second:
+      <b>${jt} litres a second</b> (${Qe} a minute); ${1/4} s per span.</li>
       <li>Into a <b>pool</b>: full at once; overflows its lowest edge as if a spring rose in it (never the edge its end pier stands on, nor edges between tiles of its line).</li>
-      <li>Into a <b>hollow</b>: fills at the channel's rate (${Rt} litres per corner under water per ${w(kv)} m over that corner), then spills over its lip; at once if a spring's
+      <li>Into a <b>hollow</b>: fills at the channel's rate (${br} litres per corner under water per ${w(kv)} m over that corner), then spills over its lip; at once if a spring's
       pond already stands there.</li>
-      <li>Into a <b>fountain</b>: +${ur} litres a second over its own well; empty to full in ${+((v(`fountain`).well??0)/ur).toFixed(2)} s.</li>
+      <li>Into a <b>fountain</b>: +${jt} litres a second over its own well; empty to full in ${+((_(`fountain`).well??0)/jt).toFixed(2)} s.</li>
       <li>Onto bare ground: runs downhill from the tile's lowest corner.</li>
       <li>The last-span message and its menu name the outcome and a hollow's fill time. A spring dug in its head pond or pool says its water goes along it.</li>
       <li>Head water below the channel (spring stopped, pond cut lower): runs dry; hollows it filled empty; a foot pool keeps its water but stops overflowing; a fountain is back to
@@ -1499,7 +1499,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Fountain removed: water pours onto that tile and away from its lowest corner. Pool filled in: lands on the foundation and leaves over its lowest edge.
       Fountain set back: fed again.</li>
       <li>Menu gives the reason it is dry: no spring water at its head, head water under the channel, or another aqueduct from the same water first.</li>
-      <li><b>${Wv?.label}</b> (finished, dry aqueduct; 1 water mote used up; within ${_r} tiles of the middle of its head; on a settlement, builders only):
+      <li><b>${Wv?.label}</b> (finished, dry aqueduct; 1 water mote used up; within ${Ya} tiles of the middle of its head; on a settlement, builders only):
       a spring at its head: in its pool, or at the bottom of the hollow it stands in. Fed as by a dug spring (fountain, pool, hollow, on downhill). No shovel, no hollow dug; not counted in your 4 springs; not stopped up; gone when the aqueduct is pulled down.</li>
       <li>Menu, while water runs: <b>Fed by</b>: spring at x, y, or water mote at its head's x, y.</li>
     </ul>
@@ -1508,18 +1508,18 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Ivy</b>: every finished wall, fence and half wall of ${k(nf.filter(e=>e.kind===`stone`).map(e=>e.name.toLowerCase()))}; up from the foot and
       down from the top where nothing stands on it; never on doorways, arches, windows or gates.</li>
       <li><b>Moss</b>: paving joints (${k(Object.values(Eu).filter(e=>e.paved).map(e=>e.name.toLowerCase()))}), poured foundations,
-      ${k(Ys.filter(e=>e.mossy).map(e=>Kv(e.name)))}, ${k(Object.values(h).filter(e=>e.stone).map(e=>Kv(e.name.toLowerCase())))}, ${Kv(h.aqueduct.name)}.</li>
-      <li>Bare when built, laid, set down or poured; grows a day at a time for <b>14 days</b> (a day = ${Qe/hv} hours real time), then stops.
+      ${k(Mi.filter(e=>e.mossy).map(e=>Kv(e.name)))}, ${k(Object.values(sr).filter(e=>e.stone).map(e=>Kv(e.name.toLowerCase())))}, ${Kv(sr.aqueduct.name)}.</li>
+      <li>Bare when built, laid, set down or poured; grows a day at a time for <b>14 days</b> (a day = ${rn/hv} hours real time), then stops.
       Things standing before this existed started bare that day. Island: one clock for everybody.</li>
-      <li>Cover = days ÷ 14 × pace (speed multiplier). Pace: <b>${mn}</b> for tops and south or east faces; <b>${+(mn+jt).toFixed(2)}</b> for north or west faces;
-      <b>+${Cr}</b> on a water tile, ${b(1/4)} of that less per tile further off, none at 4 tiles.</li>
-      <li>End result: south or east face ${b(mn)} covered; north or west face covered after ${Gv(mn+jt)} days; facing water after
-      ${Gv(mn+jt+Cr)}.</li>
+      <li>Cover = days ÷ 14 × pace (speed multiplier). Pace: <b>${Tl}</b> for tops and south or east faces; <b>${+(Tl+pr).toFixed(2)}</b> for north or west faces;
+      <b>+${he}</b> on a water tile, ${b(1/4)} of that less per tile further off, none at 4 tiles.</li>
+      <li>End result: south or east face ${b(Tl)} covered; north or west face covered after ${Gv(Tl+pr)} days; facing water after
+      ${Gv(Tl+pr+he)}.</li>
       <li><b>${zv.label}</b> (${Kv(S(zv.tool??``).name)}): right-click a wall, choose the side; every storey on that side at once.
       <b>${Bv.label}</b> (${Kv(S(Bv.tool??``).name)}): right-click the paving or foundation (both where a tile has both), statue, arch or aqueduct.</li>
       <li>Either: ${F(j(zv.baseTime))} an action with a tool of no quality, less with better; ${b(zv.stamina)} stamina. Leaves bare stone that starts again.
       Nothing under a day old is cleared.</li>
-      <li>On a settlement: founder and ranks with ${_.shape.label} only; elsewhere anybody.</li>
+      <li>On a settlement: founder and ranks with ${g.shape.label} only; elsewhere anybody.</li>
     </ul>
     <h3>Boats</h3>
     <ul>
@@ -1529,7 +1529,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <b>body control</b> sets how much is wasted.</li>
       <li><b>Caravel</b>: ${B(`make_caravel`,!0)}; a whole tile. Carries <b>${ub.capacity}</b>; draught <b>${w(ub.boat?.draught??0)} m</b>;
       <b>${ub.boat?.speed}</b> tiles a second at fair effort (sailing boat <b>${lb.boat?.speed}</b>); <b>${ub.boat?.passengers??0} passengers</b> plus the helm.</li>
-      <li><b>Sailing</b> skill, rowed or sailed: +${b(a(50)-1)} speed at 50, +${b(_i)} at 100.
+      <li><b>Sailing</b> skill, rowed or sailed: +${b(Tc(50)-1)} speed at 50, +${b($n)} at 100.
       Trained per tile entered at the helm.</li>
       <li><b>Launch</b>: set down on deep enough water from the bank; never on land or a puddle.</li>
       <li><b>Climb aboard</b> from the shore or swimming beside her. Moves only over water deep enough: no beaching, no dragging over sandbars.</li>
@@ -1545,9 +1545,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Direction and strength both wander (calm to gale within a day); computed from the clock: the same for everybody at that hour, different per island.</li>
       <li>Rowing boats ignore it. Sailing boats depend on the <b>angle</b> more than the strength: across the wind fastest; downwind steady and slower; close-hauled slow.</li>
-      <li>Closer to the wind than the helm can sail: <b>in irons</b>, almost no way. Closest to the wind: ${Xi(1)}° untrained to ${Xi(100)}° at Sailing 100;
+      <li>Closer to the wind than the helm can sail: <b>in irons</b>, almost no way. Closest to the wind: ${xl(1)}° untrained to ${xl(100)}° at Sailing 100;
       10° closer with a rigging set. Upwind: <b>tack</b> (close-hauled on one side, then the other).</li>
-      <li>Example: quality (QL) ${Rb.ql} sailing boat, body control 20, ${gc(Rb.force)}: ${zb} tiles a second on a beam reach, running,
+      <li>Example: quality (QL) ${Rb.ql} sailing boat, body control 20, ${ts(Rb.force)}: ${zb} tiles a second on a beam reach, running,
       close-hauled and in irons.</li>
       <li>Under sail the bars show the wind: arrow, name, direction it is from, point of sail.</li>
       <li>Sailing boat <b>holds ${lb.capacity??0} things</b>, crates included; fully loaded she is ${b(ih)} slower than empty.</li>
@@ -1556,7 +1556,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>On foot, against grass: sand ${b(av(y.Sand).speed)}, laid stone ${b(av(y.Slabs).speed)}, bog ${b(av(y.Marsh).speed)}.</li>
       <li>Carts: empty rolls anywhere at its own speed; full is held to what the ground allows; in between, a straight blend (half loaded pays half).</li>
-      <li>Cart or wagon quality (QL): +${b(Li)} speed at full QL, in proportion to its QL below (+${b(Va(50)-1)} at half). Counts past a team's top speed,
+      <li>Cart or wagon quality (QL): +${b(i)} speed at full QL, in proportion to its QL below (+${b(As(50)-1)} at half). Counts past a team's top speed,
       as a Carpenter's mark does.</li>
       <li>Full wagon speed lost: stone slabs and cobble <b>nothing</b>; packed dirt ${P(ov(y.PackedDirt))}; grass ${P(ov(y.Grass))};
       sand ${P(ov(y.Sand))}; tilled field ${P(ov(y.Field))}; <b>bog ${P(ov(y.Marsh))}</b>.</li>
@@ -1580,23 +1580,23 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Wildflowers</h3>
     <ul>
-      <li>Grass flowers in ${k(cl)}, in drifts fixed by location (the same for everybody).</li>
-      <li>Max per tile in a drift: <b>${ca.summer} clumps</b> in summer (widest drifts), <b>${ca.spring}</b> in spring; none in autumn or winter.</li>
+      <li>Grass flowers in ${k(Te)}, in drifts fixed by location (the same for everybody).</li>
+      <li>Max per tile in a drift: <b>${Er.summer} clumps</b> in summer (widest drifts), <b>${Er.spring}</b> in spring; none in autumn or winter.</li>
       <li>Grass only: never lawn, steppe, tundra, moss, trail, field, paving, or under a building.</li>
       <li><b>Pick flowers</b> (bare hands): a <b>wildflower</b> per clump, quality (QL) your foraging; trains foraging. The tile is bare for everybody until the first day of the
       next ${Vp[0]}.</li>
-      <li>Use: <b>${of.get(`wildflowers`)?.primary} dye</b>: ${B(Gf(`wildflowers`))} boil into ${la} litres (${U(Gf(`wildflowers`))});
-      ${Tm(Pd(la,1))} kg, ${Tm(Pd(1,1))} kg per litre of lye.</li>
+      <li>Use: <b>${of.get(`wildflowers`)?.primary} dye</b>: ${B(Gf(`wildflowers`))} boil into ${Dr} litres (${U(Gf(`wildflowers`))});
+      ${Tm(Pd(Dr,1))} kg, ${Tm(Pd(1,1))} kg per litre of lye.</li>
     </ul>
     <h3>Bees</h3>
     <ul>
-      <li><b>Skep</b>: ${B(`make_${Ma}`)} (${U(`make_${Ma}`)}, ${S(R(`make_skep`).tool??``).name.toLowerCase()}). Set down like furniture.</li>
+      <li><b>Skep</b>: ${B(`make_${Gs}`)} (${U(`make_${Gs}`)}, ${S(R(`make_skep`).tool??``).name.toLowerCase()}). Set down like furniture.</li>
       <li>Range: <b>3 tiles</b> each way (a square 7 tiles across).</li>
       <li>Output: <b>a honey per 50 hours per flowering clump</b> in range; <b>a beeswax per 4 honey</b>.
-      ${k(rv.map(e=>`${e} clumps: ${Gi(e,`summer`)} honey an hour (full in ${F(12/uo(e,`summer`)*Bc)})`))}.</li>
-      <li>Holds <b>12 honey</b> (and ${Yc(12)} beeswax); stops when full.</li>
-      <li>Clumps counted per season as Pick flowers finds them: picked tiles and tiles under buildings count none. In a ${gs()}: a clump per kind planted, in ${k(cl)}. Nothing in
-      ${k(Vp.filter(e=>!cl.includes(e)&&e!==`winter`))} (no flowers), nothing in ${eo} regardless.</li>
+      ${k(rv.map(e=>`${e} clumps: ${gl(e,`summer`)} honey an hour (full in ${F(12/Yc(e,`summer`)*$a)})`))}.</li>
+      <li>Holds <b>12 honey</b> (and ${va(12)} beeswax); stops when full.</li>
+      <li>Clumps counted per season as Pick flowers finds them: picked tiles and tiles under buildings count none. In a ${co()}: a clump per kind planted, in ${k(Te)}. Nothing in
+      ${k(Vp.filter(e=>!Te.includes(e)&&e!==`winter`))} (no flowers), nothing in ${bs} regardless.</li>
       <li>Fills on the wall clock, while you are away too.</li>
       <li><b>Take honey</b> within ${Hm} tiles: every whole honey and its beeswax, at your ${(x.get(`animal_husbandry`)?.name??`animal_husbandry`).toLowerCase()} with the skep
       as the tool (its quality (QL) counts as a tool's); trains ${(x.get(`animal_husbandry`)?.name??`animal_husbandry`).toLowerCase()}. Restarts empty; a part honey is lost.</li>
@@ -1616,7 +1616,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       ${k(H_.map(e=>`${e} at elementalism ${e===1?`under 20`:`${(e-1)*20}${e===5?` and up`:``}`}`))};
       Quality (QL) = your elementalism.</li>
       <li>Then gone for everybody: the first to finish gets it; others are told it is gone.</li>
-      <li><b>Water mote</b> spent on: ${dn.map(([e,t])=>`${e} ${t}`).join(`, `)}.</li>
+      <li><b>Water mote</b> spent on: ${Sl.map(([e,t])=>`${e} ${t}`).join(`, `)}.</li>
       <li>Trains <b>elementalism</b>: about ${k([1,20,50].map(e=>`+${eu(e,1,1).toFixed(2)} at ${e}`))}.</li>
       ${F_()}
     </ul>
@@ -1629,11 +1629,11 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       Never asked again.</li>
       <li>On death: <b>Respawn</b> beside one, on the same ring as a first join (Dying, below).</li>
       <li><b>Safe ring</b>: 60 tiles (${Math.round(60/fm)} s walking) round the island's spawn and each Runestone.
-      No spawns there of ${k(Object.values(d).filter(rc).map(e=>`${e.name.toLowerCase()}s`))}.
-      No hunt started on you, or by one, standing there; one hunting you there or come into it: stops, goes home, ignores you for ${Math.round(Ks)} s.
+      No spawns there of ${k(Object.values(d).filter(Bi).map(e=>`${e.name.toLowerCase()}s`))}.
+      No hunt started on you, or by one, standing there; one hunting you there or come into it: stops, goes home, ignores you for ${Math.round(So)} s.
       Not covered: a creature you struck or drew onto you with a class skill; a wild creature's fight with a tame one.</li>
       <li>Impassable; nothing dug, built, planted or set down on its 9 tiles. Hover or Examine names it.</li>
-      <li>Meditation gain ${N(g.stone)} on a rug within ${g.stoneReach} tiles (Meditation, below).</li>
+      <li>Meditation gain ${N(v.stone)} on a rug within ${v.stoneReach} tiles (Meditation, below).</li>
       <li><b>Telestone</b>: ${B(`make_telestone`)}, ${U(`make_telestone`)}. <b>Travel to a Runestone</b> on it in the pack, pick a stone: instant, onto a free tile beside it
       (dry, no building, no more than ${w(60)} m between highest and lowest corner; the middle of its south side tried first).</li>
       <li>Reach (straight line to the stone's middle): 300 tiles at quality (QL) 1, ${dm} tiles at QL 100, ${Tf.toFixed(1)} tiles more per QL between.</li>
@@ -1646,12 +1646,12 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>Outcroppings</h3>
     <ul>
       <li>At each daily reset (<b>${K(13)} UTC</b>): every outcropping removed; per safe ring (60 tiles round the island's spawn and each Runestone):
-      ${k(si.map(e=>`<b>${e.perRing} ${e.name.toLowerCase()}s</b>`))}, ${Se} in all.</li>
+      ${k(Yr.map(e=>`<b>${e.perRing} ${e.name.toLowerCase()}s</b>`))}, ${_t} in all.</li>
       <li>Placed on: grass, dry, a random tile in the ring. Never on a settlement, a building, a road, a Runestone, a crate, a spring or a pool;
       never beside another placed piece; never within 8 tiles of the spawn or a Runestone's centre.</li>
-      <li><b>${f.get(Et)?.label}</b> (right-click it): pickaxe, ${jl.skill}; time, stamina and success chance as Mine at a rock face (Miner's Sure Swing counted).</li>
-      <li>Per success: ${k(si.map(e=>`${e.name.toLowerCase()} 1 ${S(e.yields).name.toLowerCase()}`))}, all at <b>QL 5</b>
-      (skill and pickaxe QL do not change it); ${jl.skill} trained as at a rock face. A failed swing uses none.</li>
+      <li><b>${s.get(bi)?.label}</b> (right-click it): pickaxe, ${ai.skill}; time, stamina and success chance as Mine at a rock face (Miner's Sure Swing counted).</li>
+      <li>Per success: ${k(Yr.map(e=>`${e.name.toLowerCase()} 1 ${S(e.yields).name.toLowerCase()}`))}, all at <b>QL 5</b>
+      (skill and pickaxe QL do not change it); ${ai.skill} trained as at a rock face. A failed swing uses none.</li>
       <li><b>20 uses</b> each; the last used: it breaks and is removed until the next daily reset. Examine its tile: uses left.</li>
       <li>Drawn smaller and cracked as uses run down: 4 stages.</li>
     </ul>
@@ -1671,19 +1671,19 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li><b>Large cart</b>: ${B(`make_large_cart`,!0)}. Holds <b>${db.capacity} things of any weight</b>; ${db.vehicle?.yokes??0} yokes;
       ${db.vehicle?.needs??0} wildermon move it, ${db.vehicle?.yokes??0} faster.</li>
-      <li><b>Wagon</b>: ${B(`make_wagon`,!0)}. Holds <b>${fb.capacity} things</b>; needs <b>${fb.vehicle?It(fb.vehicle):``} yokes</b> filled to move.</li>
+      <li><b>Wagon</b>: ${B(`make_wagon`,!0)}. Holds <b>${fb.capacity} things</b>; needs <b>${fb.vehicle?vr(fb.vehicle):``} yokes</b> filled to move.</li>
       <li><b>Hitch</b> (from its menu, beside it): a tamed wildermon with you or a settlement worker; one in a wildermon crate is let out first. Then <b>take the reins</b>.</li>
       <li><b>Shoe it</b> (from a mount's or draught beast's menu, beside it, grown): 4 horseshoes and a mallet in the pack; lasts 7 days.
-      Mount: speed on laid stone +${b(Yo-1)}, step ${Av(8)} m steeper. Draught beast in the traces, at its share of the team:
-      speed on laid stone +${b((Yo-1)*os)}, step ${Av(8*os)} m steeper.</li>
+      Mount: speed on laid stone +${b(Ho-1)}, step ${Av(8)} m steeper. Draught beast in the traces, at its share of the team:
+      speed on laid stone +${b((Ho-1)*La)}, step ${Av(8*La)} m steeper.</li>
       <li>Pace (speed multiplier): the team's speed and number, and hunger (a hungry one is slower).</li>
-      <li><b>Driving</b> (the driver): team pace +${b(hr(50)-1)} at 50, +${b(ec)} at 100; trained per tile entered
+      <li><b>Driving</b> (the driver): team pace +${b(Wa(50)-1)} at 50, +${b(Li)} at 100; trained per tile entered
       on the seat. A ${d.seavic.name} pair outruns walking; ${fb.vehicle?.needs??0} ${d.quarra.name}s do not, but shift ${fb.capacity??0} bricks.</li>
-      <li>Wildermon in the traces and mounts train <b>climbing</b>, per tile pulled or ridden: ${Cc} base gain on the flat (${d.roxxen.name}'s driving base), to
-      ${Cc+wa} at a rise of ${wa*400} or more. The team's climbing sets wheel speed and the steepest step taken.</li>
-      <li>Climbing: level and evolution of a draught kind or a mount whose level skill it is (${k(Object.values(d).filter(e=>Zo(e)===`climbing`&&!e.monster).map(e=>e.name))});
+      <li>Wildermon in the traces and mounts train <b>climbing</b>, per tile pulled or ridden: ${cs} base gain on the flat (${d.roxxen.name}'s driving base), to
+      ${cs+Vc} at a rise of ${Vc*400} or more. The team's climbing sets wheel speed and the steepest step taken.</li>
+      <li>Climbing: level and evolution of a draught kind or a mount whose level skill it is (${k(Object.values(d).filter(e=>Wo(e)===`climbing`&&!e.monster).map(e=>e.name))});
       for any other kind, no level or evolution.</li>
-      <li><b>${d.roxxen.name}</b>: learns <b>driving</b> instead, ${ys.pull} (${b(Ee*Co.pull/1)} of an action); its driving counts where
+      <li><b>${d.roxxen.name}</b>: learns <b>driving</b> instead, ${fo.pull} (${b(Ir*ia.pull/1)} of an action); its driving counts where
       another wildermon's climbing does. Standing still, in or out of the traces: no learning.</li>
       <li>Open ground only: no fords, garden steps or steep ground. Indoors through an <b>arch</b>, <b>double door</b> or <b>gate</b>, never a plain door.</li>
       <li>Indoors: up a finished <b>wide staircase</b> from its foot, onto finished floors of that storey; no ${Ad}, ladder or roof; never over a staircase's rails.
@@ -1700,9 +1700,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Water: the well and the barrels</h3>
     <ul>
-      <li><b>Well</b>: masonry, ${B(`make_well`)}. <b>Draws its own water</b> up to <b>${v(`well`).well} litres</b>; rate set by its quality (QL).</li>
+      <li><b>Well</b>: masonry, ${B(`make_well`)}. <b>Draws its own water</b> up to <b>${_(`well`).well} litres</b>; rate set by its quality (QL).</li>
       <li>Fill a bucket or waterskin as at a shore, or <b>drink from it</b>.</li>
-      <li><b>Drink</b> from a barrel, well, fountain, bucket or skin: any liquid but ${k([...$s].map(e=>op[e]))} ("Not drinkable."); 1 litre a drink.
+      <li><b>Drink</b> from a barrel, well, fountain, bucket or skin: any liquid but ${k([...Ii].map(e=>op[e]))} ("Not drinkable."); 1 litre a drink.
       Bucket of water: ${b(S(`water_bucket`).drink??0)} of thirst; bucket of whey: ${b(S(`whey_bucket`).drink??0)}.</li>
       <li><b>Barrels</b>: liquid only; ${pb.length} sizes: ${k(pb.map((e,t)=>`<b>${e.name.toLowerCase()}</b> (${e.liquid}${t===0?` litres`:``})`))}.
       One liquid per barrel.</li>
@@ -1710,10 +1710,10 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Sleep bonus, and what the cooking is for</h3>
     <ul>
-      <li><b>Sleep bonus</b>: +${Pn(3600*$n(1,0))} to +${Pn(3600*$n(1,100))} per hour logged off asleep in a bed, by QL; max ${Pn(Rr)} stored. See <i>Beds</i>.</li>
-      <li>On (<b>${ss(mc.get(`sleep_bonus`)?.keys[0]??``)}</b>, Skills window, status panel): skill gain <b>${N(2)}</b> while any is stored; drains in real time while on the island. Off: kept.</li>
-      <li><b>Meal boost</b>: dishes off a shut recipe only (${k(gt.map(e=>`${S(e).name.toLowerCase()}: ${k(Ei(e).map(m))}`))}).
-      Skill gain ${N(1+$r)} in each skill named on the dish for ${F(Pb)} to ${F(Fb)}, by fill and quality (QL).
+      <li><b>Sleep bonus</b>: +${qe(3600*bt(1,0))} to +${qe(3600*bt(1,100))} per hour logged off asleep in a bed, by QL; max ${qe(Pe)} stored. See <i>Beds</i>.</li>
+      <li>On (<b>${Ra(da.get(`sleep_bonus`)?.keys[0]??``)}</b>, Skills window, status panel): skill gain <b>${N(2)}</b> while any is stored; drains in real time while on the island. Off: kept.</li>
+      <li><b>Meal boost</b>: dishes off a shut recipe only (${k(ui.map(e=>`${S(e).name.toLowerCase()}: ${k(Gi(e).map(h))}`))}).
+      Skill gain ${N(1+Vr)} in each skill named on the dish for ${F(Pb)} to ${F(Fb)}, by fill and quality (QL).
       A meal boost expires; a knack earned at work does not.</li>
       <li>Other food, drinks, brews, spirit and tinctures: no meal boost. <b>Examine</b> a dish to see its skills.</li>
       <li>A second helping of the same dish resets the timer (no stacking).</li>
@@ -1754,7 +1754,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       Buy at the stall: <b>Buy</b> at its counter; the price goes from your purse to its till.</li>
       <li><b>Find</b> (Board and Prices tabs): every priced thing on every stall and shop counter matching the words typed (name or material), one row each:
       QL, silver each, % under or over its 30-day average, stall, location, distance; max 60 rows. Sort: price each, QL, distance.</li>
-      <li>Each row: <b>Walk</b> (there, however far), <b>Pin</b> (a map mark in the market colour), <b>Buy</b> once within ${ts} tiles of its counter.</li>
+      <li>Each row: <b>Walk</b> (there, however far), <b>Pin</b> (a map mark in the market colour), <b>Buy</b> once within ${Ma} tiles of its counter.</li>
       <li>Away from a totem or mailbox: the last board read this session (Find, Walk, Pin and Buy still work; Fill does not), and the nearest settlement totem with Walk and Pin.</li>
       <li><b>Prices</b> tab: every thing sold in 30 days: count, lowest to highest silver each, average, average QL, a bar a day.
       <b>History</b>: its last 12 sales: when, how many, QL, silver each. <b>Order</b>: the buy-order form for it at its average price.</li>
@@ -1798,39 +1798,39 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Settlement window, <b>Ranks</b> tab: every rank's permissions on one grid, a column a rank (highest first), a row a permission; tick a box: given.</li>
       <li>Founder only: <b>New rank</b> (added at the foot, no permissions), ▲ / ▼ move, <b>Rename</b>, ✕ delete, <b>Newcomers join as</b> (the invitation rank).
       A rank somebody holds cannot be deleted (re-rank them first), nor can the newcomers' rank.</li>
-      <li>List order matters for <b>${_.send_away.label}</b> and <b>${_.set_ranks.label}</b>: a rank acts only on ranks below it.</li>
+      <li>List order matters for <b>${g.send_away.label}</b> and <b>${g.set_ranks.label}</b>: a rank acts only on ranks below it.</li>
     </ul>
     <table>
-      ${fs.map(e=>`<tr><td><b>${e.label}</b></td><td>${e.rule}</td></tr>`).join(`
+      ${io.map(e=>`<tr><td><b>${e.label}</b></td><td>${e.rule}</td></tr>`).join(`
       `)}
     </table>
     <ul>
-      <li>Disbanding: founder only (frees the founder's wildermon and tips out the founder's settlement crate). Setting wildermon to work: founder only. Standing orders: founder and ranks with <b>${_.orders.label}</b>.</li>
+      <li>Disbanding: founder only (frees the founder's wildermon and tips out the founder's settlement crate). Setting wildermon to work: founder only. Standing orders: founder and ranks with <b>${g.orders.label}</b>.</li>
       <li>Delivering to a settlement's work: every citizen, no permission needed (<b>The settlement window</b>).</li>
-      <li>Starting ranks on every settlement (Mayor also holds <b>${_.notices.label}</b> and <b>${_.work.label}</b>):</li>
+      <li>Starting ranks on every settlement (Mayor also holds <b>${g.notices.label}</b> and <b>${g.work.label}</b>):</li>
     </ul>
     <table>
-      ${Rc.map(e=>`<tr><td><b>${e.name}</b>${e.name===`Builder`?` (newcomers)`:``}</td><td>May ${tl(ia(e.powers))}.</td></tr>`).join(`
+      ${Za.map(e=>`<tr><td><b>${e.name}</b>${e.name===`Builder`?` (newcomers)`:``}</td><td>May ${Be(Sr(e.powers))}.</td></tr>`).join(`
       `)}
     </table>
     <ul>
-      <li>Without <b>${_.shape.label}</b>: citizens still walk it and their wildermon still work there; no digging or building.</li>
+      <li>Without <b>${g.shape.label}</b>: citizens still walk it and their wildermon still work there; no digging or building.</li>
       <li>A refusal names your rank and what it may not do. Pointing at ground shows whose it is and what you may do; on a <b>stranger's</b> settlement: its name, founder,
       and walk only.</li>
-      <li>Buildings on a settlement belong to every rank with ${_.shape.label}: several people can fill one wall's bill.</li>
+      <li>Buildings on a settlement belong to every rank with ${g.shape.label}: several people can fill one wall's bill.</li>
     </ul>
     <h4>Settlement stores</h4>
     <ul>
-      <li>Made by the founder or a rank with <b>${_.keep_stores.label}</b>, from any crate or holding furniture standing on the settlement except ${C(C_)}:
+      <li>Made by the founder or a rank with <b>${g.keep_stores.label}</b>, from any crate or holding furniture standing on the settlement except ${C(C_)}:
       open it, <b>Make it a settlement store</b> in its Storage window; <b>Stop it being a settlement store</b> to undo.</li>
-      <li>Opens (take and put) for the founder and every citizen whose rank holds <b>${_.use_stores.label}</b>, padlocked or not, whoever made it; replaces
-      <b>${_.stores.label}</b> and the padlock.</li>
-      <li>Opens for nobody else, key or not. A citizen without ${_.use_stores.label} is told so; anybody else is told whose store it is.</li>
+      <li>Opens (take and put) for the founder and every citizen whose rank holds <b>${g.use_stores.label}</b>, padlocked or not, whoever made it; replaces
+      <b>${g.stores.label}</b> and the padlock.</li>
+      <li>Opens for nobody else, key or not. A citizen without ${g.use_stores.label} is told so; anybody else is told whose store it is.</li>
       <li>Moved, turned and picked up only by whoever set it down and the founder; its padlock still applies to them as on any store.</li>
       <li>Never drawn on by a craft, a build or a drop of dirt: take out what an action needs first.</li>
       <li><b>Store log</b>: every take and put (who, what, how many, when); keeps the last 50; read in the Settlement window by the founder and ranks with
-      ${_.keep_stores.label}.</li>
-      <li>No starting rank holds ${_.keep_stores.label} or ${_.use_stores.label}. Disbanding unmarks all stores.</li>
+      ${g.keep_stores.label}.</li>
+      <li>No starting rank holds ${g.keep_stores.label} or ${g.use_stores.label}. Disbanding unmarks all stores.</li>
     </ul>
     <h3>Padlocks and keys</h3>
     <ul>
@@ -1838,10 +1838,10 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>A key is an ordinary item; whoever holds it opens the lock. No record of who has it. Removing the padlock removes the key.</li>
       <li>On a <b>ship, wagon or cart</b>, without the key nobody takes the helm or reins, takes the shafts, boards as a passenger or picks it up.
       Stepping ashore and getting down always work.</li>
-      <li>Override: the <b>founder</b> of the settlement it stands on opens anything on their land, and so does every rank given <b>${_.locks.label}</b>
+      <li>Override: the <b>founder</b> of the settlement it stands on opens anything on their land, and so does every rank given <b>${g.locks.label}</b>
       (no starting rank holds it).</li>
       <li>Blocks taking one item as well as emptying or putting in, on crates and furniture alike.</li>
-      <li><b>Settlement stores</b> (see <i>Who may do what on a settlement</i>) ignore their padlock: the founder and ranks with <b>${_.use_stores.label}</b> use them
+      <li><b>Settlement stores</b> (see <i>Who may do what on a settlement</i>) ignore their padlock: the founder and ranks with <b>${g.use_stores.label}</b> use them
       without the key; everybody else is refused, key or not. Fitting, removing and picking up still follow the padlock rules.</li>
     </ul>
     <h3>Where creatures live</h3>
@@ -1853,17 +1853,17 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>The field guide</h3>
     <ul>
-      <li>Journal, <b>Field guide</b> tab (<kbd>F4</kbd>): a page for each of ${Ha().length} creature kinds, and one for each of their ${ji().length-Ha().length} evolution stages after its kind's; marks <b>seen</b>, <b>tamed</b>, <b>bred</b>. A stage's page: seen; tamed when one of yours reaches that stage or is tamed at it.</li>
+      <li>Journal, <b>Field guide</b> tab (<kbd>F4</kbd>): a page for each of ${js().length} creature kinds, and one for each of their ${Xi().length-js().length} evolution stages after its kind's; marks <b>seen</b>, <b>tamed</b>, <b>bred</b>. A stage's page: seen; tamed when one of yours reaches that stage or is tamed at it.</li>
       <li>A stage's page: seen once one at that stage stood in your sight; its model, level it comes in at, stat multipliers, wild odds and taming, habitat, its combat figures. Tamed and bred are its kind's.</li>
       <li>Seen: one stood out of a crate within your sight (your wildermon's and settlement's sight count). Tamed: an offering took, or one taken from a trap.
       Bred: a young born to a dam you keep. Taming or breeding also marks seen; the first sighting is logged.</li>
       <li>Seen from the start, every player: the ${kh.length} kinds the Guiding Light asks you to track or tame (${k(kh.map(e=>d[e].name))}).</li>
-      <li>Index: seen kinds drawn, the rest as shadows. Progress: seen of all ${ji().length} pages; tamed and bred of the ${Ha().filter(Ds).length}
+      <li>Index: seen kinds drawn, the rest as shadows. Progress: seen of all ${Xi().length} pages; tamed and bred of the ${js().filter(ko).length}
       tameable (monsters are not).</li>
       <li>A page: where it spawns and how far it keeps from home, its % of wild spawns, taming needed and accepted food, its use once yours, how it fights, carcass yield.</li>
       <li><b>Field guide</b> on any creature's menu opens its page.</li>
       <li>Search, above the index: name, line or task of the kinds seen; kinds not seen hidden while searching.</li>
-      <li><b>Tameable now (Taming</b> <i>your level</i><b>)</b>, under the search: only kinds and stages seen whose taming is at or under your Taming (a stage: its kind's +${nc} a stage). Not monsters. With the search: both. Taming ${q(`taming`)} at the start: ${Ha().filter(e=>(ic({def:e,stage:0})??1/0)<=q(`taming`)).length} kinds.</li>
+      <li><b>Tameable now (Taming</b> <i>your level</i><b>)</b>, under the search: only kinds and stages seen whose taming is at or under your Taming (a stage: its kind's +${zi} a stage). Not monsters. With the search: both. Taming ${q(`taming`)} at the start: ${js().filter(e=>(Vi({def:e,stage:0})??1/0)<=q(`taming`)).length} kinds.</li>
       <li><b>Forms</b> (a tameable kind's page): its colour form, large form and small form, each with its wild odds and effect, marked seen (one in it in your sight) and tamed. Not counted in the progress.</li>
       <li>A kind's page: <b>Bred records</b>, the island's best bred of it (${Ag.map(e=>e.name.toLowerCase()).join(`, `)}), as on the Leaderboards.</li>
       <li>Kept by the island; a sighting counts only within 40 tiles of you.</li>
@@ -1872,23 +1872,23 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>On the page of a seen wildermon kind (not monsters, not shadows): reads the trail of the nearest wild one, any evolution stage. A <b>Tracking</b> action; walking pauses it.
       Kept ones are never tracked.</li>
-      <li>Reach: 100 tiles + 4 per Tracking level (${bi(100)} at 100); +${eb} at awareness 100. Direction error: ${Wt()}, evenly spread.</li>
-      <li>Detail by Tracking: ${rn().join(`; `)}. North is up the map.</li>
+      <li>Reach: 100 tiles + 4 per Tracking level (${nr(100)} at 100); +${eb} at awareness 100. Direction error: ${Ei()}, evenly spread.</li>
+      <li>Detail by Tracking: ${zt().join(`; `)}. North is up the map.</li>
       <li>An on-screen arrow points the read direction from where you stood for 60 seconds.</li>
-      <li>Trains Tracking: an action's worth when it finds one; ${b(Ke)} of one when it finds no sign.</li>
+      <li>Trains Tracking: an action's worth when it finds one; ${b(Zt)} of one when it finds no sign.</li>
     </ul>
     <h4>Critter caches (winter)</h4>
     <ul>
-      <li>Laid at the first dawn of winter: a cache per 128×128 tiles of the island, on ${k(se.map(e=>Eu[e].name.toLowerCase()))}, not within 20 tiles of a settlement. Hidden. All gone when winter ends.</li>
+      <li>Laid at the first dawn of winter: a cache per 128×128 tiles of the island, on ${k(hn.map(e=>Eu[e].name.toLowerCase()))}, not within 20 tiles of a settlement. Hidden. All gone when winter ends.</li>
       <li><b>Search for caches</b> (tile menu, winter): nearest cache within Track's reach, way and distance as Track reads them; an on-screen arrow.
       Within 3 tiles, a tile further every 20 Tracking levels: its tile, x and y. Trains Tracking as Track does.</li>
       <li><b>Dig up cache</b> (tile menu, winter, on that tile): the cache, gone for everybody; first to finish takes it. 2 draws, a draw more every 30 Tracking levels, at one QL of your Tracking. A full action of Tracking.</li>
-      <li>A draw, by Tracking (a line opens at its level): ${Lo.map(e=>`${Dr(e)} from ${e.at}`).join(`, `)}. Odds at 100: ${ir(100)}. Tarnished bauble: tier and damage as a trowel's find.</li>
+      <li>A draw, by Tracking (a line opens at its level): ${Dn.map(e=>`${ye(e)} from ${e.at}`).join(`, `)}. Odds at 100: ${Tt(100)}. Tarnished bauble: tier and damage as a trowel's find.</li>
     </ul>
     <h4>Sighted</h4>
     <ul>
       <li>A wild one in view that is rare or in a form: one log line, of what your Tracking notices of it. Noticed from Tracking level: ${O.flatMap((e,t)=>t?[`${e.name} ${Zh[t]}`]:[]).join(`, `)}; large and small form ${tg.large}; pale and dark form ${tg.colour}.</li>
-      <li>Detail by Tracking, as a track's: the way to it to ${ii.map(e=>e.points===360?`the degree`:`${e.points} points`).join(`, `)}; distance from level ${ii.find(e=>e.round!==null).at}; its level from ${ii.find(e=>e.detail).at}.</li>
+      <li>Detail by Tracking, as a track's: the way to it to ${Kr.map(e=>e.points===360?`the degree`:`${e.points} points`).join(`, `)}; distance from level ${Kr.find(e=>e.round!==null).at}; its level from ${Kr.find(e=>e.detail).at}.</li>
     </ul>
     <h3>What the island will not tell you</h3>
     <ul>
@@ -1899,9 +1899,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Carts need a double door, archway or gate</b>; never a single door. A fence with no gate traps a cart.</li>
       <li><b>Everything rots where it lies.</b> Settlement: ${P(ym)} the rate; a closed, roofed room: ${P(lf)} again; a crate or sack: lower still.</li>
       <li><b>Refusals give the reason</b> in <b>Trouble</b>: the tool, material, skill or distance at fault.</li>
-      <li><b>Failed action: biggest factor</b> on its log line, with its cost in success chance (Cut down at woodcutting ${Wh.skill}, hatchet QL ${Wh.tool}: "Cut failed.${sg(Yh({...Wh,difficulty:f.get(`cut_down`)?.difficulty??0}))}").
+      <li><b>Failed action: biggest factor</b> on its log line, with its cost in success chance (Cut down at woodcutting ${Wh.skill}, hatchet QL ${Wh.tool}: "Cut failed.${sg(Yh({...Wh,difficulty:s.get(`cut_down`)?.difficulty??0}))}").
       Factors, each against its best, the others held: ${k(Ah.map(e=>`${e.label} ${e.top}`))}. Named at ${$h*100}+ percentage points; perk share of failures counted; one factor.
-      On: crafts with a difficulty, ${k(og.map(e=>(f.get(e)?.label??e).toLowerCase()))}. Skills window, digging and mining hover: the same for Dig and Mine.</li>
+      On: crafts with a difficulty, ${k(og.map(e=>(s.get(e)?.label??e).toLowerCase()))}. Skills window, digging and mining hover: the same for Dig and Mine.</li>
     </ul>
     <h3>Walking, running, and looking into a room</h3>
     <ul>
@@ -1921,7 +1921,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>Finding things in a store</h3>
     <ul>
       <li>Crates, cupboards, carts and bags: <b>search box</b> and the pack's <b>sort</b> (name, quality (QL), weight, damage, count).</li>
-      <li>Settlement crate: ${ja.plank.capacity} things of every sort the settlement produces.</li>
+      <li>Settlement crate: ${Ws.plank.capacity} things of every sort the settlement produces.</li>
     </ul>
     <h3>What you can hear</h3>
     <ul>
@@ -1941,8 +1941,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Lantern</b> (${B(`make_lantern`)}, ${U(`make_lantern`)}) with a <b>candle</b> (${B(`make_candle`)}, ${U(`make_candle`)}):
       <b>${Kd(mv)} tiles and ${F(Vm(mv))}</b> a candle at the roughest, <b>${Kd(G)} tiles and
       ${F(Vm(G))}</b> at the best.</li>
-      <li>Lit at anything burning you stand at (${fc()}) or off something alight in your hand. Burn <b>only while lit</b>; each says when it goes out.</li>
-      <li>Carried lit: gives back <b>${P(Ca)}</b> of the sight darkness takes; its reach is a <b>minimum</b> on your sight.</li>
+      <li>Lit at anything burning you stand at (${la()}) or off something alight in your hand. Burn <b>only while lit</b>; each says when it goes out.</li>
+      <li>Carried lit: gives back <b>${P(Bc)}</b> of the sight darkness takes; its reach is a <b>minimum</b> on your sight.</li>
       <li>Other lights: <b>lit campfire</b> 5 tiles; <b>oven, kiln or smelter</b> in blast 4 tiles; ${_v.length} glowing creatures:
       ${k(_v.map(e=>`a ${e.name.toLowerCase()} ${e.glow??0} tiles`))}. No light is computed while the sun is up.</li>
       <li>A lantern on a <b>lantern post</b> or in a <b>lantern pillar</b> lights the ground round it for everybody, at its hand-held reach (see <i>Lantern posts</i>).</li>
@@ -1957,7 +1957,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Year</h4>
     <ul>
       <li>${Vp.length} seasons (${k([...Vp])}) of <b>90 days</b>, ${Zl} days a year.
-      A year day = a clock day (<b>${F(jd)}</b>): a season <b>${F(vo)}</b>, a year ${F(co)}.</li>
+      A year day = a clock day (<b>${F(jd)}</b>): a season <b>${F($i)}</b>, a year ${F(qc)}.</li>
       <li>Counted from the daily reset (<b>${K(13)} UTC</b>) that began the first 90-day spring, on
       ${new Date(Fp*1e3).toLocaleDateString(`en-GB`,{day:`numeric`,month:`long`,year:`numeric`,timeZone:`UTC`})}, the same on every island (not from the clock's midnight,
       which sleeping moves). The clock line shows season and day.</li>
@@ -1976,10 +1976,10 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li><b>Make this your home</b> (bed or cot): where you wake, whatever happens.</li>
       <li><b>Sleep</b>, any hour: <b>logs you off</b>. A bed of yours, or one on a settlement of yours; not in a fight, mounted, or with another action going.</li>
-      <li>On lying down: stamina full; health +${b(Hn*No(1,0))} to +${b(Hn*No(1,100))} by QL, × bed worth, +${b(Pu-1)} indoors; food −${b(Ne)}, water −${b(Ko)}.</li>
-      <li>Asleep: <b>sleep bonus +${Pn(3600*$n(1,0))} to +${Pn(3600*$n(1,100))} per hour</b> in a bed, by QL, × bed worth (cot ${b(v(`cot`).bed??0)}, tent ${b(v(`tent`).bed??0)}); max ${Pn(Rr)} stored. Logged off anywhere else: none.</li>
+      <li>On lying down: stamina full; health +${b(c*Cn(1,0))} to +${b(c*Cn(1,100))} by QL, × bed worth, +${b(Pu-1)} indoors; food −${b(Xo)}, water −${b(zo)}.</li>
+      <li>Asleep: <b>sleep bonus +${qe(3600*bt(1,0))} to +${qe(3600*bt(1,100))} per hour</b> in a bed, by QL, × bed worth (cot ${b(_(`cot`).bed??0)}, tent ${b(_(`tent`).bed??0)}); max ${qe(Pe)} stored. Logged off anywhere else: none.</li>
       <li>Next login: you wake standing beside the bed (where it stood, if it is gone), with the time slept and the sleep bonus gained in the event log.</li>
-      <li>Tailor: <b>tent</b>, ${B(`make_tent`)}, with a needle. Set down anywhere; sleeps as a bed: ${b((v(`tent`).bed??0)/(v(`bed`).bed??1))} of a bed
+      <li>Tailor: <b>tent</b>, ${B(`make_tent`)}, with a needle. Set down anywhere; sleeps as a bed: ${b((_(`tent`).bed??0)/(_(`bed`).bed??1))} of a bed
       of its quality (QL).</li>
     </ul>
     <h3>Finding things, and moving them in bulk</h3>
@@ -2019,12 +2019,12 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       ${G}; the material lengthens or shortens that.</li>
       <li>Damage lowers working value. Past <b>75 damage</b>: red warning, again every 5 points; at 100: breaks.</li>
       <li>Worn: every job that needs a tool, every go, success or failure; the best copy in the pack. Improve: each tool its material needs.
-      Uses a go: 1; ${k([...f.values()].filter(e=>e.tool&&e.wear!==void 0&&e.wear!==1).map(e=>`${e.label.toLowerCase()} ${e.wear}`))}.
+      Uses a go: 1; ${k([...s.values()].filter(e=>e.tool&&e.wear!==void 0&&e.wear!==1).map(e=>`${e.label.toLowerCase()} ${e.wear}`))}.
       Settlement workers: no tools, no wear.</li>
     </ul>
     <h4>Tools needed</h4>
     <ul>
-      ${Object.entries(Oc).map(([e,t])=>`<li><b>${S(e).name}</b>: ${k([...new Set(t.map(e=>f.get(e)?.verb??e))])}.</li>`).join(`
+      ${Object.entries(sc).map(([e,t])=>`<li><b>${S(e).name}</b>: ${k([...new Set(t.map(e=>s.get(e)?.verb??e))])}.</li>`).join(`
       `)}
     </ul>
     <h4>Repair</h4>
@@ -2044,7 +2044,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Damage through armour leaves a <b>wound</b> of a kind, where it landed. It <b>bleeds</b> until dressed; goes <b>bad</b> if never dressed; nothing heals while any is open.
       The bars panel lists them worst first, with what each needs.</li>
-      <li><b>Health</b> window (<b>${ss(mc.get(`win_health`)?.keys[0]??``)}</b>, or Health on the menu): each wound on a body figure and in a list, worst first:
+      <li><b>Health</b> window (<b>${Ra(da.get(`win_health`)?.keys[0]??``)}</b>, or Health on the menu): each wound on a body figure and in a list, worst first:
       depth, health lost a minute, time to close. Click one: treatments, what each needs (dressing, bucket of lye, salve), how many you carry, how to make one,
       and a button that treats that wound (or says why not). Below: effects against and for you, and recent food.</li>
       <li>${Dv.length} kinds, each with a suited herb: ${k(Dv.map((e,t)=>`<b>${e.name}</b>${t===0?`: `:` `}<b>${e.herb}</b>`))}.
@@ -2054,16 +2054,16 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li><b>Bandage</b>: cloth cut ${H(`make_bandage`)} to a length with a knife. <b>Healing cover</b>: the herb bruised into cotton, ${H(`make_cover_${Dv[0].herb}`)}
       a batch, <b>first aid</b>.</li>
-      <li>Either stops bleeding and restores ${b(cs(q(`first_aid`),mv))} to ${b(cs(J,G))} of your health at once, by first aid and quality (QL).</li>
+      <li>Either stops bleeding and restores ${b(za(q(`first_aid`),mv))} to ${b(za(J,G))} of your health at once, by first aid and quality (QL).</li>
       <li>Right-click: goes on the worst wound it would close faster than its current dressing, and names it. Rank, slowest first: ${k(sf)}.
       Only over a lower rank; refused, with the reason, when nothing would improve.</li>
-      <li>Close rate: cloth ${N(Ud/ld)} that of bare. <b>Right herb</b>: ${N(Xc)} the instant heal, ${N(ff/Ud)} cloth's close rate,
-      <b>never goes bad</b>. Wrong herb: ${N(fo)} the heal, ${b(zu/Ud-1)} faster than cloth.</li>
+      <li>Close rate: cloth ${N(Ud/ld)} that of bare. <b>Right herb</b>: ${N(ya)} the instant heal, ${N(ff/Ud)} cloth's close rate,
+      <b>never goes bad</b>. Wrong herb: ${N(Xc)} the heal, ${b(zu/Ud-1)} faster than cloth.</li>
       <li>Chance of going bad, against an open wound: cloth ${b(hf)}, wrong herb ${b(Mu)}.</li>
       <li><b>Chirurgy</b>: every ${Math.round(eh/au)} points adds the base close rate again, on every wound.</li>
       <li><b>Gone bad</b>: drains instead of closing; no dressing holds (skipped for the next worst). Scour with a bucket of <b>lye</b> first (hard first aid); it reopens and
       bleeds: dress straight after.</li>
-      <li><b>Healer's poultice</b>: <b>${yo.get(`dress_poultice`)?.label}</b> (you or somebody beside you) and <b>${yo.get(`treat_poultice`)?.label}</b>
+      <li><b>Healer's poultice</b>: <b>${ea.get(`dress_poultice`)?.label}</b> (you or somebody beside you) and <b>${ea.get(`treat_poultice`)?.label}</b>
       (a wildermon), with a life mote in the pack: 1 life mote per go that takes; health healed ×2; on a person, the next worst uninfected wound
       closed too. Slipped dressing, bad treatment: mote kept. Never repeats.</li>
     </ul>
@@ -2090,11 +2090,11 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       no more than ${w(60)} m between highest and lowest corner). Each card: distance in tiles from where you fell.
       <b>${Tg}</b>, a step or a closed tab: the spawn. Steps off the spawn in the first ${F(10)}: held.</li>
       <li>Over the chooser, <b>${Gg}</b>: ${k([Hg,`${Zg} (5 at most, ${F(300)} before, ${Qg.toLowerCase()} marked)`,e_,Pg,Ug])}.</li>
-      <li>Until you choose or step off the spawn: lying where you fell (fall ${Wc} s), the camera there; other players see it. On waking: getting up.</li>
+      <li>Until you choose or step off the spawn: lying where you fell (fall ${pa} s), the camera there; other players see it. On waking: getting up.</li>
       <li><b>What you carried stays</b> in a <b>grave</b> where you fell: pack, held items, every bag and its contents.</li>
       <li>Kept on you: clothing, armour, jewel, starting kit, a crate with a wildermon in it, anything offered in a deal.</li>
       <li>Died in water too deep to stand: grave on the nearest dry ground within <b>3 tiles</b>, else where you fell. Carrying nothing: no grave.</li>
-      <li>For <b>${F(es)}</b> real time (online or not): yours only; nobody else opens, takes from, picks up or breaks it; they are told whose it is.</li>
+      <li>For <b>${F(ja)}</b> real time (online or not): yours only; nobody else opens, takes from, picks up or breaks it; they are told whose it is.</li>
       <li>Open like a chest; take one at a time or <b>Take everything</b>; nothing goes back in.</li>
       <li>Then it <b>crumbles</b> with whatever is left. One grave per death; each is on your map until it crumbles.</li>
       <li><b>Death grace</b>: your first <b>24 h</b> played. ${zg} Time left: <b>Death grace</b> in the effects row.</li>
@@ -2158,14 +2158,14 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>Improve and repair window</h3>
     <ul>
       <li>Opened by <b>Improve and repair…</b> on an item's menu, or the UI Menu. <b>Held equipment</b>: worn, or improvable, loose in the pack (not in a bag).</li>
-      <li><b>Repair</b>: each piece's QL, damage, and actions, time and QL cost of a full repair (at repair ${q(`repair`)}: −${+Xt(q(`repair`)).healed.toFixed(2)} damage an action,
-      QL −${+Xt(q(`repair`)).cost.toFixed(4)} a damage point).</li>
+      <li><b>Repair</b>: each piece's QL, damage, and actions, time and QL cost of a full repair (at repair ${q(`repair`)}: −${+Mt(q(`repair`)).healed.toFixed(2)} damage an action,
+      QL −${+Mt(q(`repair`)).cost.toFixed(4)} a damage point).</li>
       <li><b>All</b>, at the top: <b>Repair all</b>: every damaged piece Repair takes, most damaged first, one after another. <b>Hone all</b>: the most damaged pieces,
-      an ${S(Ge).name.toLowerCase()} each, while held. <b>Improve all</b>: every piece Improve takes, by item id, one after another: Cycles an item
+      an ${S(Rn).name.toLowerCase()} each, while held. <b>Improve all</b>: every piece Improve takes, by item id, one after another: Cycles an item
       and Target QL as set; each takes the first stock kind it draws; over 10 damage: a full Repair first. <b>Will use</b>: passes planned of each stock kind, against what is held.
       <b>Used, last Improve all</b>: each kind used, pass by pass. Stopped by a kind run out: said, with the pieces it left.</li>
       <li><b>Each row</b>: Repair, Hone, <b>Improve</b> (one pass, as on the item's menu; greyed with Improve's refusal). Improve or a click on the name shows the row's item in Improve.</li>
-      <li><b>${S(Ge).name}</b>: an item each, all damage off, QL kept, used up.</li>
+      <li><b>${S(Rn).name}</b>: an item each, all damage off, QL kept, used up.</li>
       <li><b>Improve</b>, one item: QL and max QL, tools held, each stock kind (carried, in stores within reach), every pass the chosen kind allows (QL if passed, chance,
       stock left), time an action.</li>
       <li><b>Cycles</b>: Improve × up to 100, held to one stock kind. Failed pass: +3 to 8 damage;
@@ -2180,7 +2180,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       then barrels, wells and fountains within its reach; a bucket at its last litre is an empty bucket. <b>Fill with water</b> tops up a part bucket of water.</li>
       <li><b>Bucket of lye</b>: ${V(`make_lye`,`ash`)} lots of ashes + a full bucket of water; <b>Alchemy</b>. 5 L.</li>
       <li><b>Tanning</b> (leatherworking): raw <b>hide</b> + ${iv(`tan_hide`)} + carving knife: <b>leather</b>. Failure: hide damaged and lye lost by their QL.</li>
-      <li>Cleaning a wound, ${X(`strip_dye`)}, ${X(`strip_wall_paint`)}: 1 L lye (${X(`scrub_dye`)}, ${X(`scrub_wall_paint`)}: a ${S(rl).name.toLowerCase()}, no lye).</li>
+      <li>Cleaning a wound, ${X(`strip_dye`)}, ${X(`strip_wall_paint`)}: 1 L lye (${X(`scrub_dye`)}, ${X(`scrub_wall_paint`)}: a ${S(He).name.toLowerCase()}, no lye).</li>
       <li>Leather: cap, jerkin, shawl, trousers, boots; improving leather pieces.</li>
     </ul>
     <h3>Reeds, papyrus and books</h3>
@@ -2191,7 +2191,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Ink</b> (alchemy): a gland + ${V(`make_ink`,`ash`)} lots of ashes + ${iv(`make_ink`)}: ${H(`make_ink`)} lots of ink.</li>
       <li><b>Book</b>: ${V(`make_book`,`papyrus`)} sheets, ${V(`make_book`,`leather`)} leather boards, a lot of ink, a needle.</li>
       <li><b>Study</b>: ${F(j(Iv))} an action; trains <b>mind logic</b> (queue size); wears the pages. At a <b>lectern</b>: skill gain ${N(2)}.</li>
-      <li>Artisan <b>trade book</b> (${B(`write_trade_book_${lt[0]}`)}, needle): on any skill they have at 50; studying trains that skill instead of
+      <li>Artisan <b>trade book</b> (${B(`write_trade_book_${rc[0]}`)}, needle): on any skill they have at 50; studying trains that skill instead of
       mind logic, same amount an action. Anybody may read it. Artisan perks can raise gain or lower wear; Examine gives the figures.</li>
     </ul>
     <h3>Maps</h3>
@@ -2199,8 +2199,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Your map (<kbd>M</kbd>) shows only ground you have seen; studying a <b>map</b> adds a square without walking it.</li>
       <li><b>Draw a map</b> (right-click papyrus): ${F(j(20,Rv))} at ${Lv} ${Rv}; uses the sheet; covers the square round your tile.</li>
       <li>Quality (QL): ${b(E)} to ${b(E+Lf)} of your ${Lv} + 1; max the sheet's QL.</li>
-      <li>Reach: 4 tiles each way, one more per 5 QL: ${El(Rv)} each way (${ve(El(Rv))} by ${ve(El(Rv))})
-      at QL ${Rv}; ${El(100)} (${ve(El(100))} by ${ve(El(100))}) at QL 100. Name: place and reach; Examine: the square and
+      <li>Reach: 4 tiles each way, one more per 5 QL: ${ei(Rv)} each way (${pt(ei(Rv))} by ${pt(ei(Rv))})
+      at QL ${Rv}; ${ei(100)} (${pt(ei(100))} by ${pt(ei(100))}) at QL 100. Name: place and reach; Examine: the square and
       tiles added.</li>
       <li><b>Study map</b> (${F(j(5))}): every tile of the square onto your map, as it is now. Not used up. Island: kept across sessions.</li>
       <li><b>Copy map</b> (${F(j(15,Rv))} at ${Lv} ${Rv}): uses your best papyrus; QL by your check, max the original's and the sheet's;
@@ -2208,26 +2208,26 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h3>Titles and knacks</h3>
     <ul>
-      <li><b>Titles</b>: every skill at ${k(Vi.map(String))} (${Ts(`carpentry`).map(e=>e.name).join(`, `)}). Wear <b>one</b>, chosen in Skills (<kbd>K</kbd>),
+      <li><b>Titles</b>: every skill at ${k(te.map(String))} (${Do(`carpentry`).map(e=>e.name).join(`, `)}). Wear <b>one</b>, chosen in Skills (<kbd>K</kbd>),
       shown beside your position. Click it to remove.</li>
-      <li><b>Knack</b>: <b>one action in ${Yt}</b> in any skill at any level. Lands on that skill ${P(sc)} of the time, otherwise a neighbouring skill (carpentry may give bowyery).</li>
-      <li>Each knack: +${P(ft)} on all that skill's gains, permanent. Max <b>5</b> a skill (${N(1+5*ft)} on every gain).
+      <li><b>Knack</b>: <b>one action in ${ji}</b> in any skill at any level. Lands on that skill ${P(Wi)} of the time, otherwise a neighbouring skill (carpentry may give bowyery).</li>
+      <li>Each knack: +${P(oc)} on all that skill's gains, permanent. Max <b>5</b> a skill (${N(1+5*oc)} on every gain).
       Stacks with rest and meal boosts. Skills window shows each skill's count.</li>
       <li>Swimming, climbing, driving, sailing count for knacks as a fraction of an action: a second in deep water ${b(gh/1)}; a tile driven or sailed
-      ${b(nn/1)}; a steep step ${b((Df+bf*Pf)/1)}
-      to ${b((Df+Pf)/1)}, steeper more. One knack per ${Math.round(Yt*1/gh).toLocaleString(`en`)} seconds of swimming;
-      per ${Math.round(Yt*1/nn).toLocaleString(`en`)} tiles driven.</li>
+      ${b(Rt/1)}; a steep step ${b((Df+bf*Pf)/1)}
+      to ${b((Df+Pf)/1)}, steeper more. One knack per ${Math.round(ji*1/gh).toLocaleString(`en`)} seconds of swimming;
+      per ${Math.round(ji*1/Rt).toLocaleString(`en`)} tiles driven.</li>
       <li>Pure chance per action: no milestones, no slowdown at high levels.</li>
-      <li>Meal boost: skill gain ${N(1+$r)} instead of +${P(ft)}, but expires after ${F(Pb)} to ${F(Fb)}. They stack, with rest too.</li>
+      <li>Meal boost: skill gain ${N(1+Vr)} instead of +${P(oc)}, but expires after ${F(Pb)} to ${F(Fb)}. They stack, with rest too.</li>
     </ul>
     <h3>Dye</h3>
     <h4>Boiling</h4>
     <ul>
       <li>Undyed: cloth wool-white, leather hide-brown.</li>
       <li>Boiled dye is <b>${k(Of.map(e=>e))}</b> only. Boil a dyestuff in a bucket of <b>lye</b>: <b>${Tm(Pd(1,1))} kg per litre of lye</b>, by weight;
-      litres of dye = litres of lye. A bucket is <b>${la} litres</b>: ${Tm(Pd(la,1))} kg makes ${la} litres, pure, quality (QL) your alchemy.</li>
+      litres of dye = litres of lye. A bucket is <b>${Dr} litres</b>: ${Tm(Pd(Dr,1))} kg makes ${Dr} litres, pure, quality (QL) your alchemy.</li>
       <li>Uses the fewest whole items that weigh enough, and reports the count:
-      ${k(Of.map(e=>`${e} from ${C(Ru.filter(t=>t.primary===e).map(e=>`${I(e.from,Fe(e.from))} at ${Tm(ce(e.from))} kg each (alchemy ${e.difficulty})`))}`))}.
+      ${k(Of.map(e=>`${e} from ${C(Ru.filter(t=>t.primary===e).map(e=>`${I(e.from,Qo(e.from))} at ${Tm(gn(e.from))} kg each (alchemy ${e.difficulty})`))}`))}.
       Short: reports the weight needed and held.</li>
     </ul>
     <h4>Mixing</h4>
@@ -2246,35 +2246,35 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Recipes</h4>
     <ul>
-      <li><b>${f.get(Te)?.label}</b> on a bucket of dye in your pack or a dye barrel beside you: one sheet of
-      ${S(vn).name.toLowerCase()} (the best in the pack) becomes a <b>dye recipe</b>: the dye's mix and QL. Dye used: none.</li>
-      <li>Name: colour word and hex. Examine: the mix; per ${la} L of lye, each primary's share of ${Tm(et(nd))} kg of
+      <li><b>${s.get(Fr)?.label}</b> on a bucket of dye in your pack or a dye barrel beside you: one sheet of
+      ${S(kl).name.toLowerCase()} (the best in the pack) becomes a <b>dye recipe</b>: the dye's mix and QL. Dye used: none.</li>
+      <li>Name: colour word and hex. Examine: the mix; per ${Dr} L of lye, each primary's share of ${Tm(on(nd))} kg of
       ${k(Of.map(e=>`${S(xf[e]).name.toLowerCase()} (${e})`))}; output QL at most the recipe's.</li>
-      <li>Example: ${qv(Yv)} at QL ${Jp(Yv.ql)} (${Bf(Yv)}): ${Xv(Yv)} per ${la} L of lye.</li>
-      <li><b>${f.get(Qc)?.label}</b> on the recipe: ${Kv(S(vl).name)} and the dyestuffs listed, from your pack;
-      ${la} litres of exactly the recipe's mix. QL: your alchemy's roll, at most the recipe's.</li>
-      <li>Alchemy, time and stamina: as a dyestuff boil. Difficulty: the hardest of its dyestuffs' boils (the example: alchemy ${Ln(Yv)}).
+      <li>Example: ${qv(Yv)} at QL ${Jp(Yv.ql)} (${Bf(Yv)}): ${Xv(Yv)} per ${Dr} L of lye.</li>
+      <li><b>${s.get(xa)?.label}</b> on the recipe: ${Kv(S(ll).name)} and the dyestuffs listed, from your pack;
+      ${Dr} litres of exactly the recipe's mix. QL: your alchemy's roll, at most the recipe's.</li>
+      <li>Alchemy, time and stamina: as a dyestuff boil. Difficulty: the hardest of its dyestuffs' boils (the example: alchemy ${Xe(Yv)}).
       ${k([`double_boil`,`thrifty_dyer`,`sure_boil`].map(e=>`Naturalist ${$g.get(`naturalist_${e}`)?.name}`))}: as on a dyestuff boil. Failed: dyestuffs and lye damaged by their QL. Recipe kept.</li>
-      <li>Short: "${Nr.noLye}", or the weight needed and held.</li>
+      <li>Short: "${rl.noLye}", or the weight needed and held.</li>
     </ul>
     <h4>Dyeing</h4>
     <ul>
       <li>Litres by size (a litre = a kilo): <b>${ju.garment}</b> garment, cloth, bag, saddle or bridle; <b>${ju.banner}</b> banner or flag; <b>${ju.sail}</b>
-      sailing boat; <b>${ju.ship}</b> caravel; <b>${ju.wall}</b> a side of a wall or a tile of floor; <b>1</b> a ${S(He).name.toLowerCase()}.</li>
+      sailing boat; <b>${ju.ship}</b> caravel; <b>${ju.wall}</b> a side of a wall or a tile of floor; <b>1</b> a ${S(Fn).name.toLowerCase()}.</li>
       <li>From <b>one</b> source only: a bucket of dye loose in your pack (not in a bag, not kept back), or a dye barrel within <b>3 tiles</b> that is yours or on your
       settlement. A bucket holds 5 litres, so ${k(Object.keys(ju).filter(e=>ju[e]>5).map(e=>Z_[e]))} ${Object.keys(ju).filter(e=>ju[e]>5).length===1?`needs`:`need`} a barrel.</li>
       <li>Several sources with enough: you pick (colour, hex, QL, litres listed); one: used. Short: reports litres needed and the most any source holds.</li>
       <li>Takes the dye's exact colour; named by the nearest plain colour word; Examine gives the hex.</li>
       <li>Dyeable: cloth and leather (not metal): cloth and leather armour, cloth, sacks, satchels, backpacks, saddle, bridle, <b>banner</b>, a <b>flagpole</b>'s flag, a
-      <b>sailing boat</b>'s or <b>caravel</b>'s sail, and a <b>${S(He).name.toLowerCase()}</b> (colours its window or bay; see Glass).</li>
+      <b>sailing boat</b>'s or <b>caravel</b>'s sail, and a <b>${S(Fn).name.toLowerCase()}</b> (colours its window or bay; see Glass).</li>
       <li>Dyed chest and leg pieces show on your figure.</li>
       <li><b>Banner</b>: ${B(`make_banner`)}; planted anywhere; flies its dyed colour.</li>
-      <li><b>${X(`paint_wall`)}</b> (a finished side), <b>${X(`paint_floor`)}</b> (a finished floor): building menu; ${Kv(S(f.get(`paint_wall`)?.tool??``).name.toLowerCase())}.</li>
+      <li><b>${X(`paint_wall`)}</b> (a finished side), <b>${X(`paint_floor`)}</b> (a finished floor): building menu; ${Kv(S(s.get(`paint_wall`)?.tool??``).name.toLowerCase())}.</li>
       <li><b>${X(`strip_dye`)}</b> (in your pack), <b>${X(`strip_wall_paint`)}</b> (a side): 1 L lye; alchemy; an action at alchemy ${q(`alchemy`)}:
-      ${[`strip_dye`,`strip_wall_paint`].map(e=>`${X(e)} ${F(j(f.get(e)?.baseTime??0,q(`alchemy`)))}`).join(`, `)}; less with more.</li>
-      <li><b>${X(`scrub_dye`)}</b> (in your pack, or ${C(Ys.filter(e=>ul.has(e.id)).map(e=>Kv(e.name.toLowerCase())))} set down; its padlock
-      must admit you), <b>${X(`scrub_wall_paint`)}</b> (a side), <b>${X(`scrub_floor_paint`)}</b>: ${Kv(S(rl).name.toLowerCase())}, no lye, no skill;
-      ${F(j(12))} an action with a brush of no quality, less with better; ${b(zr)} stamina; brush wear 1 an action.</li>
+      ${[`strip_dye`,`strip_wall_paint`].map(e=>`${X(e)} ${F(j(s.get(e)?.baseTime??0,q(`alchemy`)))}`).join(`, `)}; less with more.</li>
+      <li><b>${X(`scrub_dye`)}</b> (in your pack, or ${C(Mi.filter(e=>De.has(e.id)).map(e=>Kv(e.name.toLowerCase())))} set down; its padlock
+      must admit you), <b>${X(`scrub_wall_paint`)}</b> (a side), <b>${X(`scrub_floor_paint`)}</b>: ${Kv(S(He).name.toLowerCase())}, no lye, no skill;
+      ${F(j(12))} an action with a brush of no quality, less with better; ${b(Fe)} stamina; brush wear 1 an action.</li>
     </ul>
     <h3>Rope</h3>
     <ul>
@@ -2305,8 +2305,8 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h4>Starting a fight</h4>
     <ul>
       <li><b>Left click</b> on a wild thing that is after you, or a kind that hunts on sight: walk to it and swing (or shoot with a bow); follows it up to 8 tiles.</li>
-      <li><b>${ss(mc.get(`fight_mark`)?.keys[0]??``)}</b>: mark the nearest such thing within 12 tiles, the next nearest on each press.
-      <b>${ss(mc.get(`fight`)?.keys[0]??``)}</b>: attack the marked or last-clicked one.</li>
+      <li><b>${Ra(da.get(`fight_mark`)?.keys[0]??``)}</b>: mark the nearest such thing within 12 tiles, the next nearest on each press.
+      <b>${Ra(da.get(`fight`)?.keys[0]??``)}</b>: attack the marked or last-clicked one.</li>
       <li>A fight jumps the queue; the current action resumes after. Clicking the ground walks out of a fight.</li>
       <li>Struck creatures that do not flee <b>hit back on their own clock</b>: hunters and monsters every ${ep} seconds, defensive kinds every ${vm}, others every
       ${Up}. Chase up to 8 tiles from where struck; give up at 6 tiles away.</li>
@@ -2315,7 +2315,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Equipment window</h4>
     <ul>
-      <li><b>${ss(mc.get(`win_equipment`)?.keys[0]??``)}</b> or Equipment on the menu: you in your gear, a socket for each of ${Zm.length} places.</li>
+      <li><b>${Ra(da.get(`win_equipment`)?.keys[0]??``)}</b> or Equipment on the menu: you in your gear, a socket for each of ${Zm.length} places.</li>
       <li>Drag onto a socket or onto you (from the shelf or the pack) to equip; to the shelf to remove. Click on the shelf: equip; a double-click on a socket: remove.</li>
       <li>Shelf: each item's change against what is in its place.</li>
       <li>Tabs: every number a fight reads, from the fight's own rule: blow damage, time, hit and critical chance, reach, damage a second; hit locations and what is stopped there,
@@ -2323,7 +2323,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Stance and swing</h4>
     <ul>
-      <li><b>Stance</b>: button beside the health bar, or <b>${ss(mc.get(`fight_stance`)?.keys[0]??``)}</b> for the next. ${Pp.map(e=>`<b>${pd[e]}</b>: ${dp(e)}`).join(` `)}</li>
+      <li><b>Stance</b>: button beside the health bar, or <b>${Ra(da.get(`fight_stance`)?.keys[0]??``)}</b> for the next. ${Pp.map(e=>`<b>${pd[e]}</b>: ${dp(e)}`).join(` `)}</li>
       <li>Base swing time (seconds): ${k([...af].filter(e=>!e.ammo).sort((e,t)=>e.swing-t.swing).map(e=>`${S(e.id).name.toLowerCase()} ${e.swing}`))}; bare hands ${vd.swing}.
       A bow's draw likewise.</li>
       <li>Skill shortens it as on any action (fighting for swings, archery for draws), and body control too. ${S(W_.id).name}:
@@ -2371,14 +2371,14 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Throwers</b>: ${k(Object.values(d).filter(e=>e.throws).map(e=>`${e.name.toLowerCase()}s`))}: stand off ${pf} tiles, throw from up to 6;
       each throw ${b(Zp)} of a blow, a crush. Closer than ${pf-1} tiles: back away at ${b(xm)} of walking; melee only when cornered.</li>
       <li><b>Fleeing</b>: hunters below ${b(Iu)} health, monsters below ${b(um)}; ${k(Object.values(d).filter(e=>e.coward).map(e=>`${e.name.toLowerCase()}s`))}
-      below ${b(Rf)}, or ${b(Om)} once another of their kind within 8 tiles has fled. Runs 6 seconds; ignores you for ${Math.round(Ks)}.
+      below ${b(Rf)}, or ${b(Om)} once another of their kind within 8 tiles has fled. Runs 6 seconds; ignores you for ${Math.round(So)}.
       The leader dying or fleeing makes the whole pack flee.</li>
     </ul>
     <h4>Companion orders</h4>
     <ul>
-      <li><b>Attack my target</b> (its menu), <b>Set</b> <i>name</i> <b>on it</b> (a wild one's menu), or <b>${ss(mc.get(`pet_attack`)?.keys[0]??``)}</b>: attacks your target or mark,
+      <li><b>Attack my target</b> (its menu), <b>Set</b> <i>name</i> <b>on it</b> (a wild one's menu), or <b>${Ra(da.get(`pet_attack`)?.keys[0]??``)}</b>: attacks your target or mark,
       else the nearest foe, whatever its stance.</li>
-      <li><b>Fall back</b> or <b>${ss(mc.get(`pet_back`)?.keys[0]??``)}</b>: returns to you; starts no fight for 8 seconds.</li>
+      <li><b>Fall back</b> or <b>${Ra(da.get(`pet_back`)?.keys[0]??``)}</b>: returns to you; starts no fight for 8 seconds.</li>
       <li><b>Guarding you</b> stance: attacks anything hunting you within 5 tiles before it strikes, and whatever strikes it or you; gives up 4 tiles from you
       (otherwise 9). A dashed blue line links it to its target.</li>
       <li><b>Threat</b>: a creature fights what hurt it last. Your companion hitting something on you draws it after you have not hurt it for 3 seconds (logged);
@@ -2421,9 +2421,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Kiln</b>: ${B(`make_kiln`)}, trowel; carried; set down on dry flat ground; picked up when cold and empty.</li>
       <li>Charges: <b>1 piece a QL</b> of the kiln, up to ${wd({ql:100})} at QL 100; × its rarity's (Rarity). Fuel as a fire (peat and coal included); load the ware; light. Fire time per piece; a better kiln is faster and keeps more of the potter's quality (QL).</li>
       <li>Fired: bowl (cooking), pot (pottage), jar (preserves), brick (building).</li>
-      <li><b>${d.potta.name}</b> line (settlement worker): ${Os.kiln}. Does not light or fuel them.</li>
+      <li><b>${d.potta.name}</b> line (settlement worker): ${Ao.kiln}. Does not light or fuel them.</li>
       <li>Artisan <b>amphora</b> (${B(`make_amphora`)}, fired like a pot): holds ${S(`amphora`).holds} of one food or drink; contents rot at ${P(S(`amphora`).shelter??1)} the rate on the ground.</li>
-      <li>Artisan <b>potter's wheel</b> (${B(`make_potters_wheel`)}): anybody shaping clay within ${v(`potters_wheel`).pace?.reach} tiles takes ${b(1-(v(`potters_wheel`).pace?.by??1))} less time per action.</li>
+      <li>Artisan <b>potter's wheel</b> (${B(`make_potters_wheel`)}): anybody shaping clay within ${_(`potters_wheel`).pace?.reach} tiles takes ${b(1-(_(`potters_wheel`).pace?.by??1))} less time per action.</li>
       <li>Artisan <b>glaze</b>: a fired pot, bowl, jar or amphora + 1 lot of ashes: never decays.</li>
     </ul>
     <h3>Stones and jewels</h3>
@@ -2441,33 +2441,33 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>A fragment names its relic and piece (<i>${ay.name} ${ay.parts-1}/${ay.parts}</i>); found at 18 to 68 damage.</li>
       <li><b>Fragments and tarnished baubles cannot be repaired until restored</b> (no Repair, repair kit or worker mending). Damage only rises (failed restoring, weather);
       at 100 it breaks. Restored, it mends like anything else, but for ${ex(!1)}.</li>
-      <li>${hl.length} relics, from ${T(hl[0].name)} <b>${hl[0].name}</b> in ${hl[0].parts} pieces to ${T(ay.name)} <b>${ay.name}</b> in ${ay.parts};
+      <li>${Me.length} relics, from ${T(Me[0].name)} <b>${Me[0].name}</b> in ${Me[0].parts} pieces to ${T(ay.name)} <b>${ay.name}</b> in ${ay.parts};
       each recognised only at enough archaeology. Common ones turn up far more often; pieces you lack are favoured.</li>
       <li><b>Investigate</b>: with a trowel. <b>Restore</b> (all pieces in hand, right-click one): with a brush; <b>Restoration</b>, at any damage short of breaking. Failure: 5 to 14 more damage on
       every piece. Result quality (QL): the pieces' worth, less ${b(1/200)} per point of their damage.</li>
       <li>A <b>statuette</b>: <b>Enchant</b> on it in the pack, one option per patron, any patron: 1 mote of each of the ${gp.length} elements, used up →
       ${C(jm.map(e=>`<b>${Xd(e)}</b>`))}; QL kept. <b>${z(`enchanting`)}</b>; never fails. A statue: <b>Pray</b> (see <b>An altar</b>).</li>
-      <li>${A(k([...Gm].map(e=>{let t=hl.find(t=>t.result===e)?.name??``;return`${T(t)} <b>${t}</b> is ${T(Z(e))} ${Z(e)}`})))} (below).</li>
+      <li>${A(k([...Gm].map(e=>{let t=Me.find(t=>t.result===e)?.name??``;return`${T(t)} <b>${t}</b> is ${T(Z(e))} ${Z(e)}`})))} (below).</li>
     </ul>
     ${Zb()}
     <h3>Baubles</h3>
     <ul>
-      <li>${b(Bo)} of trowel finds: a whole <b>tarnished bauble</b>, by grade: ${k(An.map(e=>`${b(e.odds)} ${e.name.toLowerCase()}`))}. No effect until restored.</li>
-      <li><b>Restore</b> alone, restoration difficulty ${k(An.map(e=>`${e.difficulty} ${e.name.toLowerCase()}`))}; failure damages it like relic pieces.</li>
-      <li>Effect drawn on restoring, with rarity, and written on it: rare ${N(Tt(1))} an ordinary one's, supreme ${N(Tt(2))}, fantastic ${N(Tt(3))}.</li>
-      <li>Another ${b(Ft)}: a whole <b>Bauble of Regret</b> (undoes a class, patron or path; see <b>Trades</b> and <b>Faith</b>).</li>
+      <li>${b(An)} of trowel finds: a whole <b>tarnished bauble</b>, by grade: ${k(qn.map(e=>`${b(e.odds)} ${e.name.toLowerCase()}`))}. No effect until restored.</li>
+      <li><b>Restore</b> alone, restoration difficulty ${k(qn.map(e=>`${e.difficulty} ${e.name.toLowerCase()}`))}; failure damages it like relic pieces.</li>
+      <li>Effect drawn on restoring, with rarity, and written on it: rare ${N(yi(1))} an ordinary one's, supreme ${N(yi(2))}, fantastic ${N(yi(3))}.</li>
+      <li>Another ${b(_r)}: a whole <b>Bauble of Regret</b> (undoes a class, patron or path; see <b>Trades</b> and <b>Faith</b>).</li>
     </ul>
     <table>
-      ${An.map(e=>`<tr><td><b>${e.name}</b></td><td>${e.slots} sockets. ${e.id===`minor`?`1 to 5% less time per action, or 1 to 5% more skill gained, in one of the ${nt.length} skills an action is done with.`:e.id===`major`?`1 to 5% chance of ${N(2)} yield per action in one of ${cr.length} skills: every crafting-window skill, and ${k(cr.filter(e=>!Ol.some(t=>t.skill===e)).map(e=>x.get(e)?.name.toLowerCase()??e))}.`:`One of ${Jn.length}, each to every yield of its action: ${Jn.map(e=>`<b>${e.id}</b> +1 ${e.said}`).join(`; `)}.`}</td></tr>`).join(`
+      ${qn.map(e=>`<tr><td><b>${e.name}</b></td><td>${e.slots} sockets. ${e.id===`minor`?`1 to 5% less time per action, or 1 to 5% more skill gained, in one of the ${cn.length} skills an action is done with.`:e.id===`major`?`1 to 5% chance of ${N(2)} yield per action in one of ${kt.length} skills: every crafting-window skill, and ${k(kt.filter(e=>!ni.some(t=>t.skill===e)).map(e=>x.get(e)?.name.toLowerCase()??e))}.`:`One of ${ce.length}, each to every yield of its action: ${ce.map(e=>`<b>${e.id}</b> +1 ${e.said}`).join(`; `)}.`}</td></tr>`).join(`
       `)}
     </table>
     <ul>
-      <li>Set at an altar of your settlement: <b>Baubles</b> on its menu. ${An.reduce((e,t)=>e+t.slots,0)} sockets, belonging to the settlement (they stay filled if the altar moves).</li>
-      <li>Into an empty socket: the founder or a rank with <b>${_.set_bauble.label}</b>. Replacing also needs <b>${_.replace_bauble.label}</b>; the old one is destroyed. Nothing comes out.</li>
-      <li>Works for the founder and every rank with <b>${_.served.label}</b>, on every action done standing on its land.</li>
-      <li>Starting ranks: ${k(Rc.filter(e=>e.powers.includes(`set_bauble`)).map(e=>e.name))} set;
-      ${k(Rc.filter(e=>e.powers.includes(`replace_bauble`)).map(e=>e.name))} replace; ${k(Rc.filter(e=>e.powers.includes(`served`)).map(e=>e.name))} served.</li>
-      <li>Same kind, same skill: adds up, max ${b(Qo.time.cap/100)} less time, ${N(1+Qo.learn.cap/100)} skill gain, ${b(Qo.double.cap/100)} chance of
+      <li>Set at an altar of your settlement: <b>Baubles</b> on its menu. ${qn.reduce((e,t)=>e+t.slots,0)} sockets, belonging to the settlement (they stay filled if the altar moves).</li>
+      <li>Into an empty socket: the founder or a rank with <b>${g.set_bauble.label}</b>. Replacing also needs <b>${g.replace_bauble.label}</b>; the old one is destroyed. Nothing comes out.</li>
+      <li>Works for the founder and every rank with <b>${g.served.label}</b>, on every action done standing on its land.</li>
+      <li>Starting ranks: ${k(Za.filter(e=>e.powers.includes(`set_bauble`)).map(e=>e.name))} set;
+      ${k(Za.filter(e=>e.powers.includes(`replace_bauble`)).map(e=>e.name))} replace; ${k(Za.filter(e=>e.powers.includes(`served`)).map(e=>e.name))} served.</li>
+      <li>Same kind, same skill: adds up, max ${b(Go.time.cap/100)} less time, ${N(1+Go.learn.cap/100)} skill gain, ${b(Go.double.cap/100)} chance of
       ${N(2)} yield (all or nothing per action). Settlement window shows the totals.</li>
     </ul>
     <h3>Wildermon</h3>
@@ -2485,32 +2485,32 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <tr><td><b>${d.crawler.name}</b></td><td>On sand; eats vegetables. Collects <b>sand</b> off the bed to the crate (ground height unchanged). Defensive: always hits back;
       tamed ones still sometimes attack whoever stands beside them (a helm stops the worst). Evolves: ${Q(`crawler`)}.</td></tr>
       <tr><td><b>${d.quarra.name}</b></td><td>On bare rock; eats clay. Cuts rock, slate, marble and sandstone shards. Evolves: ${Q(`quarra`)}.</td></tr>
-      <tr><td><b>${d.embra.name}</b></td><td>Marsh peat and tar; eats cooked food only. Keeps every campfire, oven, brazier, smelter and kiln on the settlement fuelled and lit from the stores, whole pieces that fit only. ${Or} ${Dl}
+      <tr><td><b>${d.embra.name}</b></td><td>Marsh peat and tar; eats cooked food only. Keeps every campfire, oven, brazier, smelter and kiln on the settlement fuelled and lit from the stores, whole pieces that fit only. ${be} ${ti}
       Evolves: ${Q(`embra`)}.</td></tr>
       <tr><td><b>${d.magga.name}</b></td><td>Collects everything dropped on the settlement into the crate. With nothing dropped in range:
       <b>named containers</b> first, then the bins; on its settlement only, not off a work post.<br>
-      Named container: a crate, storage piece or ${v(`trash_crate`).name.toLowerCase()} on the settlement named for an item (Give it a name: the item's name or id, or either plural; any case; spaces round it ignored; max 28 characters).
-      ${v(`trash_crate`).name} so named: contents destroyed as in any ${v(`trash_crate`).name.toLowerCase()} (${Nu}).
-      Moves: that item from the other containers, nearest first: crates, storage pieces, marked settlement stores, and ${[`cart`,`large_cart`,`wagon`].map(e=>v(e).name.toLowerCase()).join(`, `)} parked (not hitched or driven);
+      Named container: a crate, storage piece or ${_(`trash_crate`).name.toLowerCase()} on the settlement named for an item (Give it a name: the item's name or id, or either plural; any case; spaces round it ignored; max 28 characters).
+      ${_(`trash_crate`).name} so named: contents destroyed as in any ${_(`trash_crate`).name.toLowerCase()} (${Nu}).
+      Moves: that item from the other containers, nearest first: crates, storage pieces, marked settlement stores, and ${[`cart`,`large_cart`,`wagon`].map(e=>_(e).name.toLowerCase()).join(`, `)} parked (not hitched or driven);
       to the nearest named for it with room; a stack a load, split to the room;
-      that one full: the next named for it. Never out of a named container, a padlocked one, a vehicle named for an item, an unnamed ${v(`trash_crate`).name.toLowerCase()}, or a locked item; nothing else into a named container.
-      Stacks a trip: ${or.join(`, `)} by stage; ${p(`magga`).toLowerCase()} (${or[2]} to ${or[2]+u.magga.n}). Pace: its speed and work time.<br>
+      that one full: the next named for it. Never out of a named container, a padlocked one, a vehicle named for an item, an unnamed ${_(`trash_crate`).name.toLowerCase()}, or a locked item; nothing else into a named container.
+      Stacks a trip: ${Dt.join(`, `)} by stage; ${u(`magga`).toLowerCase()} (${Dt[2]} to ${Dt[2]+m.magga.n}). Pace: its speed and work time.<br>
       Bins: a stack a load from a settlement crate, chest or other store into the raw or craft material bin that takes it, up to the bin's room; not from bins, named containers, padlocked or marked stores or locked items.<br>
       Card when idle: ${[`noname`,`nomove`,`namedfull`].map(e=>`&ldquo;${M({why:e,n:d.magga.workRange},`fetch`)}&rdquo;`).join(` `)}
       &ldquo;${M({why:`namedrefuses`,n:d.magga.workRange,what:[`hatchet`,`craft_bin`]},`fetch`)}&rdquo;
       Off a work post: &ldquo;${M({why:`range`,n:d.magga.workRange,post:!0},`fetch`)}&rdquo; Wild ones steal items left near their trees. Evolves: ${Q(`magga`)}.</td></tr>
       <tr><td><b>${d.woola.name}</b></td><td>No task. <b>Shear</b> with a knife for <b>wool</b> once grown; regrows in ${F(1/(d.woola.fleece??1))}.
       Evolves: ${Q(`woola`)}.</td></tr>
-      <tr><td><b>${d.ulva.name}</b></td><td>Fights back when struck. Taming ${d.ulva.tameLevel}. Settlement task: ${Oo.spin} at your spindles (<b>The settlement's hands</b>). Evolves: ${Q(`ulva`)}.</td></tr>
+      <tr><td><b>${d.ulva.name}</b></td><td>Fights back when struck. Taming ${d.ulva.tameLevel}. Settlement task: ${Bs.spin} at your spindles (<b>The settlement's hands</b>). Evolves: ${Q(`ulva`)}.</td></tr>
       <tr><td><b>${d.roxxen.name}</b></td><td>Draught ox: +${b(d.roxxen.pull)} team pace (speed multiplier) in the traces. No settlement task. Level = <b>driving</b>, learned
-      ${ys.pull}; counts in the traces where another wildermon's climbing does (speed and steepest step). Largest carcass. Evolves: ${Q(`roxxen`)}.</td></tr>
+      ${fo.pull}; counts in the traces where another wildermon's climbing does (speed and steepest step). Largest carcass. Evolves: ${Q(`roxxen`)}.</td></tr>
       <tr><td><b>${d.orse.name}</b></td><td>Mount; learns <b>climbing</b> in the traces or ridden. Fit a <b>saddle</b> and <b>bridle</b> from its menu, then <b>mount</b>.
       Green: ${N(sy/fm)} your pace on the same ground; climbing maxed: ${N(cy/sy)} a green one, up slopes you must walk round.
       Tailor Saddler tack: +${b((qy(`Saddler`)[`speed:saddle`]??1)-1)} mount speed, past the usual 5 tiles a second; their yokes do the same for carts
       and wagons. Evolves: ${Q(`orse`)}.</td></tr>
       <tr><td><b>${d.rowl.name}</b></td><td>Hunts on sight; taming ${d.rowl.tameLevel}; unruly when tamed. On a settlement: patrols round the totem, kills anything wild inside,
-      carcasses to storage. <b>Fighting</b> sets damage (${N(aa(J))} at mastery) and patrol radius (${d.rowl.workRange} to
-      ${d.rowl.workRange+wt(J)*(d.rowl.rangePerStep??10)} tiles).</td></tr>
+      carcasses to storage. <b>Fighting</b> sets damage (${N(Cr(J))} at mastery) and patrol radius (${d.rowl.workRange} to
+      ${d.rowl.workRange+vi(J)*(d.rowl.rangePerStep??10)} tiles).</td></tr>
       <tr><td><b>${d.noot.name}</b></td><td>Beside clay pits; eats root vegetables. Collects <b>clay</b> off the bed to the crate (ground height unchanged). Evolves: ${Q(`noot`)}.</td></tr>
     </table>
     <h4>Taming</h4>
@@ -2519,24 +2519,24 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       a failure has no lasting effect.</li>
       <li><b>${eg}</b>: a player's first tame of a wildermon (offering, or taking one out of a trap): roll cannot fail. Once per player; monsters never.
       Still asked: taming needed, offering, reach, room. Shown on the card, Tame and the trap's take-out entry until then.</li>
-      <li><b>Keep at it</b>: after a refused offering, <b>+${b(ot)} chance</b> per attempt in a row, capped only by the overall cap. Lapses after ${F(ui)};
+      <li><b>Keep at it</b>: after a refused offering, <b>+${b(ec)} chance</b> per attempt in a row, capped only by the overall cap. Lapses after ${F(Jt)};
       <b>hitting it ends the run</b>. Examine shows progress.</li>
       <li><b>Taming gained</b> per attempt (offering, taking a catch out of a trap, Call of the Wild): <b>+${b(1/20)} per point of taming needed</b>.
-      ${[`rabba`,`snout`].map(e=>`${d[e].name} ${N(Us({species:e,skills:{}}))}`).join(`, `)}.</li>
-      <li><b>Evolved in the wild</b>: ${(()=>{let[e,t]=dc(1),[n,r]=dc(2),i=d.sedra,a=i.stages[0].name;return`1 in ${on[0]} wild ones of an evolving kind are at their second evolution stage (level ${e} to ${t-1}), 1 in ${on[1]} at their third
-      (level ${n} to ${r-1}), with that evolution stage's name, look, health, blow, pace and task. Per evolution stage past the first: <b>+${nc} taming</b> needed and
-      <b>${b(ct)} of the kind's</b> base chance. ${a}: taming ${hs({species:i.id,skills:{[Zo(i)]:e}}).level}, base
-      ${b(hs({species:i.id,skills:{[Zo(i)]:e}}).chance)} (${i.name}: ${i.tameLevel}, ${b(i.tameChance)}). Its card shows the requirement.`})()}</li>
+      ${[`rabba`,`snout`].map(e=>`${d[e].name} ${N(yo({species:e,skills:{}}))}`).join(`, `)}.</li>
+      <li><b>Evolved in the wild</b>: ${(()=>{let[e,t]=ca(1),[n,r]=ca(2),i=d.sedra,a=i.stages[0].name;return`1 in ${Vt[0]} wild ones of an evolving kind are at their second evolution stage (level ${e} to ${t-1}), 1 in ${Vt[1]} at their third
+      (level ${n} to ${r-1}), with that evolution stage's name, look, health, blow, pace and task. Per evolution stage past the first: <b>+${zi} taming</b> needed and
+      <b>${b(nc)} of the kind's</b> base chance. ${a}: taming ${so({species:i.id,skills:{[Wo(i)]:e}}).level}, base
+      ${b(so({species:i.id,skills:{[Wo(i)]:e}}).chance)} (${i.name}: ${i.tameLevel}, ${b(i.tameChance)}). Its card shows the requirement.`})()}</li>
     </ul>
     <h4>Age and stats</h4>
     <ul>
-      <li><b>Young</b>: ${b(er.young.scale)} size, ${b(er.young.speed)} pace, no fleece or milk, cannot be harnessed or ridden; ${N(er.young.tame)} as easy to tame.</li>
-      <li><b>Grown</b> after ${F(ki)} (all other figures assume grown). <b>Old</b> after ${F(yl)}: ${b(er.old.speed)} pace, ${b(er.old.pull)} pull,
-      ${b(er.old.growth)} fleece regrowth; heavier; carcass +${b(er.old.yield-1)}. <b>Dies of old age</b> ${F(da)} after turning old.</li>
+      <li><b>Young</b>: ${b(xt.young.scale)} size, ${b(xt.young.speed)} pace, no fleece or milk, cannot be harnessed or ridden; ${N(xt.young.tame)} as easy to tame.</li>
+      <li><b>Grown</b> after ${F(Ji)} (all other figures assume grown). <b>Old</b> after ${F(ul)}: ${b(xt.old.speed)} pace, ${b(xt.old.pull)} pull,
+      ${b(xt.old.growth)} fleece regrowth; heavier; carcass +${b(xt.old.yield-1)}. <b>Dies of old age</b> ${F(kr)} after turning old.</li>
       <li>The Wildermon window shows its age and a yearling's time to grow. Wildermon present when the island was raised count as grown.
-      ${A(T(S(Oe.use_ancient_comb).name.toLowerCase()))} <b>${S(Oe.use_ancient_comb).name.toLowerCase()}</b> takes one age off (see <b>Digging up the past</b>).</li>
-      <li><b>Base stats</b> (card): its ${pn.length} base stats as the rules read them: ${k(pn.map(e=>`<b>${e.name}</b>, ${e.says}`))}; each a multiplier on its kind's.
-      Beside each: points from ${T(S(Oe.use_ancient_pot).name.toLowerCase())} ${S(Oe.use_ancient_pot).name.toLowerCase()}, +${b(fl)} each, max 10.</li>
+      ${A(T(S(Rr.use_ancient_comb).name.toLowerCase()))} <b>${S(Rr.use_ancient_comb).name.toLowerCase()}</b> takes one age off (see <b>Digging up the past</b>).</li>
+      <li><b>Base stats</b> (card): its ${wl.length} base stats as the rules read them: ${k(wl.map(e=>`<b>${e.name}</b>, ${e.says}`))}; each a multiplier on its kind's.
+      Beside each: points from ${T(S(Rr.use_ancient_pot).name.toLowerCase())} ${S(Rr.use_ancient_pot).name.toLowerCase()}, +${b(ke)} each, max 10.</li>
       <li><b>Cull</b> (its menu, anywhere): one action; leaves a normal carcass; confirmation, stronger for valuable blood. <b>Release</b>: back to the wild, blood intact.
       Neither while harnessed or ridden.</li>
     </ul>
@@ -2545,79 +2545,79 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>${d.bogga.name}</b>: marshes; collects <b>peat and tar</b>.</li>
       <li><b>${d.sedra.name}</b>: cuts <b>reeds</b>, 3 a cut at 100 foraging. Evolves: ${Q(`sedra`)}.</li>
       <li><b>${d.holla.name}</b>: carries <b>water</b> from the shore or a well into your barrels. Evolves: ${Q(`holla`)}.</li>
-      <li><b>${d.dowse.name}</b>: only over metal; on a settlement <b>${Oo.nail}</b> at your anvils (<b>The settlement's hands</b>). Evolves: ${Q(`dowse`)}.</li>
+      <li><b>${d.dowse.name}</b>: only over metal; on a settlement <b>${Bs.nail}</b> at your anvils (<b>The settlement's hands</b>). Evolves: ${Q(`dowse`)}.</li>
       <li><b>${d.sappa.name}</b>: <b>plants sprouts</b> where trees were felled.</li>
       <li><b>${d.snedda.name}</b>: <b>prunes</b> trees whose next growth stage is dead, 1 log of its kind a tree to your settlement stores; nothing else. Level: forestry. Evolves: ${Q(`snedda`)}.</li>
       <li><b>${d.cobbe.name}</b>: <b>hod</b>: carries what a planned wall (any storey), a change planned on a wall (<b>Change wall</b>), floor, roof, staircase, ladder, column, open bridge or aqueduct span or foundation
       still needs from your settlement stores, crates and furniture, and fits it, one piece a trip: a wall or column standing on its storey, beside it; a floor, roof, staircase
-      or ladder from the storey under it. Build gates (material; wall, floor, roof or staircase type; bridge): its level (${m(Zo(d.cobbe))}) against the gate's level, whatever the gate's skill.
+      or ladder from the storey under it. Build gates (material; wall, floor, roof or staircase type; bridge): its level (${h(Wo(d.cobbe))}) against the gate's level, whatever the gate's skill.
       Evolves: ${Q(`cobbe`)}.</li>
       <li><b>${d.tinka.name}</b>: <b>mends</b> damaged gear in your settlement stores, most damaged first. Evolves: ${Q(`tinka`)}.</li>
       <li><b>${d.middun.name}</b>: turns rotting things on the ground into <b>compost</b>. Evolves: ${Q(`middun`)}.</li>
       <li><b>${d.snout.name}</b>: finds <b>buried relics</b> and marks where to dig. Taming ${d.snout.tameLevel}.</li>
       <li><b>${d.bura.name}</b>: no task. Panniers: <b>${d.bura.pannier.join(` / `)} items</b> by stage, × its hauling blood. Open from its menu, or drag from the pack onto it (keeper, and ranks with
-      ${_.stores.label} where it stands on its keeper's settlement); a store within 3 tiles for crafting and building. Crate, release, cull: panniers empty only.
-      Evolves: ${Q(`bura`)}; ${p(`bura`).toLowerCase()}.</li>
+      ${g.stores.label} where it stands on its keeper's settlement); a store within 3 tiles for crafting and building. Crate, release, cull: panniers empty only.
+      Evolves: ${Q(`bura`)}; ${u(`bura`).toLowerCase()}.</li>
       <li><b>${d.wadd.name}</b>: mount; swims deep water with a rider. Evolves: ${Q(`wadd`)}.</li>
       <li><b>${d.springlet.name}</b>: saddle mount; swims deep water with a rider. Ridden on land: ${+d.springlet.speed.toFixed(2)} tiles a second
       (${N(d.springlet.speed/fm)} your walking pace), flat. Ridden in water (any water over the tile's bed): ${T(d.orse.name)} ${d.orse.name}'s pace,
-      ${+((d.springlet.swimSpeed??0)*Yi(0)).toFixed(2)} tiles a second green. Wild: only in deep water. Eats ${d.springlet.baitHint}. Level: <b>climbing</b>, ridden.
+      ${+((d.springlet.swimSpeed??0)*bl(0)).toFixed(2)} tiles a second green. Wild: only in deep water. Eats ${d.springlet.baitHint}. Level: <b>climbing</b>, ridden.
       Evolves: ${Q(`springlet`)}.</li>
       <li>Mounted, indoors: through an <b>arch</b>, <b>double door</b> or <b>gate</b>; no plain door, hidden door or iron-bound gate. Up a finished <b>wide staircase</b>
       from its foot, onto finished floors of that storey; no ${Ad}, ladder or roof; never over a staircase's rails. Mount and dismount on the ground floor only.
       A bridge's deck: end to end, on the ground and up a storey; not a rope bridge.</li>
       <li><b>${d.warda.name}</b>: sees ${d.warda.sight} tiles for you wherever it stands. Evolves: ${Q(`warda`)}.</li>
-      <li><b>${d.quill.name}</b>: <b>pluck</b> with a carving knife for <b>feathers</b>: up to 6 when full. Evolves: ${Q(`quill`)}; ${p(`quill`).toLowerCase()}.</li>
-      <li><b>${d.cudda.name}</b>: <b>milked</b> into an empty bucket; a bucket of milk makes ${H(`make_cheese`)} <b>cheeses</b>. Evolves: ${Q(`cudda`)}; ${p(`cudda`).toLowerCase()}.</li>
-      <li><b>${d.vesp.name}</b>. Build a <b>hive</b> (${B(`make_hive`,!0)}) on your settlement. Task <b>${Oo.hive}</b>: the nearest hive with room within its reach of the totem;
+      <li><b>${d.quill.name}</b>: <b>pluck</b> with a carving knife for <b>feathers</b>: up to 6 when full. Evolves: ${Q(`quill`)}; ${u(`quill`).toLowerCase()}.</li>
+      <li><b>${d.cudda.name}</b>: <b>milked</b> into an empty bucket; a bucket of milk makes ${H(`make_cheese`)} <b>cheeses</b>. Evolves: ${Q(`cudda`)}; ${u(`cudda`).toLowerCase()}.</li>
+      <li><b>${d.vesp.name}</b>. Build a <b>hive</b> (${B(`make_hive`,!0)}) on your settlement. Task <b>${Bs.hive}</b>: the nearest hive with room within its reach of the totem;
       per go, out to one wildflower tile or planted piece within 3 tiles of the hive, in turn, and back. <b>Honey</b> into the hive: a skep's rate there, a honey per 50 hours worked
-      per clump within 3 tiles, per ${d.vesp.name}; a <b>beeswax</b> per 4 honey; none in ${eo}. Quality (QL): as a gathered load, its ${z(pc.hive).toLowerCase()}.
-      Idle: no hive in reach, hives full, no wildflowers within 3 tiles of its hive, ${eo}. Following you: fills no hive. Evolves: ${Q(`vesp`)}. ${A(B(`make_candle`))}: ${H(`make_candle`)} <b>candles</b>.</li>
+      per clump within 3 tiles, per ${d.vesp.name}; a <b>beeswax</b> per 4 honey; none in ${bs}. Quality (QL): as a gathered load, its ${z(ua.hive).toLowerCase()}.
+      Idle: no hive in reach, hives full, no wildflowers within 3 tiles of its hive, ${bs}. Following you: fills no hive. Evolves: ${Q(`vesp`)}. ${A(B(`make_candle`))}: ${H(`make_candle`)} <b>candles</b>.</li>
     </ul>
     <h4>The settlement's hands</h4>
     <ul>
-      <li>${Gb.length} chore workers, set to a settlement as usual, working within their reach of the totem. ${Gb.filter(e=>ai.has(d[e].gathers)).length} work at the settlement stores
+      <li>${Gb.length} chore workers, set to a settlement as usual, working within their reach of the totem. ${Gb.filter(e=>qr.has(d[e].gathers)).length} work at the settlement stores
       or at one of your stations: output goes into that store, else any settlement store that takes it, else onto the ground there.
-      No tools: no ${C(Pe())} needed in the stores, none worn. Stations still needed: spindle, paper press, butter churn, anvil, lit campfire or oven, smelter (lit, for glass and alloys), kiln, barrel, trellis.
+      No tools: no ${C(Zo())} needed in the stores, none worn. Stations still needed: spindle, paper press, butter churn, anvil, lit campfire or oven, smelter (lit, for glass and alloys), kiln, barrel, trellis.
       No perk needed: salves (${d.leecha.name}).
-      Alloy QL (${d.scorcha.name}): the lumps' QL &times; (${Ze[0]} + smelting &divide; ${Ze[1]}), as your own hands.
+      Alloy QL (${d.scorcha.name}): the lumps' QL &times; (${nn[0]} + smelting &divide; ${nn[1]}), as your own hands.
       Glazing and butchering: by hand only.</li>
-      ${Gb.map(e=>{let t=d[e];return`<li><b>${t.name}</b> (taming ${t.tameLevel}): ${Os[t.gathers]}${Xb[e]?`; ${Xb[e]}`:``}.</li>`}).join(``)}
+      ${Gb.map(e=>{let t=d[e];return`<li><b>${t.name}</b> (taming ${t.tameLevel}): ${Ao[t.gathers]}${Xb[e]?`; ${Xb[e]}`:``}.</li>`}).join(``)}
     </ul>
     <h4>Wildermon that fight</h4>
     <ul>
       <li>${qb.length} fight in their own way whenever one of yours lands a blow on another creature (at your heel or guarding a settlement); wild ones fight normally.</li>
-      ${qb.map(e=>{let t=d[e];return`<li><b>${t.name}</b> (taming ${t.tameLevel}): ${be[t.style]}.</li>`}).join(``)}
-      <li><b>${d.sparra.name} on a settlement</b> (takes a worker place): ${ee().replace(/^Settlement task: /,``)}
+      ${qb.map(e=>{let t=d[e];return`<li><b>${t.name}</b> (taming ${t.tameLevel}): ${ht[t.style]}.</li>`}).join(``)}
+      <li><b>${d.sparra.name} on a settlement</b> (takes a worker place): ${wc().replace(/^Settlement task: /,``)}
       Guard: any worker set to guarding. Card: &ldquo;Sparring with&rdquo; its partner; idle: &ldquo;${M({why:`nospar`,n:0},null)}&rdquo;,
-      &ldquo;${M({why:`yielded`,n:Math.ceil(d.sparra.health*zo+le)},null)}&rdquo; (a new ${d.sparra.name}).</li>
+      &ldquo;${M({why:`yielded`,n:Math.ceil(d.sparra.health*kn+_n)},null)}&rdquo; (a new ${d.sparra.name}).</li>
     </ul>
     <h4>Wildermon with an ability</h4>
     <ul>
       <li>${Jb.length} use an ability instead of a blow, the first time it is useful, then not until its cooldown ends; each is a fighting class's spell at that spell's numbers, except the
-      ${k(Jb.filter(e=>!Zr.has(d[e].ability)).map(e=>`${d[e].name}'s`))}. Used wherever one of yours fights; wild ones fight normally.</li>
-      ${Jb.map(e=>{let t=d[e];return`<li><b>${t.name}</b> (taming ${t.tameLevel}), ${Si(t.ability)}: ${zi(t.ability)}.</li>`}).join(``)}
-      ${Yb.map(e=>{let t=d[e],[n,r]=t.stages;return`<li>${t.name}: wild only ${t.nocturnal?`after dark, `:``}from ${qt(t.season)} (UTC calendar), every year; on other days no wild ones; tamed, kept or bred ones stay all year.
-      Level = body strength. Evolves into ${T(n.name)} ${n.name} at ${Ii[0]} (${bc(1,!1)}) and ${T(r.name)} ${r.name} at ${Ii[1]}
-      (${bc(2,!1)}), against ${T(t.name)} ${t.name}.</li>`}).join(``)}
+      ${k(Jb.filter(e=>!st.has(d[e].ability)).map(e=>`${d[e].name}'s`))}. Used wherever one of yours fights; wild ones fight normally.</li>
+      ${Jb.map(e=>{let t=d[e];return`<li><b>${t.name}</b> (taming ${t.tameLevel}), ${ir(t.ability)}: ${ee(t.ability)}.</li>`}).join(``)}
+      ${Yb.map(e=>{let t=d[e],[n,i]=t.stages;return`<li>${t.name}: wild only ${t.nocturnal?`after dark, `:``}from ${ki(t.season)} (UTC calendar), every year; on other days no wild ones; tamed, kept or bred ones stay all year.
+      Level = body strength. Evolves into ${T(n.name)} ${n.name} at ${r[0]} (${as(1,!1)}) and ${T(i.name)} ${i.name} at ${r[1]}
+      (${as(2,!1)}), against ${T(t.name)} ${t.name}.</li>`}).join(``)}
     </ul>
     <h4>Settlement menu and upgrades</h4>
     <ul>
       <li>Right-click any tile of your settlement: <b>settlement menu</b>: its wildermon, their <b>orders</b>, <b>upgrade</b>, rename, disband.</li>
       <li>Orders (settlement menu, or Settlement window, <b>Workers</b> tab): every settlement worker on it, the founder's and the citizens', and every one assigned after.
-      ${Bn.map(e=>`<b>${yn[e]}</b>: ${Cg[e]}`).join(` `)} Guards and hunters fight at their trade whatever the orders.</li>
+      ${ne.map(e=>`<b>${Al[e]}</b>: ${Cg[e]}`).join(` `)} Guards and hunters fight at their trade whatever the orders.</li>
       <li>Settlement window, <b>Workers</b> tab: each worker's upkeep (fed, time to unfed); <b>Meals in store</b>: items any of your workers eats in the settlement's stores,
       and days of them at one a worker a day; <b>Stock</b>: every store on it summed by item, the 12 most; each task's workers against 3 for a specialty, with your
-      wildermon that would add to it (<b>Assign</b>), guards and orders. A worker of yours with nothing to do: <b>${sr.trim()}</b> after its name over its head.</li>
+      wildermon that would add to it (<b>Assign</b>), guards and orders. A worker of yours with nothing to do: <b>${Ot.trim()}</b> after its name over its head.</li>
       <li>Settlement window, <b>Visitors</b> tab: everybody not a citizen who came onto it, by the hour: first and last hour and hours seen, kept 7 days.
-      Founder and ranks with <b>${_.visitors.label}</b>.</li>
-      <li>Each upgrade: border +2 tiles; +${bs(2)-bs(1)} working wildermon. Requirements: ${ly}. In order; each level asks only
+      Founder and ranks with <b>${g.visitors.label}</b>.</li>
+      <li>Each upgrade: border +2 tiles; +${po(2)-po(1)} working wildermon. Requirements: ${ly}. In order; each level asks only
       the new thing. The menu ticks what you have. Max level 5.</li>
       <li>The totem grows a carved block per level, each with one lit rune: lit runes = level.</li>
     </ul>
     <h4>Settlement workers</h4>
     <ul>
-      <li><b>Food</b>: under ${P(io)} fed, a worker eats from any crate on the settlement holding its food, then returns to work.</li>
+      <li><b>Food</b>: under ${P(ws)} fed, a worker eats from any crate on the settlement holding its food, then returns to work.</li>
       <li><b>Its settlement</b>: the one you founded, else the oldest you are a citizen of. Beds, stores, ground items, stations, hearths and planned work: on it only.
       Trees, ore, ground, crops, hives, planting and post storage: on it or on no settlement. Never on another settlement, one you are a citizen of included.</li>
       <li><b>Range</b>: starts at ${uy[0]} to ${uy[uy.length-1]} tiles from the totem by sort; +10 tiles per 10 levels of its task skill
@@ -2650,13 +2650,13 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>Level</b> and <b>evolution stage</b>: its level skill only: its task's, its own (no task), or climbing for a draught kind or mount with neither. Other skills
       (climbing in the traces, fighting): no level, no evolution. A kind with no level skill: its highest skill.</li>
       <li>Settlement workers learn at half a player's pace and work at half a player's speed; higher skill: better finds, faster work.</li>
-      <li>Kinds with no work learn their skill otherwise: ${k(Object.values(d).filter(e=>e.learns).map(e=>`${e.name} its ${(x.get(e.learns.skill)?.name??e.learns.skill).toLowerCase()}, ${ys[e.learns.by]}`))}.</li>
-      <li><b>Learning pace by task</b>: each gain at its level skill × its task's multiplier, set so every task reaches level ${Ii[0]} and then ${Ii[1]} in about the middle task's time:
-      ${qn()}. Hunting and anything else: the skill curve's own gain.</li>
+      <li>Kinds with no work learn their skill otherwise: ${k(Object.values(d).filter(e=>e.learns).map(e=>`${e.name} its ${(x.get(e.learns.skill)?.name??e.learns.skill).toLowerCase()}, ${fo[e.learns.by]}`))}.</li>
+      <li><b>Learning pace by task</b>: each gain at its level skill × its task's multiplier, set so every task reaches level ${r[0]} and then ${r[1]} in about the middle task's time:
+      ${se()}. Hunting and anything else: the skill curve's own gain.</li>
     </ul>
     <h4>Loads per evolution stage</h4>
     <ul>
-      <li>Things at once: first evolution stage ${or[0]}, second ${or[1]}, third ${or[2]}.</li>
+      <li>Things at once: first evolution stage ${Dt[0]}, second ${Dt[1]}, third ${Dt[2]}.</li>
       <li>Fetching tasks carry that many loads a trip (moving to the next tile while they have room; home when nothing is left).</li>
       <li>Water carrier: fills that many buckets, pours as many as the barrel takes, at once. Hod carrier: that many pieces, as many as the work needs, fitted at once.
       Stoker: that many fuel pieces, as many as the hearth takes. Planter, lantern keeper, planter keeper, bucket filler: that many sprouts, candles, seeds, buckets a trip.</li>
@@ -2667,18 +2667,18 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Stage 3 skills</h4>
     <ul>
-      <li>From evolution stage 3 (level ${Ii[1]}), one skill per line, on top of its stage:</li>
-      ${Object.keys(u).filter(e=>d[e]?.stages).map(e=>`<li>${d[e].stages[1].name} (${d[e].name}): ${Al(e)}.</li>`).join(``)}
+      <li>From evolution stage 3 (level ${r[1]}), one skill per line, on top of its stage:</li>
+      ${Object.keys(m).filter(e=>d[e]?.stages).map(e=>`<li>${d[e].stages[1].name} (${d[e].name}): ${ii(e)}.</li>`).join(``)}
     </ul>
     <h4>Rest and wildermon beds</h4>
     <ul>
       <li>30 cycles at its task (one cycle = one gain) before it tires; extra loads cost nothing more.</li>
-      <li>Tired, once its arms are empty (or between errand steps): rests ${F(ut(!1))}, then full stamina. A rest is not a cycle in its ledger.</li>
-      <li><b>Wildermon bed</b> of its size, free on its settlement: it walks to the nearest and sleeps ${P(Sr)} as long (${F(ut(!0))}).
+      <li>Tired, once its arms are empty (or between errand steps): rests ${F(ic(!1))}, then full stamina. A rest is not a cycle in its ledger.</li>
+      <li><b>Wildermon bed</b> of its size, free on its settlement: it walks to the nearest and sleeps ${P(me)} as long (${F(ic(!0))}).
       Settlement workers within 8 tiles past their range only; on a post, working around you or further off: rests where it stands.</li>
-      <li>Sizes: small for first evolution stage (under level ${Ii[0]}), medium for second (to ${Ii[1]-1}), large for third. Non-evolving kinds: small under ${hi[0]} health,
-      medium under ${hi[1]}, large at ${hi[1]} and over. Its own size only; one per bed.</li>
-      <li>Card: stamina, and rest left while resting (&ldquo;${M({why:`bed`,n:ut(!0),bed:`den_small`},`forage`)}&rdquo;).</li>
+      <li>Sizes: small for first evolution stage (under level ${r[0]}), medium for second (to ${r[1]-1}), large for third. Non-evolving kinds: small under ${Zn[0]} health,
+      medium under ${Zn[1]}, large at ${Zn[1]} and over. Its own size only; one per bed.</li>
+      <li>Card: stamina, and rest left while resting (&ldquo;${M({why:`bed`,n:ic(!0),bed:`den_small`},`forage`)}&rdquo;).</li>
     </ul>
     <h4>Wildermon gear</h4>
     <ul>
@@ -2695,14 +2695,14 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Upkeep and specialties</h4>
     <ul>
-      <li>Eats from your settlement stores when hungry. ${F(Jr)} (an island day) at work without a meal (no food it eats there): ${b(xt)} task pace until it eats;
-      card: &ldquo;${Mr({species:`sedra`,unfed:Jr})}&rdquo;.</li>
-      <li><b>Specialty</b>: 3 or more settlement workers of one task on a settlement: each ${b(On)} faster (work time ÷ ${1+On}), on top of evolution stage and blood.
+      <li>Eats from your settlement stores when hungry. ${F(it)} (an island day) at work without a meal (no food it eats there): ${b(hi)} task pace until it eats;
+      card: &ldquo;${nl({species:`sedra`,unfed:it})}&rdquo;.</li>
+      <li><b>Specialty</b>: 3 or more settlement workers of one task on a settlement: each ${b(Gn)} faster (work time ÷ ${1+Gn}), on top of evolution stage and blood.
       Not keeping watch or hunting. Listed per task in the settlement window and on each card.</li>
     </ul>
     <h4>Wildermon crates</h4>
     <ul>
-      <li>Holds <b>one</b> wildermon. Fine carpentry, mallet, ${e}; <b>${S(Po).weight} kg</b>; no rot.</li>
+      <li>Holds <b>one</b> wildermon. Fine carpentry, mallet, ${t}; <b>${S(wn).weight} kg</b>; no rot.</li>
       <li>Your first tame follows you; <b>every later one goes into an empty crate in your pack</b> (none: cannot tame). Trap catches likewise.</li>
       <li>Put your follower or a settlement worker into an empty carried crate from its menu.</li>
       <li>Set down on any spot: shown inside with its name. Open (beside it, or from the pack): <b>let it out to follow you</b> (the current follower goes into the crate), or
@@ -2715,7 +2715,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <ul>
       <li>Each tile: a 4 by 4 grid of spots.</li>
       <li><b>Log crate</b>: ${B(`make_log_crate`)} (no nails). <b>Plank crate</b>: ${B(`make_plank_crate`)} (mallet). Right-click a spot to place; snaps to the grid.
-      Hold ${ja.log.capacity} and ${ja.plank.capacity}. Open, empty, pick up when empty. The settlement crate beside the totem is one.</li>
+      Hold ${Ws.log.capacity} and ${Ws.plank.capacity}. Open, empty, pick up when empty. The settlement crate beside the totem is one.</li>
       <li>Workers on the settlement: the nearest container <b>named for the load</b> with room first (name: the item's name or id, or either plural, e.g. <b>fragment</b> for every relic fragment); then the bin built for it; then the settlement crate; then the nearest store on the settlement that takes the load (crate, raw material bin, chest, larder, cart); never a <b>trash crate</b>.</li>
       <li><b>All full</b>: the worker holds its load near the totem and says so once; resumes when room appears.</li>
       <li>Seed for sowing and wood for stoking come from any store on the settlement.</li>
@@ -2727,67 +2727,67 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>Click a tile or press <b>T</b>: the Tile window shows <b>something to pick</b> or <b>something to gather</b>. Picked: gone; regrows after a while.</li>
       <li>Can hold finds: grass, steppe, tundra, moss, marsh, lawn. Never: sand, dirt, clay.</li>
       <li>Foraging and botanizing: <b>one more pass per 20 skill</b>: ${fy}. Each pass is checked separately. The menu shows your passes. The tile stays empty for the usual time.</li>
-      <li><b>Seasons</b>: foraging finds ${Eb(Ic)}; all year: ${Db(Ic)}. Botanizing finds ${Eb(i)};
-      all year: ${Db(i)}.</li>
+      <li><b>Seasons</b>: foraging finds ${Eb(hc)}; all year: ${Db(hc)}. Botanizing finds ${Eb(jc)};
+      all year: ${Db(jc)}.</li>
       <li>A pass draws only from what is in season, at the usual weights: finds are as frequent in winter as in summer. Settlement workers follow the same seasons.</li>
     </ul>
     <h3>Meditation, and the three paths</h3>
     <ul>
-      <li><b>Rug</b>: ${B(`make_rug`)}, needle. Stand on the spot, <b>Sit and think about nothing</b>. Once per ${F(vc)}. Trains meditation and soul strength.</li>
-      <li>Calm (meditation resource) gain by place: your own yard ${b(g.yard)}; high ground off your settlement ${N(g.high)}; where the ground runs out and the air is thin <b>${N(g.thin)}</b>.</li>
-      <li>Modifiers: feet in water +${b(g.water-1)}; a mote swirl within ${g.swirlReach} tiles +${b(g.swirl-1)}; a <b>Runestone</b> within
-      ${g.stoneReach} tiles (to its nearest tile) <b>${N(g.stone)}</b>; within ${g.staleReach} tiles of anywhere you sat since the last daily reset (${K(13)} UTC)
-      ${b(g.stale)}.</li>
-      <li>All multiply (Runestone + feet in water: ${N(g.stone*g.water)}). A blow landing on you ends the sitting with nothing.</li>
-      <li><b>Calm</b> per sitting: 10 Calm × the spot's multiplier, ${B_}. Cap follows the favour curve, off meditation: ${k(kc.filter((e,t)=>t%2==0).map(e=>`${Math.floor(lo(e))} at ${e}`))}.
+      <li><b>Rug</b>: ${B(`make_rug`)}, needle. Stand on the spot, <b>Sit and think about nothing</b>. Once per ${F(rs)}. Trains meditation and soul strength.</li>
+      <li>Calm (meditation resource) gain by place: your own yard ${b(v.yard)}; high ground off your settlement ${N(v.high)}; where the ground runs out and the air is thin <b>${N(v.thin)}</b>.</li>
+      <li>Modifiers: feet in water +${b(v.water-1)}; a mote swirl within ${v.swirlReach} tiles +${b(v.swirl-1)}; a <b>Runestone</b> within
+      ${v.stoneReach} tiles (to its nearest tile) <b>${N(v.stone)}</b>; within ${v.staleReach} tiles of anywhere you sat since the last daily reset (${K(13)} UTC)
+      ${b(v.stale)}.</li>
+      <li>All multiply (Runestone + feet in water: ${N(v.stone*v.water)}). A blow landing on you ends the sitting with nothing.</li>
+      <li><b>Calm</b> per sitting: 10 Calm × the spot's multiplier, ${B_}. Cap follows the favour curve, off meditation: ${k(cc.filter((e,t)=>t%2==0).map(e=>`${Math.floor(Jc(e))} at ${e}`))}.
       No regeneration; spent on techniques.</li>
-      <li>At ${oc} meditation: choose <b>one</b> of ${vr.length} paths at the rug; earlier choices stand.</li>
+      <li>At ${Ui} meditation: choose <b>one</b> of ${Ua.length} paths at the rug; earlier choices stand.</li>
       <li><b>Undo</b> on your path (Faith window, Path tab, with a <b>Bauble of Regret</b> in the pack): breaks the bauble, removes the path and its picks, techniques off the spell bar. Calm and meditation stay. Then any path at the rug again.</li>
-      <li>Tiered paths: 3 picks at each path tier (${k(kc.map(String))} meditation): a <b>technique</b> and 2 <b>disciplines</b>; take one, kept while you hold the path,
+      <li>Tiered paths: 3 picks at each path tier (${k(cc.map(String))} meditation): a <b>technique</b> and 2 <b>disciplines</b>; take one, kept while you hold the path,
       in the <b>Faith</b> window's Path tab. Technique: the spell bar's path slot; costs Calm; cooldown. Discipline: always on.</li>
     </ul>
     <table>
-      ${vr.filter(e=>e.moved).flatMap(e=>kc.map((t,n)=>`<tr><td><b>${e.name}</b> ${t}</td><td>${ae(e.id,n+1).map(e=>e.kind===`technique`?`<b>${e.name}</b> (${e.cost} Calm, cooldown ${F(e.rest)}): ${py(e.note)}`:`<i>${e.name}</i>: ${py(e.note)}`).join(` `)}</td></tr>`)).join(`
+      ${Ua.filter(e=>e.moved).flatMap(e=>cc.map((t,n)=>`<tr><td><b>${e.name}</b> ${t}</td><td>${pn(e.id,n+1).map(e=>e.kind===`technique`?`<b>${e.name}</b> (${e.cost} Calm, cooldown ${F(e.rest)}): ${py(e.note)}`:`<i>${e.name}</i>: ${py(e.note)}`).join(` `)}</td></tr>`)).join(`
       `)}
     </table>
-    ${vr.every(e=>e.moved)?``:`<p>${k(vr.filter(e=>!e.moved).map(e=>e.name))}: steps unchanged until moved to path tiers.</p>`}
+    ${Ua.every(e=>e.moved)?``:`<p>${k(Ua.filter(e=>!e.moved).map(e=>e.name))}: steps unchanged until moved to path tiers.</p>`}
     <h3>An altar, and what kneeling at one buys</h3>
     <ul>
       <li><b>Altar</b>: masonry, ${B(`make_altar`)}, trowel. Built and set down only on a settlement of yours (founded or citizen). One per settlement.</li>
-      <li><b>Pray</b>: banks <b>favour</b>; once per ${F(_o)}. Trains <b>${z(`praying`)}</b> about ${k([1,20,50].map(e=>`${V_(e,pe(!0))} at ${e}`))};
-      <b>${z(`prayer`)}</b> about ${k([1,20,50].map(e=>`${V_(e,qa)} at ${e}`))}; soul strength.</li>
-      <li><b>${z(`praying`)}</b> sets favour per prayer (quality (QL) ${q_[1]} altar at ${K(ds[0])}): ${k(U_.map(e=>`${J_(e)} favour at ${z(`praying`)} ${e}`))}; ${B_}.</li>
-      <li><b>${z(`prayer`)}</b> sets max favour: ${k(U_.map(e=>`${Math.floor(Hi(e))} favour at ${z(`prayer`)} ${e}`))}.</li>
-      <li>Best at <b>${k(ds.map(K))}</b>: favour ${N((Aa+Bs)/Aa)} that at 3 hours or more from either; tapering between.</li>
-      <li>Altar QL ${q_[2]}: favour ${N(Gc(q_[2],ds[0],1)/Gc(q_[0],ds[0],1))} that at a QL ${q_[0]} one.</li>
+      <li><b>Pray</b>: banks <b>favour</b>; once per ${F(Qi)}. Trains <b>${z(`praying`)}</b> about ${k([1,20,50].map(e=>`${V_(e,ct(!0))} at ${e}`))};
+      <b>${z(`prayer`)}</b> about ${k([1,20,50].map(e=>`${V_(e,ps)} at ${e}`))}; soul strength.</li>
+      <li><b>${z(`praying`)}</b> sets favour per prayer (quality (QL) ${q_[1]} altar at ${K(ro[0])}): ${k(U_.map(e=>`${J_(e)} favour at ${z(`praying`)} ${e}`))}; ${B_}.</li>
+      <li><b>${z(`prayer`)}</b> sets max favour: ${k(U_.map(e=>`${Math.floor(pl(e))} favour at ${z(`prayer`)} ${e}`))}.</li>
+      <li>Best at <b>${k(ro.map(K))}</b>: favour ${N((Us+go)/Us)} that at 3 hours or more from either; tapering between.</li>
+      <li>Altar QL ${q_[2]}: favour ${N(ma(q_[2],ro[0],1)/ma(q_[0],ro[0],1))} that at a QL ${q_[0]} one.</li>
       <li><b>${C(jm.map(Xd))}</b> (an enchanted statuette, see <b>Digging up the past</b>): <b>Pray</b> on it in the pack, anywhere, no altar:
       favour, wait and training as at an altar of the statue's QL. Followers of its patron only; no patron: refused.</li>
-      <li>Regeneration: ${Number((Lc*3600).toFixed(1))} favour an hour, up to your cap.</li>
+      <li>Regeneration: ${Number((Xa*3600).toFixed(1))} favour an hour, up to your cap.</li>
       <li>Holds the settlement's bauble sockets (see <b>Baubles</b>).</li>
       <li><b>Sacrifice</b> (altar menu): gives up one ${O.slice(1,-1).map(e=>e.name).join(`, `)} or ${O[O.length-1].name} item from the pack (one of a stack);
       fills ${k(Uu.map(e=>$m[e].toLowerCase()))} to the top. Trains soul strength.</li>
-      <li>${b(Ga)} of sacrifices leave a <b>soul</b> of the item's rarity. <b>Absorb into</b> (on the soul) an ordinary pack item (one of a stack): it takes that rarity.</li>
+      <li>${b(Ps)} of sacrifices leave a <b>soul</b> of the item's rarity. <b>Absorb into</b> (on the soul) an ordinary pack item (one of a stack): it takes that rarity.</li>
       <li>Not sacrificable: locked or worn items, bags with contents, occupied wildermon crates. Baubles take no soul (rarity drawn on restoring).</li>
     </ul>
     <h3>Patrons and the spell bar</h3>
     <ul>
-      <li>At <b>${Rn} ${z(`prayer`)}</b>: take a <b>patron</b> in the <b>Faith</b> window: ${k(jm.map(e=>`<b>${e.name}</b> (${Yn[e.alignment].toLowerCase()})`))}.</li>
+      <li>At <b>${Ze} ${z(`prayer`)}</b>: take a <b>patron</b> in the <b>Faith</b> window: ${k(jm.map(e=>`<b>${e.name}</b> (${le[e.alignment].toLowerCase()})`))}.</li>
       <li><b>Undo</b> on your patron (Faith window, with a <b>Bauble of Regret</b> in the pack): breaks the bauble, removes the patron and its spells, off the spell bar. Favour and ${z(`prayer`)} stay. Then any patron again.</li>
-      <li>3 spells at each of ${jn.length} faith tiers (${k(jn.map(String))} ${z(`prayer`)}); take one per faith tier: ${jn.length} of
-      ${jn.length*3}. Every patron's faith tiers are readable beforehand. Patron and spell choices need confirming.</li>
+      <li>3 spells at each of ${Jn.length} faith tiers (${k(Jn.map(String))} ${z(`prayer`)}); take one per faith tier: ${Jn.length} of
+      ${Jn.length*3}. Every patron's faith tiers are readable beforehand. Patron and spell choices need confirming.</li>
       <li>Spells cost favour and have their own cooldown in seconds.</li>
-      <li><b>Spell bar</b>: ${$o} slots: ${k([`class`,`faith`,`path`].map(e=>`${Ml(e)} for ${lr[e].toLowerCase()} spells`))}.
+      <li><b>Spell bar</b>: ${Ko} slots: ${k([`class`,`faith`,`path`].map(e=>`${oi(e)} for ${At[e].toLowerCase()} spells`))}.
       New patron spells fill the first empty faith slot, fighting-class spells the first empty class slot, techniques the path slot. Right-click a slot to change or empty it.
       Dark shading: cooldown left.</li>
       <li>Path techniques are called from the Path tab or the rug.</li>
-      <li>Targets (each spell says): ${C(Lt.map(e=>`<b>${xn[e]}</b>`))}. Wildermon: any creature not after you; enemy: any wild creature
+      <li>Targets (each spell says): ${C(yr.map(e=>`<b>${Ml[e]}</b>`))}. Wildermon: any creature not after you; enemy: any wild creature
       (a peaceful wild one is both). Thing: in your pack or set down. Ground spells reach everything within their own tiles of the spot.</li>
-      <li>Range: <b>${Ar}</b> tiles for anything but you and what you carry.</li>
+      <li>Range: <b>${Se}</b> tiles for anything but you and what you carry.</li>
       <li>Click a slot, or <b>Shift</b> + its number: casts on your target or mark if it takes a creature, else on you or your spot if allowed, else asks for a target.
       Right-click a person, creature, thing or ground: cast any bar spell that takes it.</li>
-      <li>The Blessing's ${fe.filter(e=>e.patron===`blessing`).length} spells: per faith tier one heal, one guard, one for creatures, things and land.
-      Justice's ${fe.filter(e=>e.patron===`justice`).length}: one judging its target, one keeping order in a fight, one measuring.
-      Chaos's ${fe.filter(e=>e.patron===`chaos`).length}: one ruin, one dread, one bargain (paid in your health or items, not favour); none on another person.
+      <li>The Blessing's ${bn.filter(e=>e.patron===`blessing`).length} spells: per faith tier one heal, one guard, one for creatures, things and land.
+      Justice's ${bn.filter(e=>e.patron===`justice`).length}: one judging its target, one keeping order in a fight, one measuring.
+      Chaos's ${bn.filter(e=>e.patron===`chaos`).length}: one ruin, one dread, one bargain (paid in your health or items, not favour); none on another person.
       Every spell's numbers: Faith window.</li>
     </ul>
     <h3>The things that are not wildermon</h3>
@@ -2796,11 +2796,11 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       ${my.filter(e=>e.subspecies?.length).map(e=>`<li>${e.name} subspecies, 1 in ${e.subspecies.length} wild each, same health, blow and speed: ${k(e.subspecies.map(e=>`<b>${e}</b>`))}.</li>`).join(``)}
       <li>Notice range ${hy[0]} to ${hy[hy.length-1]} tiles (other hunters 7); they come straight at you and chase far.</li>
       <li>Cannot be tamed, trapped, bred or brushed.</li>
-      <li>Health: ${k(Ji.map(e=>`${d[e].name.toLowerCase()} ${d[e].health}`))}. Blow: ${k(Ji.map(e=>`${d[e].name.toLowerCase()} ${d[e].attack}`))} damage.</li>
+      <li>Health: ${k(yl.map(e=>`${d[e].name.toLowerCase()} ${d[e].health}`))}. Blow: ${k(yl.map(e=>`${d[e].name.toLowerCase()} ${d[e].attack}`))} damage.</li>
       <li>Blow against an unarmoured life: ${k(my.map(e=>`${e.name.toLowerCase()} ${b(Math.round(e.attack*pp*100)/100)}`))}.</li>
       ${td.filter(e=>e.lair?.length).map(e=>`<li>${A(k(e.lair.map(e=>`${d[e].name.toLowerCase()}`)))}: only on ${kb(e.name)}.</li>`).join(``)}
-      <li>Butchering a ${C(Wn.map(e=>d[e]?.name.toLowerCase()??e))}: ${b(Jo)} chance of a <b>Recipe</b> (${k(Ci(`recipe`).map(e=>Sc(e).toLowerCase()))}).</li>
-      <li>Butchering: ${k(cf(`formula`).map(e=>`${d[e.kind]?.name.toLowerCase()??e.kind} ${b(e.odds)}`))} chance of a <b>Formula</b> (one of the ${Ci(`formula`).length} enchantment scrolls; Enchanting).</li>
+      <li>Butchering a ${C(ie.map(e=>d[e]?.name.toLowerCase()??e))}: ${b(Vo)} chance of a <b>Recipe</b> (${k(ar(`recipe`).map(e=>ss(e).toLowerCase()))}).</li>
+      <li>Butchering: ${k(cf(`formula`).map(e=>`${d[e.kind]?.name.toLowerCase()??e.kind} ${b(e.odds)}`))} chance of a <b>Formula</b> (one of the ${ar(`formula`).length} enchantment scrolls; Enchanting).</li>
       <li>Butchering: the usual yields, plus <b>tusk</b> and <b>sinew</b> (orc, ogre); dragon: ${d.dragon.butcher.scale??0} <b>dragon scales</b> and a <b>hoard</b> of 4 to
       10 lumps (by carcass kept) of the ${gy.length} deep metals and ${np.length-gy.length} precious ones; the only source of them together.</li>
       <li><b>Composite bow</b>: ${B(`make_composite_bow`)}, ${U(`make_composite_bow`)}. Range <b>${_y.range??0}</b> tiles, ${_y.damage} damage
@@ -2828,7 +2828,7 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li><b>${Gd}</b>: on the lair's tile in its place at the boss's kill, holding every share. Take: anybody, one thing or everything.
       Gone: once emptied, or at the restock with what is left. No shares: no chest.</li>
       <li>Lair and ${Gd.toLowerCase()}: no picking up, naming, moving, turning, dyeing, repairing, padlocking or putting in. Menu: a lair's, Examine;
-      a ${Gd.toLowerCase()}'s, Open, ${f.get(`furniture_take_all`)?.label} and Examine.</li>
+      a ${Gd.toLowerCase()}'s, Open, ${s.get(`furniture_take_all`)?.label} and Examine.</li>
       <li>Hoard book: the one its boss's kind carries when butchered (${k(Zd.map(e=>`${d[e.species].name.toLowerCase()} ${S(Km[ql(e)].item).name}`))}), a shut one you have not read first.</li>
       <li>Hoard dragon scales (<b>Dragon scale (${If})</b>): scale armour made of them alone, QL cap <b>${N(Dm)}</b> your skill.</li>
       <li>Trophies (${k(Zd.map(e=>S(e.trophy).name.toLowerCase()))}): set down anywhere as decoration; do not decay.</li>
@@ -2842,10 +2842,10 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>${rf()}</h3>
     <ul>
       ${Xm.map(e=>d[e]).map(e=>`<li><b>${e.name}</b> (${Ed(e.id)?.name.toLowerCase()}): health ${e.health}, blow ${e.attack}, speed ${e.speed}${e.hide?`, ${ru[e.hide].toLowerCase()}`:``}${e.pack?`, pack`:``}${e.blinds?`; blow that lands: your hit chance ${N(Ql)}, 8 s`:``}${e.fireproof?`; burns: no damage`:``}${e.frostWeak?`; ${C(qm)} on the weapon: damage ${N(kd)}`:``}.</li>`).join(``)}
-      <li><b>Obsidian</b>: butchering a monster killed on ${rf()}, times the butchering share: ${k(Ji.map(e=>`${d[e].name.toLowerCase()} ${uf(e)}`))}.
+      <li><b>Obsidian</b>: butchering a monster killed on ${rf()}, times the butchering share: ${k(yl.map(e=>`${d[e].name.toLowerCase()} ${uf(e)}`))}.
       None off one killed anywhere else.</li>
       <li><b>Seryll vein</b> on ${rf()}: ${Lu(Xm.map(e=>d[e].name.toLowerCase()))}.</li>
-      <li><b>Sulfur</b>: butchering ${k(Ji.filter(e=>d[e].butcher.sulfur).map(e=>`${d[e].name.toLowerCase()} ${d[e].butcher.sulfur}`))};
+      <li><b>Sulfur</b>: butchering ${k(yl.filter(e=>d[e].butcher.sulfur).map(e=>`${d[e].name.toLowerCase()} ${d[e].butcher.sulfur}`))};
       mining slate on ${rf()}, ${b(sd)} a go.</li>
       <li><b>${md}</b>: ${B(yd)}, ${U(yd)}, on ${rf()} only. Weapons and tools of it: improve QL cap <b>+5</b> over your skill.</li>
     </ul>
@@ -2856,118 +2856,118 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       Corridors 3 tiles wide, walls 3 tiles thick.</li>
       <li><b>3</b> ways in, about 120° apart: each the only way through to the heart; every other corridor ends.</li>
       <li><b>Heart</b>: 120 tiles round the caldera; no lava. Seryll: in the heart only, ${b(lp)} of its dry ground.</li>
-      <li>On lava: health <b>−${b(Gr)}/s</b>. No digging, building, setting down or founding on it. No creature steps on it.</li>
-      <li>Never on: a settlement, ${k(st.map(e=>Eu[e].name.toLowerCase()))}, a building, a foundation, anything set down.</li>
-      <li><b>Heat</b> (hud, on Volcano Isle): at ${w(yt.foot)} m and up +${b(wr)}/s, ×2 with lava on or beside your tile;
-      full: health <b>−${b(Mt)}/s</b>; below: −${b(hn)}/s.</li>
-      <li>Heat fill: ×${1-ni} per dragon-scale piece worn; −${b(wl)} × strength per piece infused with <b>ice</b> (armour);
-      <b>${S(Fn).name}</b> (alchemy: ${gv()}): heat −${b(nr)}, fill ×${$e} for 10 min.</li>
+      <li>On lava: health <b>−${b(tt)}/s</b>. No digging, building, setting down or founding on it. No creature steps on it.</li>
+      <li>Never on: a settlement, ${k(tc.map(e=>Eu[e].name.toLowerCase()))}, a building, a foundation, anything set down.</li>
+      <li><b>Heat</b> (hud, on Volcano Isle): at ${w(pi.foot)} m and up +${b(ge)}/s, ×2 with lava on or beside your tile;
+      full: health <b>−${b(mr)}/s</b>; below: −${b(El)}/s.</li>
+      <li>Heat fill: ×${1-Wr} per dragon-scale piece worn; −${b(Qr)} × strength per piece infused with <b>ice</b> (armour);
+      <b>${S(Je).name}</b> (alchemy: ${gv()}): heat −${b(Ct)}, fill ×${an} for 10 min.</li>
     </ul>
     <h3>Traps</h3>
     <ul>
       <li>Catches are held <b>alive</b>, blood intact.</li>
-      <li><b>Snare</b>: ${L(qi.snare.bill)}; holds up to about <b>taming ${qi.snare.holds}</b>. <b>Deadfall</b>: ${L(qi.deadfall.bill)}, mallet; up to about
-      <b>taming ${qi.deadfall.holds}</b>. Build quality (QL) shifts both a little.</li>
+      <li><b>Snare</b>: ${L(vl.snare.bill)}; holds up to about <b>taming ${vl.snare.holds}</b>. <b>Deadfall</b>: ${L(vl.deadfall.bill)}, mallet; up to about
+      <b>taming ${vl.deadfall.holds}</b>. Build quality (QL) shifts both a little.</li>
       <li>Set on any spot <b>outside your own borders</b> (nothing wild comes inside), then <b>bait it</b> from the pack; the menu lists which kinds each carried item draws.
       Warier than the trap holds: it takes the bait and leaves.</li>
-      <li>Rots in place: snare ${F(qi.snare.lifeMin)} to ${F(qi.snare.lifeMax)}, a good deadfall up to ${F(qi.deadfall.lifeMax)}; a catch inside escapes when it falls.</li>
-      <li><b>Timid</b> wildermon ${N(Ta)} as likely to be caught; hunters ${b(wc)}.</li>
+      <li>Rots in place: snare ${F(vl.snare.lifeMin)} to ${F(vl.snare.lifeMax)}, a good deadfall up to ${F(vl.deadfall.lifeMax)}; a catch inside escapes when it falls.</li>
+      <li><b>Timid</b> wildermon ${N(Hc)} as likely to be caught; hunters ${b(ls)}.</li>
       <li>Taking the catch out is a <b>taming</b> check at the usual requirement; a failure means another try.</li>
     </ul>
     <h3>Blood, the brush and breeding</h3>
     <h4>Traits</h4>
     <ul>
-      <li>Every wildermon: <b>male</b> or <b>female</b>, <b>3 traits</b>; an evolving kind: ${Ii.map((e,t)=>`${yi(t+1)} from level ${e}`).join(`, `)}.</li>
+      <li>Every wildermon: <b>male</b> or <b>female</b>, <b>3 traits</b>; an evolving kind: ${r.map((e,t)=>`${tr(t+1)} from level ${e}`).join(`, `)}.</li>
       <li>Each evolution: +1 trait, a fresh draw (wild table, weighted by its keeper's husbandry), or 1 in 200 a mutation
       (one rarity above its best trait). Wild ones at a later stage: their stage's slots. Young: 3 at birth.</li>
-      <li>${l.length} rarities: ${k(l.map(e=>`<b>${e}</b>`))}. Common: ${b(wy.common[0])} to ${b(wy.common[1])} on its number;
+      <li>${p.length} rarities: ${k(p.map(e=>`<b>${e}</b>`))}. Common: ${b(wy.common[0])} to ${b(wy.common[1])} on its number;
       fantastic: ${b(wy.fantastic[0])} to ${b(wy.fantastic[1])}.</li>
       <li>What traits change: <b>move</b> speed, <b>work</b> speed, <b>skill</b> gain, <b>carry and pull</b>, <b>yield</b>, <b>food</b> needed, <b>health</b>, <b>hit</b> damage,
       <b>sight</b>, <b>range</b>, <b>fleece and milk</b> regrowth; in a fight: damage taken, chance to be hit, attack speed, wound <b>closing</b>.</li>
       <li><b>Communal</b> (&#9673;): applies to every wildermon on the same settlement or post, the bearer included.</li>
-      <li><b>Fighting blood</b> (${Io.length} traits: fanged, plated, slippery, quick-jawed, quick-healing…): one name in every rarity; its <b>grade</b> is drawn separately on the same odds
-      (fanged, fanged (rare), (supreme), (fantastic)), worth ${k(l.map(e=>N(In[e])).slice(1))} the common grade. Bred up a grade at a time.
-      ${b(En)} of wild traits are fighting blood. One grade per name per wildermon.</li>
-      <li>${A(T(S(Oe.use_ancient_lamp).name.toLowerCase()))} <b>${S(Oe.use_ancient_lamp).name.toLowerCase()}</b>: replaces the lowest-rarity trait with one of that rarity,
+      <li><b>Fighting blood</b> (${En.length} traits: fanged, plated, slippery, quick-jawed, quick-healing…): one name in every rarity; its <b>grade</b> is drawn separately on the same odds
+      (fanged, fanged (rare), (supreme), (fantastic)), worth ${k(p.map(e=>N(Ye[e])).slice(1))} the common grade. Bred up a grade at a time.
+      ${b(Un)} of wild traits are fighting blood. One grade per name per wildermon.</li>
+      <li>${A(T(S(Rr.use_ancient_lamp).name.toLowerCase()))} <b>${S(Rr.use_ancient_lamp).name.toLowerCase()}</b>: replaces the lowest-rarity trait with one of that rarity,
       one in 20 the rarity above (see <b>Digging up the past</b>).</li>
     </ul>
     <h4>Rare wildermon</h4>
     <ul>
       <li>Odds as for made things: ${k(Y.map(e=>`1 in ${Math.round(1/Kl(e))} ${O[e].name}`))}. Never monsters. Young: rarity drawn at birth, whatever the parents.</li>
       <li>Size: rare <b>${N(O[1].size)}</b>, ${k(Y.slice(1).map(e=>`${O[e].name} ${N(O[e].size)}`))}; shimmers in its rarity's colour.</li>
-      <li>${k(qo.filter(e=>e.up).map(e=>e.label))}: up ${k(Y.map(e=>`<b>${Oi(O[e].blood).slice(1)}</b> ${O[e].name}`))};
-      ${k(qo.filter(e=>!e.up).map(e=>e.label))}: down ${k(Y.map(e=>`<b>${Oi(1/O[e].blood).slice(1)}</b> ${O[e].name}`))};
+      <li>${k(Bo.filter(e=>e.up).map(e=>e.label))}: up ${k(Y.map(e=>`<b>${qi(O[e].blood).slice(1)}</b> ${O[e].name}`))};
+      ${k(Bo.filter(e=>!e.up).map(e=>e.label))}: down ${k(Y.map(e=>`<b>${qi(1/O[e].blood).slice(1)}</b> ${O[e].name}`))};
       on top of traits.</li>
       <li>No effect on ${k(Vb())}: trait figures only.</li>
-      <li>Wild rare ones draw better traits: better than common ${k(Y.map(e=>`${b(Math.round(100*Tl(Kr(0,e)))/100)} for ${O[e].name}`))}
-      (ordinary ${b(Math.round(100*Tl(Kr(0,0)))/100)}).</li>
+      <li>Wild rare ones draw better traits: better than common ${k(Y.map(e=>`${b(Math.round(100*$r(nt(0,e)))/100)} for ${O[e].name}`))}
+      (ordinary ${b(Math.round(100*$r(nt(0,0)))/100)}).</li>
       <li>Rarity shown on its card, the Wildermon window and <b>Look it over</b>.</li>
     </ul>
     <h4>Care and feeding</h4>
     <ul>
       <li><b>Brush</b>: ${B(`make_brush`)}, carving knife. <b>Brush a wildermon down</b>: adds <b>care</b> (${ev}; works faster, learns faster, heals). Care drains over ${F(3*hv)}
       left alone.</li>
-      <li><b>Feeding</b>: each item of its diet eaten (from your hand or the stores): <b>+${b(mr)} care</b> at quality (QL) 100, proportionally less below; for ${F(r)}:
-      <b>learns ${b(Ua)} faster</b> at QL 100, proportionally less; learning bonus ${N(2)} for its <b>favourite</b> (the first food on its field guide page).</li>
-      <li><b>Cooked meat</b> in a diet: also ${k(Vt.map(e=>S(e).name.toLowerCase()))}. Feeding and taming bait alike.</li>
-      <li>No stacking: an equal or better meal replaces the effect and restarts the ${F(r)}; a lesser one does nothing. Grazing and whey give neither.
+      <li><b>Feeding</b>: each item of its diet eaten (from your hand or the stores): <b>+${b(Ga)} care</b> at quality (QL) 100, proportionally less below; for ${F(Dc)}:
+      <b>learns ${b(Ms)} faster</b> at QL 100, proportionally less; learning bonus ${N(2)} for its <b>favourite</b> (the first food on its field guide page).</li>
+      <li><b>Cooked meat</b> in a diet: also ${k(Ci.map(e=>S(e).name.toLowerCase()))}. Feeding and taming bait alike.</li>
+      <li>No stacking: an equal or better meal replaces the effect and restarts the ${F(Dc)}; a lesser one does nothing. Grazing and whey give neither.
       The card shows its favourite's worth and the time left.</li>
     </ul>
     <h4>Breeding</h4>
     <ul>
-      <li>A <b>male</b> and <b>female</b> of one sort within 4 tiles, both <b>grown</b> and <b>fed</b>, neither mated in the last ${F(ge)}: <b>Breed with a mate</b>.</li>
-      <li>Taken: gestation ${F(ta)}; the young's traits are fixed at mating (a sire sold, released or eaten meanwhile still counts).</li>
+      <li>A <b>male</b> and <b>female</b> of one sort within 4 tiles, both <b>grown</b> and <b>fed</b>, neither mated in the last ${F(dt)}: <b>Breed with a mate</b>.</li>
+      <li>Taken: gestation ${F(bc)}; the young's traits are fixed at mating (a sire sold, released or eaten meanwhile still counts).</li>
       <li>The young <b>follows you</b> if nothing does; else an <b>empty wildermon crate in your pack</b>; else an <b>empty crate of yours on your settlement</b>, nearest the mother;
       else the wild.</li>
-      <li>3 slots filled one at a time from the pair's traits. Husbandry sets <b>parent inheritance</b> (${P(di(0,0))} at no skill,
-      ${b(di(J,1))} at ${J} with a well-brushed pair) and <b>rarity-up chance</b> (none at no skill and no care, ${b(jc(J,1))} at ${J}
+      <li>3 slots filled one at a time from the pair's traits. Husbandry sets <b>parent inheritance</b> (${P(Yt(0,0))} at no skill,
+      ${b(Yt(J,1))} at ${J} with a well-brushed pair) and <b>rarity-up chance</b> (none at no skill and no care, ${b(uc(J,1))} at ${J}
       with a well-brushed pair). High husbandry also favours the pair's best traits.</li>
-      <li><b>Look it over</b> names traits your husbandry can read: common always; ${k(l.slice(1).map((e,t)=>`${e} ${t===0?`needs `:``}${Xr[e]+1}`))};
+      <li><b>Look it over</b> names traits your husbandry can read: common always; ${k(p.slice(1).map((e,t)=>`${e} ${t===0?`needs `:``}${ot[e]+1}`))};
       one level less per 10 awareness over 20.
       Unread: <i>something</i>.</li>
       <li>Only females give milk. Young and old ones do not breed.</li>
-      <li><b>Pedigree</b> (card and hover): <b>dam</b>, <b>sire</b>, and each readable trait's source: ${t}.</li>
+      <li><b>Pedigree</b> (card and hover): <b>dam</b>, <b>sire</b>, and each readable trait's source: ${o}.</li>
     </ul>
     <h4>Hybrids</h4>
     <ul>
-      <li><b>Listed crosses</b> (${Kn.length}): ${Kn.map(e=>`${e.name} (${d[e.a].name} × ${d[e.b].name})`).join(`, `)}. Either parent may be the dam.</li>
+      <li><b>Listed crosses</b> (${oe.length}): ${oe.map(e=>`${e.name} (${d[e.a].name} × ${d[e.b].name})`).join(`, `)}. Either parent may be the dam.</li>
       <li>Mate: one of its own sort first, else one of a listed cross within 4 tiles: <b>Cross with</b> (name): (hybrid).</li>
-      <li>Cross: animal husbandry 50+; each parent care ${b(Ue)}+; success ${b(Ie)} of a pairing's.</li>
+      <li>Cross: animal husbandry 50+; each parent care ${b(In)}+; success ${b($o)} of a pairing's.</li>
       <li>Young: the hybrid; stage: the less-evolved parent's, for good (no evolution); 3 trait slots from either parent at the usual inheritance chance;
-      colour form ${b(sa)} per parent with one, in the hybrid's own colours; size form as any young.</li>
-      <li>Hybrid: health +${b(Xo-1)}; <b>infertile</b>; never wild; body and first task from the first parent, markings, colours and second task from the second.</li>
-      <li>At work: one worker place; the first parent's task first, the second's when the first has none in reach; task speed ${b(ue)} of a pure-bred's in each;
+      colour form ${b(Tr)} per parent with one, in the hybrid's own colours; size form as any young.</li>
+      <li>Hybrid: health +${b(Uo-1)}; <b>infertile</b>; never wild; body and first task from the first parent, markings, colours and second task from the second.</li>
+      <li>At work: one worker place; the first parent's task first, the second's when the first has none in reach; task speed ${b(vn)} of a pure-bred's in each;
       level: mean of its tasks' skills.</li>
-      <li>Pedigree: <i>Hybrid: ${d[Kn[0].a].name} × ${d[Kn[0].b].name} · Dam … · sire …</i>.</li>
+      <li>Pedigree: <i>Hybrid: ${d[oe[0].a].name} × ${d[oe[0].b].name} · Dam … · sire …</i>.</li>
       <li>Field guide: a page each, after the other wildermon; marked seen, and tamed and bred at a birth to a dam you keep.</li>
     </ul>
     <h4>Lines and mutations</h4>
     <ul>
       <li>A <b>line</b> per thing a trait can change. Wild: depth one wherever it carries a trait. Young: one deeper than the deeper parent where it carries one, max 5;
       none where it carries none.</li>
-      <li>Each generation past the first: <b>+${b(rr)}</b> on its blood there: ${k(Bb.map(e=>`${Oi(_e(e,`tough`))} at depth ${e}`))};
-      for ${k(qo.filter(e=>!e.up).map(e=>e.label))} (lower is better): ${k(Bb.map(e=>Oi(_e(e,`appetite`))))}.
+      <li>Each generation past the first: <b>+${b(wt)}</b> on its blood there: ${k(Bb.map(e=>`${qi(ft(e,`tough`))} at depth ${e}`))};
+      for ${k(Bo.filter(e=>!e.up).map(e=>e.label))} (lower is better): ${k(Bb.map(e=>qi(ft(e,`appetite`))))}.
       Card line: <i>${Hb}</i>.</li>
       <li>No line on ${k(Vb())}.</li>
-      <li><b>Mutation</b>: one young in 200: a trait neither parent has in any grade, one rarity above their best (${k(l.slice(1).map((e,t)=>`${e} for ${l[t]}`))};
-      ${l[l.length-1]} stays ${l[l.length-1]}), in its lowest-rarity slot. Announced at birth; card marks it <b>mutation</b>.</li>
+      <li><b>Mutation</b>: one young in 200: a trait neither parent has in any grade, one rarity above their best (${k(p.slice(1).map((e,t)=>`${e} for ${p[t]}`))};
+      ${p[p.length-1]} stays ${p[p.length-1]}), in its lowest-rarity slot. Announced at birth; card marks it <b>mutation</b>.</li>
       <li><b>Wild forms</b>: rolled at each wild spawn, independently, never on monsters. Colour form: 1 in 500, a palette none of its variants has (pale for a kind with no coat lighter than
-      ${b(sl)} lightness, dark for the rest). Size form: 1 in 200, half each: ${Ve(d.rabba,`large`).toLowerCase()} (${we(`large`)}),
-      ${Ve(d.rabba,`small`).toLowerCase()} (${we(`small`)}). ${Ve(d.rabba,`glow`)} and ${Ve(d.rabba,`spirit`).toLowerCase()}: 1 in ${gl} each, never both (${we(`glow`)}).
-      Glow: lit through the night, a halo in its markings' colour. Spirit: drawn see-through and pale, no shadow. Kept when tamed. Young: each form at ${b(sa)} per parent that has it.
+      ${b(we)} lightness, dark for the rest). Size form: 1 in 200, half each: ${Pn(d.rabba,`large`).toLowerCase()} (${Pr(`large`)}),
+      ${Pn(d.rabba,`small`).toLowerCase()} (${Pr(`small`)}). ${Pn(d.rabba,`glow`)} and ${Pn(d.rabba,`spirit`).toLowerCase()}: 1 in ${sl} each, never both (${Pr(`glow`)}).
+      Glow: lit through the night, a halo in its markings' colour. Spirit: drawn see-through and pale, no shadow. Kept when tamed. Young: each form at ${b(Tr)} per parent that has it.
       Card names it; the Field guide page marks each form seen and tamed.</li>
       <li>Preview (<b>Breed with a mate</b>, before <b>Yes</b>), worked out exactly from the mating's own draw at your husbandry, care and perks: take chance; per trait, inheritance and rarity-up chance;
       chance of each parent trait; line depth and carry chance per thing; rarity odds.</li>
-      <li>Preview odds by the husbandry to read a trait (above): under ${xe} (${Xr[xe]+1}), <b>likely</b> (${b(Ct)}+) or <b>unlikely</b>;
-      from ${xe}, ${b(kl)} bands; from ${oi} (${Xr[oi]+1}), to ${1/10}%, plus best-trait rarity odds and mutation chance and rarity. Reader's Knowledge: exact.</li>
+      <li>Preview odds by the husbandry to read a trait (above): under ${gt} (${ot[gt]+1}), <b>likely</b> (${b(_i)}+) or <b>unlikely</b>;
+      from ${gt}, ${b(ri)} bands; from ${Jr} (${ot[Jr]+1}), to ${1/10}%, plus best-trait rarity odds and mutation chance and rarity. Reader's Knowledge: exact.</li>
     </ul>
     <h4>Herdsman</h4>
     <ul>
       <li>Perks apply to every wildermon they keep, on or off an island; a wildermon changing hands takes the new keeper's.</li>
       <li>Lasting Care: care drains over ${F((Jy(`Lasting Care`)[`kept:care_hours`]??3)*hv)} instead of ${F(3*hv)}.</li>
-      <li>Well Kept: fully brushed, works and learns ${b(Jy(`Well Kept`)[`kept:care_bonus`]??.25)} faster instead of ${b(vt)}.</li>
+      <li>Well Kept: fully brushed, works and learns ${b(Jy(`Well Kept`)[`kept:care_bonus`]??.25)} faster instead of ${b(fi)}.</li>
       <li>Light Eaters: hunger ${b(1-(Jy(`Light Eaters`)[`kept:hunger`]??1))} slower.</li>
-      <li>Long-lived: old at ${F(Jy(`Long-lived`)[`kept:old_at`]??yl)} instead of ${F(yl)}.</li>
+      <li>Long-lived: old at ${F(Jy(`Long-lived`)[`kept:old_at`]??ul)} instead of ${F(ul)}.</li>
       <li>Choose the Sex: <i>For a female young</i> / <i>For a male young</i> under <b>Breed with a mate</b>.</li>
       <li>Twins: one in ${Math.round(1/(Jy(`Twins`)[`breed:twins`]??1))} pairings give a second young (into an empty wildermon crate once the first follows you).</li>
       <li>Stud Book: <b>Examine</b> on one of theirs with them: take chance with its would-be mate, and per-trait inheritance and rarity-up chances.</li>
@@ -3012,9 +3012,9 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       <li>${Ty.length} seam kinds, each needing <b>mining</b>: ${k(Ty.filter(e=>e.level===Ty[0].level).map(e=>Ey(e.name)))} from the start;
       ${k(Ty.filter(e=>e.level!==Ty[0].level).map(e=>`${Ey(e.name)} at ${e.level}`))}.</li>
       <li><b>Iron: ${b(Cm(`iron_ore`))} of all seams</b>; the rest share the remainder. Coal burns longer than a log in a campfire.</li>
-      <li><b>Mining</b> (pickaxe, bare rock): each biting swing gives shards or metal; the face stays. About <b>one swing in ${Math.round(1/La)}</b> the corner drops ${w(kv)} m
+      <li><b>Mining</b> (pickaxe, bare rock): each biting swing gives shards or metal; the face stays. About <b>one swing in ${Math.round(1/Xs)}</b> the corner drops ${w(kv)} m
       (you or a mola).</li>
-      <li><b>Chip corner</b>: lowers the rock; gives way about one attempt in ${Math.round(1/Vo)}. You keep what breaks off either way.</li>
+      <li><b>Chip corner</b>: lowers the rock; gives way about one attempt in ${Math.round(1/Po)}. You keep what breaks off either way.</li>
       <li>Every tile has a fixed rock and quality underneath, set at creation. About one land tile in ${Math.round(1/Op.land)} carries a seam; one sea tile in
       ${Math.round(1/Op.water)}.</li>
       <li><b>Prospecting</b>: marks every ore tile in range, buried or bare; sampling your tile names the rock, the mining level, the max quality (QL) and the depth.
@@ -3025,25 +3025,25 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Skill gates</h4>
     <ul>
-      <li>Under a thing's level in its skill: refused, greyed in the menu with the need (&ldquo;${ci(`Willow`,`woodcutting`,12.4,Ot(`tree`,`willow`).level)}&rdquo;).
-      A worker skips it at its own level in that skill; a hod carrier, at its level, whatever the gate's skill. Levels: ${ie.join(`, `)}. Skills window: each skill's gates, ticked when met.</li>
-      <li>Unidentified: ${k([...new Set(Vn.map(e=>e.noun))].map(e=>`${e}s`))} under the level of their use, named
-      &ldquo;${ht({id:f_},d_)}&rdquo;; tooltip &ldquo;${xr({id:f_},d_)}&rdquo;
+      <li>Under a thing's level in its skill: refused, greyed in the menu with the need (&ldquo;${Kt(`Willow`,`woodcutting`,12.4,ur(`tree`,`willow`).level)}&rdquo;).
+      A worker skips it at its own level in that skill; a hod carrier, at its level, whatever the gate's skill. Levels: ${fn.join(`, `)}. Skills window: each skill's gates, ticked when met.</li>
+      <li>Unidentified: ${k([...new Set(re.map(e=>e.noun))].map(e=>`${e}s`))} under the level of their use, named
+      &ldquo;${li({id:f_},d_)}&rdquo;; tooltip &ldquo;${pe({id:f_},d_)}&rdquo;
       Picked up, carried, stored and traded as any item.</li>
-      <li>Recipe level: the ladder step at or below 2 × (difficulty − 6); no difficulty: ${il(void 0)}. Named: ${Object.entries(ze).map(([e,t])=>`${S(e).name} ${m(t.skill)} ${t.level}`).join(`, `)}.
-      Formula scrolls by target: weapon, bow, armour, shield, tool, light ${bl.melee}; jewellery, clothing, gear ${bl.ring}; vessel, cart, store, furnace, station ${bl.ship}; mixed elements 50.
+      <li>Recipe level: the ladder step at or below 2 × (difficulty − 6); no difficulty: ${Ue(void 0)}. Named: ${Object.entries(Mn).map(([e,t])=>`${S(e).name} ${h(t.skill)} ${t.level}`).join(`, `)}.
+      Formula scrolls by target: weapon, bow, armour, shield, tool, light ${dl.melee}; jewellery, clothing, gear ${dl.ring}; vessel, cart, store, furnace, station ${dl.ship}; mixed elements 50.
       Relics and baubles: their restoring difficulty, the same rule.</li>
-      <li>Pouring a metal (Pour a mould, Cast an anvil; nail and ribbon smiths), in ${m(Yl)}: a mined metal at its seam's mining level, but ${Object.entries(pl).map(([e,t])=>`${ou.get(e)?.name.toLowerCase()??e} ${t}`).join(`, `)}; an alloy at the level of the recipe that mixes it
-      (${qd.filter(e=>!e.ore).map(e=>`${e.name.toLowerCase()} ${fa[e.id]}`).join(`, `)}). Forming the mould: its own recipe's level.</li>
-      <li>The same level a metal: smelting its ore, in ${m(Pr)} (Smelt; smelter workers and stokers); working its casting at the anvil, in the casting's own trade
-      (${k(ho.map(m))}; nail and ribbon smiths).</li>
-      <li>Bridges: a material bridge at its material's level; ${k(Object.values(h).filter(e=>!e.material).map(e=>`${e.name.toLowerCase()} ${De(e)}`))}, by difficulty. Planning, and adding to a plan; hod carriers at their level.</li>
-      <li>Stones in a circlet: ${k(Hf.slice().sort((e,t)=>Br(e)-Br(t)).map(e=>`${e.name.toLowerCase()} ${Br(e)}`))}, in ${m(`jewellery`)}.</li>
-      <li>Treasure maps, dug up, in ${m(`digging`)}: ${k(kn.map(e=>`${e.name} ${Ot(`hoard`,e.id).level}`))}; unidentified under it, still read.</li>
-      <li>Veins: bare, always named; buried, &ldquo;${Nn}&rdquo; under its mining level in prospecting; tooltip &ldquo;${Qn}&rdquo;</li>
+      <li>Pouring a metal (Pour a mould, Cast an anvil; nail and ribbon smiths), in ${h(Yl)}: a mined metal at its seam's mining level, but ${Object.entries(Ae).map(([e,t])=>`${ou.get(e)?.name.toLowerCase()??e} ${t}`).join(`, `)}; an alloy at the level of the recipe that mixes it
+      (${qd.filter(e=>!e.ore).map(e=>`${e.name.toLowerCase()} ${Ar[e.id]}`).join(`, `)}). Forming the mould: its own recipe's level.</li>
+      <li>The same level a metal: smelting its ore, in ${h(il)} (Smelt; smelter workers and stokers); working its casting at the anvil, in the casting's own trade
+      (${k($c.map(h))}; nail and ribbon smiths).</li>
+      <li>Bridges: a material bridge at its material's level; ${k(Object.values(sr).filter(e=>!e.material).map(e=>`${e.name.toLowerCase()} ${Lr(e)}`))}, by difficulty. Planning, and adding to a plan; hod carriers at their level.</li>
+      <li>Stones in a circlet: ${k(Hf.slice().sort((e,t)=>Ie(e)-Ie(t)).map(e=>`${e.name.toLowerCase()} ${Ie(e)}`))}, in ${h(`jewellery`)}.</li>
+      <li>Treasure maps, dug up, in ${h(`digging`)}: ${k(Kn.map(e=>`${e.name} ${ur(`hoard`,e.id).level}`))}; unidentified under it, still read.</li>
+      <li>Veins: bare, always named; buried, &ldquo;${Ke}&rdquo; under its mining level in prospecting; tooltip &ldquo;${yt}&rdquo;</li>
       <li>Walls, floors, roofs: the material's gate and the wall or floor type's, both in the material's skill (carpentry or masonry). Planning, and adding to a plan.
       Hod carriers: their level against each gate's level.</li>
-      ${Go.map(e=>`<li><b>${x.get(e)?.name??e}</b> (${k([...new Set(wn.filter(t=>t.skill===e).map(e=>Mo[e.kind]))])}): ${Zs(e)}.</li>`).join(`
+      ${Ro.map(e=>`<li><b>${x.get(e)?.name??e}</b> (${k([...new Set(Vn.filter(t=>t.skill===e).map(e=>Sn[e.kind]))])}): ${Pi(e)}.</li>`).join(`
       `)}
     </ul>
     <h4>Flatten, decay, skill</h4>
@@ -3063,16 +3063,16 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     <h3>Garden steps, rose arches and flags</h3>
     <ul>
       <li><b>Garden steps</b>: a flight on a sloping packed-dirt tile; walkable where bare ground is too steep. Slope, highest to lowest corner: <b>${w(10)} to ${w(80)} m</b>; end corners within <b>${w(4)} m</b> of each other; climbs toward the higher side.</li>
-      <li><b>Lay stone steps</b> (trowel, masonry 15): ${gr}, in ${k(fd.map(e=>e.name.replace(/ slabs$/,``).toLowerCase()))}.
-      <b>Lay timber steps</b> (mallet, carpentry 12): ${o}, in that wood. Several materials carried: the menu asks. On a settlement: needs ${_.shape.label}.</li>
+      <li><b>Lay stone steps</b> (trowel, masonry 15): ${Ka}, in ${k(fd.map(e=>e.name.replace(/ slabs$/,``).toLowerCase()))}.
+      <b>Lay timber steps</b> (mallet, carpentry 12): ${Oc}, in that wood. Several materials carried: the menu asks. On a settlement: needs ${g.shape.label}.</li>
       <li>Standable up to slope <b>${w(80)} m</b> (bare ground: ${w(60)} m, +${Av(Nd)} m per climbing level). Steps on or off ignore the ${w(32)} m step limit between tile centres;
       only the tile stepped onto must be standable. Wildermon, mounts, carts and wagons likewise.</li>
-      <li><b>Take up the steps</b> (pickaxe, paving): ${P(Ri)} back, rounded down (${Wa(3)} of 3 slabs and ${Wa(6)} of 6 bricks,
-      or ${Wa(10)} of 10 planks); leaves packed dirt.</li>
+      <li><b>Take up the steps</b> (pickaxe, paving): ${P(a)} back, rounded down (${Ns(3)} of 3 slabs and ${Ns(6)} of 6 bricks,
+      or ${Ns(10)} of 10 planks); leaves packed dirt.</li>
       <li><b>Rose arch</b> (${U(`make_rose_arch`)}: ${B(`make_rose_arch`)}); <b>stone rose arch</b> (${U(`make_stone_rose_arch`)}, trowel: ${B(`make_stone_rose_arch`)}):
-      ${v(`rose_arch`).w} subtiles across, ${v(`rose_arch`).h} deep; set down like furniture; walk-through. ${Ur} Pointing shows its roses' state and time to the next change.</li>
+      ${_(`rose_arch`).w} subtiles across, ${_(`rose_arch`).h} deep; set down like furniture; walk-through. ${$e} Pointing shows its roses' state and time to the next change.</li>
       <li><b>Lavender arch</b> (${U(`make_lavender_arch`)}: ${B(`make_lavender_arch`)}); <b>stone lavender arch</b> (${U(`make_stone_lavender_arch`)}, trowel: ${B(`make_stone_lavender_arch`)}):
-      ${v(`lavender_arch`).w} subtiles across, ${v(`lavender_arch`).h} deep; set down like furniture; walk-through. ${mt} Pointing shows its lavender's state and time to the next change.</li>
+      ${_(`lavender_arch`).w} subtiles across, ${_(`lavender_arch`).h} deep; set down like furniture; walk-through. ${ci} Pointing shows its lavender's state and time to the next change.</li>
       <li><b>Flagpole</b> (${U(`make_flagpole`)}: ${B(`make_flagpole`)}): the flag shows wind direction and strength. A <b>banner</b> does too. Dyed before setting down: flies that colour.
       On a settlement: shows its device, one of ${gg}, picked by the settlement's name.</li>
     </ul>
@@ -3090,16 +3090,16 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
       Adjacent pools in foundations of the same top join. Clear the slab first.</li>
       <li>Spring in a pool: overflows its lowest edge, down the slab face (falling at <b>${w(15)} m</b> or more) or into a lower neighbouring pool, then downhill as usual.
       No lower neighbour: it keeps its water.</li>
-      <li>A foundation with no pool blocks water; one poured over a spring stops it. <b>Fill the pool in</b>: trowel, <b>${vi}</b> concrete; stops its spring.</li>
-      <li><b>Aqueduct</b>: takes all a pond's or pool's water elsewhere, ${zn} litres a minute (see Aqueducts).</li>
+      <li>A foundation with no pool blocks water; one poured over a spring stops it. <b>Fill the pool in</b>: trowel, <b>${er}</b> concrete; stops its spring.</li>
+      <li><b>Aqueduct</b>: takes all a pond's or pool's water elsewhere, ${Qe} litres a minute (see Aqueducts).</li>
     </ul>
     ${lx()}
-  `}function lx(){let e=_n.get(`lily`),t=_n.get(`lotus`),n=of.get(t.flower),r=Es.find(t=>t.id===`plant_${e.id}`)?.range??1,i=e=>(e*60).toFixed(1),a=fd.map(e=>e.name.replace(/ slabs$/,``).toLowerCase());return`
+  `}function lx(){let e=Ol.get(`lily`),t=Ol.get(`lotus`),n=of.get(t.flower),r=Oo.find(t=>t.id===`plant_${e.id}`)?.range??1,i=e=>(e*60).toFixed(1),a=fd.map(e=>e.name.replace(/ slabs$/,``).toLowerCase());return`
     <h3>A water garden: stepping stones, a fountain, lilies and lotus</h3>
     <h4>Stepping stones</h4>
     <ul>
       <li><b>Lay stepping stones</b> (trowel in pack): masonry difficulty 12; <b>1</b> cut slab a tile of ${`${a.slice(0,-1).join(`, `)} or ${a[a.length-1]}`} (sets their colour).</li>
-      <li>On shallow water (sea edge, pond, stream-covered ground) where the water at the tile's middle is <b>${w(Nc)} m</b> deep or less (swimming starts at
+      <li>On shallow water (sea edge, pond, stream-covered ground) where the water at the tile's middle is <b>${w(fc)} m</b> deep or less (swimming starts at
       <b>${w(4)} m</b>); on bare ground or flat growth only, never paving, a field or anything standing.</li>
       <li>Walking: <b>${b(av(y.SteppingStones).speed/av(y.Grass).speed)}</b> of grass speed; no wading or swimming whatever the depth around.
       A loaded cart loses ${P(ov(y.SteppingStones))} of its speed.</li>
@@ -3107,24 +3107,24 @@ import{$C as e,$S as t,$_ as n,$a as r,$b as i,$c as a,$n as o,$p as s,$s as ee,
     </ul>
     <h4>Tiered fountain</h4>
     <ul>
-      <li>Masonry: ${B(`make_fountain`)}. <b>A well in every rule</b>: draws <b>${i(Fc)}</b> litres a minute at the least, <b>${i(Fc+As)}</b>
-      at quality (QL) ${G}, up to <b>${v(`fountain`).well} litres</b>. Fill a bucket or waterskin, or drink.</li>
+      <li>Masonry: ${B(`make_fountain`)}. <b>A well in every rule</b>: draws <b>${i(mc)}</b> litres a minute at the least, <b>${i(mc+Mo)}</b>
+      at quality (QL) ${G}, up to <b>${_(`fountain`).well} litres</b>. Fill a bucket or waterskin, or drink.</li>
     </ul>
     <h4>Water lilies and lotus</h4>
     <ul>
-      <li>Botanizing on a tile with or beside still water (sea, pond, pool): <b>${S(e.from).name.toLowerCase()}</b> about 1 find in ${hc(e.from)};
-      <b>${S(t.from).name.toLowerCase()}</b> 1 in ${hc(t.from)}; plus the usual finds.</li>
+      <li>Botanizing on a tile with or beside still water (sea, pond, pool): <b>${S(e.from).name.toLowerCase()}</b> about 1 find in ${fa(e.from)};
+      <b>${S(t.from).name.toLowerCase()}</b> 1 in ${fa(t.from)}; plus the usual finds.</li>
       <li>Plant within ${r} tiles in a pond, pool or the sea's shallows, water <b>${w(2)} to ${w(20)} m</b> deep; never in running water,
       one a tile, not among stepping stones.</li>
-      <li>Leaves at once (in season); <b>roots in ${F(Er)}</b>; then follows the island's year, the same for everybody.</li>
-      <li>Water lily: ${ea(e)}. Lotus: ${ea(t)}.</li>
+      <li>Leaves at once (in season); <b>roots in ${F(ve)}</b>; then follows the island's year, the same for everybody.</li>
+      <li>Water lily: ${yc(e)}. Lotus: ${yc(t)}.</li>
       <li>In ${k(Vp.filter(n=>!e.leaves.includes(n)&&!t.leaves.includes(n)))}: root only, under water; leaves return in
       ${Vp.find(n=>e.leaves.includes(n)&&t.leaves.includes(n))}.</li>
       <li><b>Pick</b> a flower or seed head: gone until the season turns.</li>
-      <li>${Fe(t.flower)} lotus flowers (${Tm(Pd(la,1))} kg) + a bucket of lye: ${la} litres of <b>${n?.primary}</b> dye.
+      <li>${Qo(t.flower)} lotus flowers (${Tm(Pd(Dr,1))} kg) + a bucket of lye: ${Dr} litres of <b>${n?.primary}</b> dye.
       Water lily flowers: no use.</li>
       <li>Seed head: <b>${t.seedCount??0} ${S(t.seed??``).name.toLowerCase()}</b>: plant, or eat: raw ${b(S(t.seed??``).food??0)} of the food bar;
       roasted at a campfire (${V(`roast_lotus_seeds`,t.seed??``)} a handful) ${b(S(`roast_lotus_seeds`).food??0)}.</li>
       <li><b>Pull it up</b>: the root or seed back.</li>
     </ul>
-  `}function ux(e,t){let n=t.trim().toLowerCase();if(!n)return[];let r=e=>{let t=0;for(let r=e.indexOf(n);r>=0;r=e.indexOf(n,r+n.length))t+=1;return t};return e.map(({title:e,body:t},n)=>({i:n,head:r(e.toLowerCase()),all:r(`${e} ${t}`.toLowerCase())})).filter(e=>e.all>0).sort((e,t)=>Number(t.head>0)-Number(e.head>0)||t.all-e.all||e.i-t.i).map(e=>e.i)}function dx(e){i_(e,`help-body`);let t=document.createElement(`div`);Mg(t,Wg(cx()));for(let e of t.querySelectorAll(`table`))e.classList.add(c_.table);let n=[],r=null;for(let e of[...t.childNodes]){if(e instanceof HTMLHeadingElement&&e.tagName===`H3`){r=document.createElement(`section`),r.className=`help-sec`,r.id=`help-${n.length}`,e.classList.add(c_.section),r.append(e),n.push({title:e.textContent??``,el:r});continue}r?r.append(e):(e.nodeType!==Node.TEXT_NODE||(e.textContent??``).trim())&&t.removeChild(e)}let i=document.createElement(`input`);i.type=`search`,i.className=`panel-search rc-field help-search`,i.placeholder=`Search the help…`,i.setAttribute(`aria-label`,`Search the help`);let a=document.createElement(`button`);a.type=`button`,a.className=`help-toc`,a.setAttribute(`aria-controls`,`help-contents`);let o=document.createElement(`nav`);o.className=`help-contents rc-scroll`,o.id=`help-contents`;let s=document.createElement(`div`);s.className=`help-pages rc-scroll`;let ee=document.createElement(`div`);ee.className=`help-count rc-empty`,ee.hidden=!0;let te=e=>{o.hidden=!e,a.setAttribute(`aria-expanded`,String(e))};a.addEventListener(`click`,()=>te(a.getAttribute(`aria-expanded`)!==`true`)),te(!1);let ne=n.map(({title:e,el:t},r)=>{let a=document.createElement(`button`);return a.type=`button`,a.className=`help-link rc-btn`,a.textContent=e,a.addEventListener(`click`,()=>{i.value&&(i.value=``,ie(``)),te(!1),t.scrollIntoView({block:`start`}),t.classList.add(`help-found`),setTimeout(()=>t.classList.remove(`help-found`),1200)}),a.title=`Jump to “${e}” (section ${r+1} of ${n.length})`,a});o.append(...ne);let re=e=>{let t=new Set;for(let e of s.querySelectorAll(`mark.help-mark`))e.parentNode&&t.add(e.parentNode),e.replaceWith(...e.childNodes);for(let e of t)e.normalize();if(e.length<2)return null;for(let{el:t}of n){if(t.hidden)continue;let n=document.createTreeWalker(t,NodeFilter.SHOW_TEXT),r=[];for(let t=n.nextNode();t;t=n.nextNode())t.nodeValue?.toLowerCase().includes(e)&&r.push(t);for(let t of r)for(let n=t.data.toLowerCase().indexOf(e);n>=0;n=t.data.toLowerCase().indexOf(e)){let r=t.splitText(n);t=r.splitText(e.length);let i=document.createElement(`mark`);i.className=`help-mark`,r.replaceWith(i),i.append(r)}}return s.querySelector(`mark.help-mark`)},ie=e=>{let t=e.trim().toLowerCase(),r=0,i=ux(n.map(({title:e,el:t})=>({title:e,body:(t.textContent??``).slice(e.length)})),t);for(let e=0;e<n.length;e+=1){let a=!t||i.includes(e);n[e].el.hidden=!a,ne[e].hidden=!a,a&&(r+=1)}let te=t?[...i,...n.keys()].filter((e,t,n)=>n.indexOf(e)===t):[...n.keys()];s.append(...te.map(e=>n[e].el)),o.append(...te.map(e=>ne[e])),a.textContent=t?`Contents: ${r} of ${n.length} sections`:`Contents: ${n.length} sections`,a.hidden=t!==``&&!r,ee.hidden=!t||r>0,ee.textContent=`Nothing in the help answers to “${e.trim()}”. Esc in the box clears the search.`,s.scrollTop=0;let ie=re(t),ae=ie?.closest(`.help-sec`);if(ie&&ae){let e=s.getBoundingClientRect().top,t=s.offsetHeight/(s.getBoundingClientRect().height||1),n=(ie.getBoundingClientRect().top-ae.getBoundingClientRect().top)*t<s.clientHeight*.6?ae:ie;s.scrollTop=Math.max(0,(n.getBoundingClientRect().top-e)*t-(n===ae?0:40))}return r};i.addEventListener(`input`,()=>ie(i.value)),i.addEventListener(`keydown`,e=>{e.stopPropagation(),e.key===`Escape`&&(i.value=``,ie(``))}),Vg(e),s.append(...n.map(e=>e.el)),ie(``);let ae=xg(`span`,`search`);return ae.append(i),e.replaceChildren(ae,a,o,ee,s),{titles:n.map(e=>e.title),jump:e=>{let t=n.findIndex(t=>t.title===e);t>=0&&ne[t].click()},search:e=>(i.value=e,ie(e)>0)}}export{dx as buildHelp};
+  `}function ux(e,t){let n=t.trim().toLowerCase();if(!n)return[];let r=e=>{let t=0;for(let r=e.indexOf(n);r>=0;r=e.indexOf(n,r+n.length))t+=1;return t};return e.map(({title:e,body:t},n)=>({i:n,head:r(e.toLowerCase()),all:r(`${e} ${t}`.toLowerCase())})).filter(e=>e.all>0).sort((e,t)=>Number(t.head>0)-Number(e.head>0)||t.all-e.all||e.i-t.i).map(e=>e.i)}function dx(e){i_(e,`help-body`);let t=document.createElement(`div`);Mg(t,Wg(cx()));for(let e of t.querySelectorAll(`table`))e.classList.add(c_.table);let n=[],r=null;for(let e of[...t.childNodes]){if(e instanceof HTMLHeadingElement&&e.tagName===`H3`){r=document.createElement(`section`),r.className=`help-sec`,r.id=`help-${n.length}`,e.classList.add(c_.section),r.append(e),n.push({title:e.textContent??``,el:r});continue}r?r.append(e):(e.nodeType!==Node.TEXT_NODE||(e.textContent??``).trim())&&t.removeChild(e)}let i=document.createElement(`input`);i.type=`search`,i.className=`panel-search rc-field help-search`,i.placeholder=`Search the help…`,i.setAttribute(`aria-label`,`Search the help`);let a=document.createElement(`button`);a.type=`button`,a.className=`help-toc`,a.setAttribute(`aria-controls`,`help-contents`);let ee=document.createElement(`nav`);ee.className=`help-contents rc-scroll`,ee.id=`help-contents`;let o=document.createElement(`div`);o.className=`help-pages rc-scroll`;let te=document.createElement(`div`);te.className=`help-count rc-empty`,te.hidden=!0;let s=e=>{ee.hidden=!e,a.setAttribute(`aria-expanded`,String(e))};a.addEventListener(`click`,()=>s(a.getAttribute(`aria-expanded`)!==`true`)),s(!1);let ne=n.map(({title:e,el:t},r)=>{let a=document.createElement(`button`);return a.type=`button`,a.className=`help-link rc-btn`,a.textContent=e,a.addEventListener(`click`,()=>{i.value&&(i.value=``,c(``)),s(!1),t.scrollIntoView({block:`start`}),t.classList.add(`help-found`),setTimeout(()=>t.classList.remove(`help-found`),1200)}),a.title=`Jump to “${e}” (section ${r+1} of ${n.length})`,a});ee.append(...ne);let re=e=>{let t=new Set;for(let e of o.querySelectorAll(`mark.help-mark`))e.parentNode&&t.add(e.parentNode),e.replaceWith(...e.childNodes);for(let e of t)e.normalize();if(e.length<2)return null;for(let{el:t}of n){if(t.hidden)continue;let n=document.createTreeWalker(t,NodeFilter.SHOW_TEXT),r=[];for(let t=n.nextNode();t;t=n.nextNode())t.nodeValue?.toLowerCase().includes(e)&&r.push(t);for(let t of r)for(let n=t.data.toLowerCase().indexOf(e);n>=0;n=t.data.toLowerCase().indexOf(e)){let r=t.splitText(n);t=r.splitText(e.length);let i=document.createElement(`mark`);i.className=`help-mark`,r.replaceWith(i),i.append(r)}}return o.querySelector(`mark.help-mark`)},c=e=>{let t=e.trim().toLowerCase(),r=0,i=ux(n.map(({title:e,el:t})=>({title:e,body:(t.textContent??``).slice(e.length)})),t);for(let e=0;e<n.length;e+=1){let a=!t||i.includes(e);n[e].el.hidden=!a,ne[e].hidden=!a,a&&(r+=1)}let s=t?[...i,...n.keys()].filter((e,t,n)=>n.indexOf(e)===t):[...n.keys()];o.append(...s.map(e=>n[e].el)),ee.append(...s.map(e=>ne[e])),a.textContent=t?`Contents: ${r} of ${n.length} sections`:`Contents: ${n.length} sections`,a.hidden=t!==``&&!r,te.hidden=!t||r>0,te.textContent=`Nothing in the help answers to “${e.trim()}”. Esc in the box clears the search.`,o.scrollTop=0;let c=re(t),l=c?.closest(`.help-sec`);if(c&&l){let e=o.getBoundingClientRect().top,t=o.offsetHeight/(o.getBoundingClientRect().height||1),n=(c.getBoundingClientRect().top-l.getBoundingClientRect().top)*t<o.clientHeight*.6?l:c;o.scrollTop=Math.max(0,(n.getBoundingClientRect().top-e)*t-(n===l?0:40))}return r};i.addEventListener(`input`,()=>c(i.value)),i.addEventListener(`keydown`,e=>{e.stopPropagation(),e.key===`Escape`&&(i.value=``,c(``))}),Vg(e),o.append(...n.map(e=>e.el)),c(``);let l=xg(`span`,`search`);return l.append(i),e.replaceChildren(l,a,ee,te,o),{titles:n.map(e=>e.title),jump:e=>{let t=n.findIndex(t=>t.title===e);t>=0&&ne[t].click()},search:e=>(i.value=e,c(e)>0)}}export{dx as buildHelp};
