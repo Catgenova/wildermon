@@ -1,6 +1,6 @@
 import { FISH } from './fishing';
 import type { Game } from './game';
-import { isBoat } from './furniture';
+import type { FurnitureDef } from './furniture';
 import { METALS } from './metal';
 import { FIRE_COST } from './campfire';
 import { billWords, DEED_DECAY, rarityChance } from './items';
@@ -183,10 +183,11 @@ export const JOURNAL: Chapter[] = [
     goals: [
       { id: 'rod', text: 'Make a fishing rod', met: did('made:fishing_rod') },
       { id: 'perch', text: 'Catch a perch', met: did('fish:perch') },
-      { id: 'boat', text: 'Build a boat', met: (g) => ours(g.furniture.values()).some((f) => isBoat(f)) },
+      // A boat built counts whether it is launched or still in the pack: reported as a sailing boat built and carried, goal unticked.
+      { id: 'boat', text: 'Build a boat', met: (g) => built(g, (d) => !!d.boat) },
       { id: 'allfish', text: 'Catch every kind of fish', hint: FISH.map((f) => f.name.toLowerCase()).join(', '), met: (g) => FISH.every((f) => (g.tally[`fish:${f.id}`] ?? 0) > 0) },
       // Any boat of yours with a sail: a caravel is one too.
-      { id: 'sail', text: 'Build a sailing boat', met: (g) => ours(g.furniture.values()).some((f) => !!FURNITURE_BY_ID.get(f.kind)?.boat?.sail) },
+      { id: 'sail', text: 'Build a sailing boat', met: (g) => built(g, (d) => !!d.boat?.sail) },
       ...WATER_B,
     ],
   },
@@ -314,6 +315,10 @@ export const JOURNAL: Chapter[] = [
  * `mine !== false` rather than `mine === true`, because absent means the game
  * you play by yourself, where everything on the ground is yours.
  */
+/** Whether you have built a piece of a kind: made one (the island's `made:` count, which carrying it keeps), or have one of yours standing. */
+const built = (g: Game, kind: (d: FurnitureDef) => boolean): boolean =>
+  [...FURNITURE_BY_ID.values()].some((d) => kind(d) && (g.tally[`made:${d.id}`] ?? 0) > 0)
+  || ours(g.furniture.values()).some((f) => { const d = FURNITURE_BY_ID.get(f.kind); return !!d && kind(d); });
 const ours = <T extends { mine?: boolean }>(xs: Iterable<T>): T[] =>
   [...xs].filter((x) => x.mine !== false);
 

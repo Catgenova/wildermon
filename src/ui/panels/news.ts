@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // The boat goals on building, not launching (`built` in src/game/journal.ts).
+  {
+    n: 754,
+    day: '2026-12-11',
+    lines: () => [
+      'Fixed: goals "Build a boat" and "Build a sailing boat": tick once the boat is built, launched or still in the pack.',
+    ],
+  },
   // Two goals out of the journal (src/game/journal-b.ts).
   {
     n: 753,

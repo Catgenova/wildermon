@@ -3043,6 +3043,15 @@
     "why": "Each count a new goal reads is noted on the island for whoever does the thing, where it is done (a walk's through journal_move), and for nobody else; each goal is met by its count or by a state of your own and not before; every goal id in the journal is once."
   },
   {
+    "file": "supabase/test/boatgoals.ts",
+    "title": "The boat goals tick on building the boat",
+    "shard": 6,
+    "external": [
+      "typescript"
+    ],
+    "why": "Reported: \"build a sailing boat didnt complete\", with a sailing boat built and carried. Build a boat and Build a sailing boat asked only for one standing; they now tick on one made (the island's made: count) or one of yours standing: a rowing boat made ticks only the first, a sailing boat or a caravel both, somebody else's standing neither."
+  },
+  {
     "file": "supabase/test/goals-c.ts",
     "title": "The island's goals, fighting and faith, people and trade",
     "shard": 6,
