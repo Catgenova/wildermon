@@ -692,21 +692,29 @@ jobs:
           supabase link --project-ref "$PROJECT_REF"
           ask() { echo "== $1"; supabase db query --linked "$2" || echo "::warning::could not read: $1"; }
           kind=${KIND//\'/\'\'}
-          t="with w as (select id from world where id::text like 'f3a88670%'),
-               k as (select id from tree_def where lower(name) = lower('$kind')),
-               tr as (select lt.y, x, get_byte(lt.data, x) as d
-                        from land_tile lt join w on lt.world_id = w.id, generate_series(0, length(lt.tiles) - 1) x
-                       where get_byte(lt.tiles, x) = tile_id('Tree') and tree_species(get_byte(lt.data, x)) = (select id from k))"
-          ask "$KIND: how many, by age" "$t select coalesce(a.name, 'age ' || tree_age(tr.d)) as age, count(*) as trees
-             from tr left join tree_age_def a on a.id = tree_age(tr.d) group by 1 order by 2 desc"
-          ask "$KIND: all of them, their bounds and middle" "$t select count(*) as trees, min(x) as x0, max(x) as x1, min(y) as y0, max(y) as y1,
-             round(avg(x)) as mid_x, round(avg(y)) as mid_y from tr"
-          ask "$KIND: the 64-tile squares with the most" "$t select (x / 64) * 64 as from_x, (y / 64) * 64 as from_y, count(*) as trees,
-             round(avg(x)) as mid_x, round(avg(y)) as mid_y from tr group by 1, 2 order by 3 desc limit 12"
-          ask "$KIND: settlements nearest the thickest square" "$t, top as (select avg(x) as cx, avg(y) as cy from tr
-               group by x / 64, y / 64 order by count(*) desc limit 1)
-             select d.name, d.x, d.y, round(sqrt((d.x - top.cx) ^ 2 + (d.y - top.cy) ^ 2)) as tiles_away
-               from deed d, top where d.world_id::text like 'f3a88670%' order by 4 limit 5"
+          # One pass over the tiles: the species off the tile's byte by hand (`tree_species` asks tree_def every call),
+          # only rows with a tree byte in them, and every figure off that one pass.
+          ask "$KIND: how many by age, bounds and middle, the 64-tile squares with the most, settlements nearest the thickest" "
+            with k as (select id from tree_def where lower(name) = lower('$kind')),
+                 tr as materialized (
+                   select lt.y, x, (get_byte(lt.data, x) >> 4) & 7 as age
+                     from land_tile lt, generate_series(0, length(lt.tiles) - 1) x
+                    where lt.world_id::text like 'f3a88670%' and position('\\x10'::bytea in lt.tiles) > 0
+                      and get_byte(lt.tiles, x) = 16
+                      and ((get_byte(lt.data, x) & 15) | ((get_byte(lt.data, x) >> 7) << 4)) = (select id from k)),
+                 sq as (select (x / 64) * 64 as fx, (y / 64) * 64 as fy, count(*) as n, round(avg(x)) as mx, round(avg(y)) as my
+                          from tr group by 1, 2 order by 3 desc limit 12),
+                 top as (select mx, my from sq limit 1)
+            select jsonb_pretty(jsonb_build_object(
+              'trees', (select count(*) from tr),
+              'by_age', (select jsonb_object_agg(coalesce(a.name, 'age ' || n.age), n.c) from (select age, count(*) c from tr group by 1) n
+                         left join tree_age_def a on a.id = n.age),
+              'bounds', (select jsonb_build_object('x0', min(x), 'x1', max(x), 'y0', min(y), 'y1', max(y), 'mid_x', round(avg(x)), 'mid_y', round(avg(y))) from tr),
+              'squares', (select jsonb_agg(jsonb_build_object('from', fx || ',' || fy, 'trees', n, 'mid', mx || ',' || my)) from sq),
+              'near_thickest', (select jsonb_agg(jsonb_build_object('deed', n.name, 'at', n.x || ',' || n.y, 'tiles_away', n.away) order by n.away)
+                                 from (select d.name, d.x, d.y, round(sqrt((d.x - top.mx) ^ 2 + (d.y - top.my) ^ 2)) as away
+                                         from deed d, top where d.world_id::text like 'f3a88670%' order by 4 limit 5) n),
+              'island_size', (select size from world where id::text like 'f3a88670%')))"
 
       - name: Rings to jewellery 99
         # The `rings_for` input: the player's jewellery now, what goes on its gains (`skill_mult`: knacks, worn jewels,
