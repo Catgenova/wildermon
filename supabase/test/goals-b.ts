@@ -335,7 +335,7 @@ const tallied: Record<string, Record<string, number>> = {
   grapes: { grapes: n('grapes') }, fruits: { 'fruit:apple': 1, 'fruit:cherry': 1, 'fruit:olive': 1, 'fruit:pear': 1 },
   cheese: { 'made:cheese': 1 }, milked: { 'milked:cudda': n('milked:cudda') }, sheared: { sheared: n('sheared') },
   dishes: Object.fromEntries(DISHES.slice(0, 10).map((d) => [`made:${d}`, 1])),
-  roundisle: { circled: n('circled') }, volcano: { 'landed:dragon': n('landed:dragon') },
+  volcano: { 'landed:dragon': n('landed:dragon') },
   reeds: { reeds: n('reeds') }, sailed: { sailed: 1000 }, cartbridge: { cartbridge: n('cartbridge') },
   waters: { 'fished:sea': n('fished:sea'), 'fished:pond': n('fished:pond') },
 };
@@ -414,14 +414,14 @@ for (const [id, kind, fill] of [['larder', 'larder', 'bread'], ['fishpond', 'fis
 {
   const g = fresh();
   Object.assign(g.tally, bea);
-  const want = ['tinted', 'signed', 'charted', 'melted', 'grapes', 'milked', 'sheared', 'roundisle', 'volcano', 'reeds', 'cartbridge', 'waters', 'bricks'];
+  const want = ['tinted', 'signed', 'charted', 'melted', 'grapes', 'milked', 'sheared', 'volcano', 'reeds', 'cartbridge', 'waters', 'bricks'];
   const miss = want.filter((id) => !goal(id).met(g));
   check('the island\'s counts as sent meet their goals', miss.length === 0, miss.join(', '));
 }
 
 // Every count these goals read is noted somewhere on the island.
 const keys = ['sheared', 'milked:', 'improved70', 'melted', 'fired:', 'dyed:', 'harvest:', 'fruit:', 'reeds', 'flowers:', 'skep:', 'grapes',
-  'charted', 'signed', 'fished:', 'sailed', 'circled', 'landed:dragon', 'cartbridge', 'made:'];
+  'charted', 'signed', 'fished:', 'sailed', 'landed:dragon', 'cartbridge', 'made:'];
 const defs = psql(`select string_agg(pg_get_functiondef(p.oid), ' ') from pg_proc p join pg_namespace n on n.oid = p.pronamespace
   where n.nspname = 'public' and p.prokind = 'f' and pg_get_functiondef(p.oid) like '%journal_note%'`);
 const unnoted = keys.filter((k) => !defs.includes(`'${k}'`));

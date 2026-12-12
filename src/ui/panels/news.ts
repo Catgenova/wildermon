@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // A goal out of the journal (src/game/journal-b.ts).
+  {
+    n: 755,
+    day: '2026-12-12',
+    lines: () => [
+      'Removed: journal goal "Sail round the island".',
+    ],
+  },
   // The boat goals on building, not launching (`built` in src/game/journal.ts).
   {
     n: 754,

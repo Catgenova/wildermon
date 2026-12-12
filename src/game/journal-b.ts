@@ -215,10 +215,6 @@ export const LAND_B: Goal[] = [
 
 export const WATER_B: Goal[] = [
   {
-    id: 'roundisle', text: 'Sail round the island', hint: 'One boat, all the way round', met: did('circled'),
-    how: 'Take the helm of a boat of any kind and keep the land on one side until you have gone right round. Another boat starts over.',
-  },
-  {
     id: 'volcano', text: `Land on ${DRAGON_ISLE}`, met: did('landed:dragon'),
     how: `Sail north to ${DRAGON_ISLE} and step ashore on your own feet.`,
   },
