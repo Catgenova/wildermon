@@ -176,7 +176,9 @@ check('and says it in the same sentence the island says',
  * runs that rolled one (live run 1115); the knack is not what these ask about
  * and is left out on both sides.
  */
-const KNACK_SAID = 'You have a knack for';
+// How a knack is told on both sides (`earnKnacks`, `earn_knacks`): "Knack: mind logic, skill gain +10%." -- it was
+// "You have a knack for ...", and the line that left it out stopped matching (live run of 24a0652d).
+const KNACK_SAID = 'Knack: ';
 const CREEP = 0.05;
 const isleMind = (at: number): string => {
   const out = psql(`
