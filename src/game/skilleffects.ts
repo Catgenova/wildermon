@@ -284,7 +284,7 @@ function buildEffects(): Record<string, SkillEffect[]> {
       { label: 'Closest to the wind', at: (g) => noGoDegrees(g.skills.get(SAILING)), say: (v) => `${Math.round(v)}°`, note: `${RIGGING_CLOSER}° closer with a rigging set` },
       { label: 'Beam reach speed', at: (g) => beamPace(g.skills.get(SAILING)), say: ofLevel(0) },
       { label: 'Turn through the wind', at: (g) => tackSecs(g.skills.get(SAILING)), say: (v) => `${v.toFixed(1)} s at ×${TACK_PACE} speed` },
-      { label: 'Hold of the boat at your helm', at: (g) => cargoRoom(g.skills.get(SAILING)), say: ofLevel(0) },
+      { label: 'Hold of a boat you take the helm of, kept by the boat', at: (g) => cargoRoom(g.skills.get(SAILING)), say: ofLevel(0) },
       { label: 'Hull damage in a gale', at: (g) => (g.skills.get(SAILING) < GALE_SAFE_AT ? 1 : 0), say: (v) => (v ? `1 per ${GALE_TILES_PER_DAMAGE} tiles` : 'none'), note: `Wind over ${GALE}` },
     ],
     fighting: [

@@ -24,6 +24,8 @@ import { pointAt, NO_GO } from '../../src/game/wind';
 import { FISH } from '../../src/game/fishing';
 import { sailingPace } from '../../src/game/travel';
 import { psql, check, finish } from './harness';
+import { Game } from '../../src/game/game';
+import { furnitureCapacity } from '../../src/game/furniture';
 
 const near = (a: number, b: number, eps = 1e-6): boolean => Math.abs(a - b) <= eps;
 const LEVELS = [1, 30, 50, 99, 100, 120];
@@ -143,8 +145,11 @@ begin
   update placed set mark = jsonb_build_object(rig_mark(), 1, sails_mark(), sail_ql_pace(80)) where id = v_sail;
   insert into said values ('RIGGED', travel_speed(w, u) || '|' || a);
   update placed set mark = null where id = v_sail;
+  -- Her hold at the helm; kept by her once the helm is let go (boat_keeps_cargo); and her own, the kept room taken off.
   insert into said select 'HOLD', furniture_capacity(p) || '|-' from placed p where p.id = v_sail;
   update placed set driver = null where id = v_sail;
+  update said set v = v || '|' || (select furniture_capacity(p) from placed p where p.id = v_sail) where k = 'HOLD';
+  update placed set state = coalesce(state, '{}'::jsonb) - 'cargo' where id = v_sail;
   update said set v = v || '|' || (select furniture_capacity(p) from placed p where p.id = v_sail) where k = 'HOLD';
   update placed set driver = u where id = v_sail;
 
@@ -244,8 +249,9 @@ check('a sailing hull\'s top speed at the helm: Sailing\'s pace and a reach as i
   num('TOP', 1) > 0 && near(num('TOP') / num('TOP', 1), (sailingPace(100) * beamPace(100)) / (sailingPace(1) * beamPace(1)), 1e-9), get('TOP'));
 check(`rigged and sailed at QL 80: ×${1 + RIGGING_PACE} and ×${sailQlPace(80)}`,
   near(num('RIGGED') / num('RIGGED', 1), (1 + RIGGING_PACE) * sailQlPace(80), 1e-9), get('RIGGED'));
-check(`the hold of a boat at a helm of Sailing 100 is ×${cargoRoom(100)} of hers with nobody at it`,
-  num('HOLD', 2) > 0 && Math.abs(num('HOLD') - num('HOLD', 2) * cargoRoom(100)) <= 1, get('HOLD'));
+check(`the hold of a boat at a helm of Sailing 100 is ×${cargoRoom(100)} of her own`,
+  num('HOLD', 3) > 0 && Math.abs(num('HOLD') - num('HOLD', 3) * cargoRoom(100)) <= 1, get('HOLD'));
+check('and she keeps it with nobody at the helm', num('HOLD', 2) === num('HOLD'), get('HOLD'));
 check('a rigging set: needed, fitted once, used up, to a sailing hull only',
   get('NOSET') === SAIL_SAID.noSet && get('SET') === 'ALLOWED' && part('FITTED', 0) === '1' && part('FITTED', 1) === '0'
     && part('FITTED', 2).includes('Rigging fitted: sailing boat.') && get('AGAIN') === SAIL_SAID.rigged && get('ROWRIG') === SAIL_SAID.noSail,
@@ -273,5 +279,15 @@ check('a line from a boat over deep water, and only there, is cast over deep wat
     `${get('SOUNDED')} / ${get('ASHORESOUND')}`);
 }
 check(`a gale is wind over ${GALE}`, Number(psql('select gale()')) === GALE && psql('select is_gale(0.71)::text || is_gale(0.7)::text') === 'truefalse');
+
+// And the browser's hold the same: a boat that has kept a Sailing 100 helm's room holds it with nobody at her helm (`keptCargo`).
+{
+  const g = Game.create(4271, 64);
+  const boat = g.addFurniture('sailing_boat', g.spawn.x + 6, g.spawn.y, 0, 0, 50);
+  const own = furnitureCapacity(boat);
+  boat.keptCargo = cargoRoom(100);
+  check(`the browser's: ${own} of her own, ${furnitureCapacity(boat)} kept, the island's (${get('HOLD')})`,
+    own === num('HOLD', 3) && furnitureCapacity(boat) === num('HOLD', 2) && !boat.driven, `${own} / ${furnitureCapacity(boat)}`);
+}
 
 finish('Sailing');

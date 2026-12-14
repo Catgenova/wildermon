@@ -443,7 +443,7 @@ function sailHelp(): string {
       ${tackSecs(100)} s at 100.</li>
       <li>Gale: wind over ${GALE}. Below Sailing ${GALE_SAFE_AT} a hull takes 1 damage per ${GALE_TILES_PER_DAMAGE} tiles sailed or rowed in one. A rowing boat does not put out in a gale.</li>
       <li>Training: per tile at the helm; a gale tile ×${GALE_LEARN}, a close-hauled tile ×${CLOSE_LEARN}.</li>
-      <li>Hold of the boat at your helm: ×${cargoRoom(100)} at Sailing 100 (×(1 + ${CARGO_TOP} × Sailing ÷ 100), in whole things).</li>
+      <li>Hold of a boat you take the helm of: ×${cargoRoom(100)} at Sailing 100 (×(1 + ${CARGO_TOP} × Sailing ÷ 100), in whole things). Kept by the boat: the most any helm has made of it, with nobody at the helm too.</li>
       <li><b>Rigging set</b> (${bill(`make_${RIGGING_SET}`)}): <b>Fit the rigging</b> to a sailing boat or caravel: speed +${percent(RIGGING_PACE)}, ${RIGGING_CLOSER}° closer to the wind.</li>
       <li>Sails: the QL of the sailcloth they were made of: speed +${percent(SAIL_QL_TOP)} at QL 100, in proportion below.</li>
       <li>From a boat over water deeper than ${metres(DEEP_WATER)} m: a line brings up only ${listed(deepFish.map((f) => `${f.name.toLowerCase()} (${metres(f.depth)} m, fishing ${f.level})`))};

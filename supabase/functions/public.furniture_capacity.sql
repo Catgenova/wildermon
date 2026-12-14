@@ -7,8 +7,11 @@ CREATE OR REPLACE FUNCTION public.furniture_capacity(p placed)
 AS $function$
 begin
   return (
-select r.v + case when p.driver is not null and is_boat(p)
-                  then floor(r.v * (cargo_room(skill_of(p.world_id, p.driver, sailing_skill())) - 1))::int else 0 end
+select r.v + case when is_boat(p)
+                  then floor(r.v * (greatest(coalesce((p.state->>'cargo')::double precision, 1),
+                                             case when p.driver is not null then cargo_room(skill_of(p.world_id, p.driver, sailing_skill())) else 1 end)
+                                    - 1))::int
+                  else 0 end
   from (select room_for(coalesce((select coalesce(capacity, hive, pond, 0) from furniture_def where id = p.sub), 0)
           * mat_hold(p.material) * mark_of(p.mark, 'hold') * room_mul(p.enchant), p.rare) as v offset 0) r
   );

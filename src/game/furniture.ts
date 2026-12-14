@@ -838,6 +838,11 @@ export interface PlacedFurniture {
   /** A boat's hold, as a share of its own, by the Sailing of whoever here has her helm (`cargoRoom`, `sailing.ts`); unsaid, its own. */
   cargo?: number;
   /**
+   * And the most any helm has made of it, which the boat keeps (the island's `placed.state -> cargo`): her hold stays
+   * as big as it was filled to with nobody at the helm. Asked for: "Make the extra room belong to the boat".
+   */
+  keptCargo?: number;
+  /**
    * Whose this is, on an island. Absent in the game you play by yourself,
    * where everything on the ground is yours because there is only you.
    */
@@ -1120,8 +1125,10 @@ export const furnitureSpare = (f: PlacedFurniture): number => Math.max(0, furnit
 // And more for a Deep Hold, a True Axle or a Bag of Holding set into it (`roomMul`), in all three measures.
 export const furnitureCapacity = (f: PlacedFurniture): number => {
   const own = roomFor((furnitureDef(f.kind).capacity ?? furnitureDef(f.kind).hive ?? furnitureDef(f.kind).pond ?? 0) * matOf(f.material).hold * markOf(f, 'hold') * roomMul(f), f);
-  // And a boat's hold, the share more the Sailing at her helm makes in whole things (`cargoRoom`), while there is a helm to say so.
-  return own + (f.driven ? Math.floor(own * ((f.cargo ?? 1) - 1)) : 0);
+  // And a boat's hold, the share more the Sailing at her helm makes in whole things (`cargoRoom`): the most any helm has
+  // made of it, which she keeps (`keptCargo`), or yours at her helm now if that is more.
+  const more = Math.max(f.keptCargo ?? 1, f.driven ? f.cargo ?? 1 : 1);
+  return own + (more > 1 ? Math.floor(own * (more - 1)) : 0);
 };
 /** Kilograms it holds, for a piece measured that way. Nought for the rest. */
 export const furnitureHeft = (f: PlacedFurniture): number =>

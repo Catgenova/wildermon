@@ -9428,6 +9428,8 @@ export class Game {
           ...(adornFrom(r.garden) ? { adorn: adornFrom(r.garden) } : {}),
           // When a skep was set down or last emptied, which what it has made is worked out from (`bees.ts`).
           ...(typeof r.state?.skep_at === 'number' ? { skepAt: r.state.skep_at } : {}),
+          // A boat's hold as the best helm she has had made it, which she keeps (`keptCargo`).
+          ...(typeof r.state?.cargo === 'number' ? { keptCargo: r.state.cargo } : {}),
           // An outcropping's swings left before it breaks (`outcrops.ts`).
           ...(typeof r.state?.uses === 'number' ? { uses: r.state.uses } : {}),
           /*
