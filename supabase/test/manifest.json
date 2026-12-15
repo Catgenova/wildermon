@@ -3061,6 +3061,15 @@
     "why": "Reported: the goal did not tick when wine was made. Grape wine counts as brew:grape_wine and the goal asked only for brew:wine (cherries); either counts now, and three brews do not."
   },
   {
+    "file": "supabase/test/goalparts.ts",
+    "title": "Goal parts are told in the chat",
+    "shard": 6,
+    "external": [
+      "typescript"
+    ],
+    "why": "Asked for: a chat line as each part of a goal of several parts is done (Journal: <goal>: 3 of 4.). Nothing said for what is done on coming ashore or in the settling seconds after, nor for a part counted again or a count that falls and rises back; the whole goal keeps its own line."
+  },
+  {
     "file": "supabase/test/goals-c.ts",
     "title": "The island's goals, fighting and faith, people and trade",
     "shard": 6,

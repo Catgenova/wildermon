@@ -1,5 +1,5 @@
 import type { Game } from '../../game/game';
-import { ALL_GOALS, JOURNAL, chapterOf, nextGoals } from '../../game/journal';
+import { ALL_GOALS, JOURNAL, chapterOf, nextGoals, type Goal } from '../../game/journal';
 import type { UIWindow } from '../windows';
 import { LedgerPanel } from './ledger';
 import { NewsPanel } from './news';
@@ -35,6 +35,8 @@ export class JournalPanel {
   private readonly rows = new Map<string, HTMLButtonElement>();
   /** Each goal's how-to, under its row, shown while the row is opened. */
   private readonly hows = new Map<string, HTMLDivElement>();
+  /** The goals with parts, and the note on each row that counts them. */
+  private readonly partNotes = new Map<string, { goal: Goal; note: HTMLSpanElement }>();
   private readonly allBtn: HTMLButtonElement;
   private readonly count: HTMLDivElement;
   private readonly next: HTMLDivElement;
@@ -150,7 +152,10 @@ export class JournalPanel {
         const fold = document.createElement('span');
         fold.className = 'goal-fold';
         fold.setAttribute('aria-hidden', 'true');
-        row.append(tick, text, hint, fold);
+        const parts = document.createElement('span');
+        parts.className = 'skill-note goal-parts';
+        if (goal.parts) this.partNotes.set(goal.id, { goal, note: parts });
+        row.append(tick, text, parts, hint, fold);
         const how = document.createElement('div');
         how.className = 'goal-how';
         how.id = `goal-how-${goal.id}`;
@@ -235,6 +240,18 @@ export class JournalPanel {
       meaning(row, met ? 'good' : null);
       const tick = row.firstElementChild as HTMLElement;
       tick.textContent = met ? '✔' : '·';
+    }
+    for (const [id, { goal, note }] of this.partNotes) {
+      let said = '';
+      if (!done.has(id)) {
+        try {
+          const [n, of] = goal.parts!(this.game);
+          said = `${n}/${of}`;
+        } catch {
+          said = '';
+        }
+      }
+      note.textContent = said;
     }
     this.count.textContent = `${done.size}/${ALL_GOALS.length} done · click a goal for how`;
     this.sayAll();

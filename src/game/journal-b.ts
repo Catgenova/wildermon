@@ -1,4 +1,5 @@
 import type { Goal } from './journal';
+import { eachOf, eachTest, upTo } from './journal-parts';
 import type { Game } from './game';
 import { CROP_LIST } from './farming';
 import { FURNITURE_BY_ID, furnitureCapacity, furnitureUnits } from './furniture';
@@ -122,7 +123,7 @@ export const CRAFTS_B: Goal[] = [
   },
   {
     id: 'metalsuit', text: 'Wear a full suit of metal armour', hint: `Chain or plate: ${listed(SUIT_SLOTS)}`,
-    met: (g) => SUIT_SLOTS.every((sl) => metalArmour(g.worn(sl)?.id)),
+    ...eachTest(SUIT_SLOTS, (g, sl) => metalArmour(g.worn(sl)?.id)),
     how: 'Pour each piece\'s mould at a smelter and smith it at an anvil (chainsmithing or platesmithing). Right-click each: "Wear". Chain and plate mix.',
   },
   {
@@ -131,7 +132,7 @@ export const CRAFTS_B: Goal[] = [
   },
   {
     id: 'improve70', text: `Improve ${IMPROVED_ITEMS} items to QL ${IMPROVED_TO}`, hint: `Each counts once, on the pass that takes it past QL ${IMPROVED_TO}`,
-    met: did('improved70', IMPROVED_ITEMS),
+    ...upTo(IMPROVED_ITEMS, (g) => g.tally.improved70 ?? 0),
     how: `Inventory: "Improve" an item until a pass of yours takes it to QL ${IMPROVED_TO} or past. Items made or bought at QL ${IMPROVED_TO}+ do not count.`,
   },
   {
@@ -148,17 +149,17 @@ export const CRAFTS_B: Goal[] = [
 export const LAND_B: Goal[] = [
   {
     id: 'crops', text: 'Harvest every crop', hint: listed(CROP_LIST.map((c) => c.name.toLowerCase())),
-    met: (g) => CROP_LIST.every((c) => (g.tally[`harvest:${c.produce}`] ?? 0) > 0),
+    ...eachOf(CROP_LIST.map((c) => `harvest:${c.produce}`)),
     how: 'Sow each on a tilled field or in a planter and "Harvest" it ripe. Seeds: "Forage" and "Botanize".',
   },
   {
     id: 'flowers', text: `Pick wildflowers in ${listed(FLOWER_SEASONS)}`,
-    met: (g) => FLOWER_SEASONS.every((s) => (g.tally[`flowers:${s}`] ?? 0) > 0),
+    ...eachOf(FLOWER_SEASONS.map((s) => `flowers:${s}`)),
     how: 'Right-click grass in flower: "Pick flowers". A tile is picked bare until the next spring.',
   },
   {
     id: 'skepyear', text: `Take honey from a skep in ${listed(SKEP_SEASONS)}`,
-    met: (g) => SKEP_SEASONS.every((s) => (g.tally[`skep:${s}`] ?? 0) > 0),
+    ...eachOf(SKEP_SEASONS.map((s) => `skep:${s}`)),
     how: `Set a skep down near wildflowers. "Take honey" once it holds one, in each season. Nothing made in ${SKEP_IDLE}.`,
   },
   {
@@ -167,7 +168,7 @@ export const LAND_B: Goal[] = [
   },
   {
     id: 'fruits', text: `Pick ${FRUIT_KINDS} kinds of fruit`, hint: listed(FRUITS.map((f) => f.replace(/_/g, ' '))),
-    met: (g) => kinds(g, FRUITS.map((f) => `fruit:${f}`)) >= FRUIT_KINDS,
+    ...upTo(FRUIT_KINDS, (g) => kinds(g, FRUITS.map((f) => `fruit:${f}`))),
     how: 'Right-click a fruit tree in season: "Pick fruit". Each kind of tree its own season; Examine says when.',
   },
   {
@@ -199,7 +200,7 @@ export const LAND_B: Goal[] = [
     },
   },
   {
-    id: 'dishes', text: `Cook ${DISH_KINDS} different dishes`, met: (g) => kinds(g, [...DISHES].map((id) => `made:${id}`)) >= DISH_KINDS,
+    id: 'dishes', text: `Cook ${DISH_KINDS} different dishes`, ...upTo(DISH_KINDS, (g) => kinds(g, [...DISHES].map((id) => `made:${id}`))),
     how: 'At a lit campfire or oven, Crafting (R) lists what cooks there. Each different dish counts once.',
   },
   {

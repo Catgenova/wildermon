@@ -10,6 +10,7 @@
  */
 import type { Game } from './game';
 import type { Goal } from './journal';
+import { upTo } from './journal-parts';
 import type { Creature, GatherKind, SpeciesDef } from './creatures';
 import { MUTATION_ODDS, PEDIGREE_MOST, stageSlots, TRAIT_SLOTS } from './traits';
 import { AURA_FORM_ODDS, COLOUR_FORM_ODDS, FORM_PASS, SIZE_FORM_ODDS } from './wildforms';
@@ -138,14 +139,14 @@ export const WILDERMON_A: Goal[] = [
     id: 'topkept',
     get text() { return late(() => `Keep ${TOP_KEPT} stage-${lastStage()} wildermon at once`); },
     get how() { return late(() => `Wildermon at level ${C().EVOLVE_AT[C().EVOLVE_AT.length - 1]} or more of kinds that evolve, all yours at once: following you, working, at a post or in a wildermon crate.`); },
-    met: (g) => g.creatures.yours().filter((c) => C().stageOf(c) === C().EVOLVE_AT.length).length >= TOP_KEPT,
+    ...upTo(TOP_KEPT, (g) => g.creatures.yours().filter((c) => C().stageOf(c) === C().EVOLVE_AT.length).length),
   },
   {
     id: 'slots',
     get text() { return late(() => `Fill all ${mostSlots()} trait slots on one wildermon`); },
     get hint() { return late(() => `${TRAIT_SLOTS} at stage 1, one more at each stage after`); },
     get how() { return late(() => `A wildermon of a kind that evolves gains a trait slot at each stage, drawn as it evolves, up to ${mostSlots()} at stage ${lastStage()}. Its card lists its traits; an ancient lamp fills an empty slot.`); },
-    met: (g) => g.creatures.yours().some((c) => c.traits.length >= mostSlots()),
+    ...upTo(mostSlots, (g) => Math.max(0, ...g.creatures.yours().map((c) => c.traits.length))),
   },
   {
     id: 'mutation',
@@ -210,7 +211,7 @@ export const WILDERMON_A: Goal[] = [
     id: 'geared',
     get text() { return late(() => `Fit ${listed(GEAR_SLOTS.map((s) => `${gearA(s)}${s}`))} on one wildermon`); },
     get how() { return late(() => `In Crafting (R), make each in the size of the wildermon's bed (on its card); then on the wildermon: ${listed(GEAR_SLOTS.map((s) => `"Fit ${gearA(s)}wildermon ${s}"`))}.`); },
-    met: (g) => g.creatures.yours().some((c) => GEAR_SLOTS.every((s) => !!c.gear?.[s])),
+    ...upTo(GEAR_SLOTS.length, (g) => Math.max(0, ...g.creatures.yours().map((c) => GEAR_SLOTS.filter((s) => !!c.gear?.[s]).length))),
   },
   {
     id: 'mirror',
@@ -235,7 +236,7 @@ export const WILDERMON_A: Goal[] = [
     get text() { return late(() => `Keep ${DEED().workersAt(DEED().most)} wildermon working on your settlement at once`); },
     get hint() { return late(() => `The most a level ${DEED().most} settlement takes`); },
     get how() { return late(() => `Raise your settlement to level ${DEED().most}, then "Assign to settlement" on ${DEED().workersAt(DEED().most)} tamed wildermon. Work posts do not count.`); },
-    met: (g) => g.creatures.workers().length >= DEED().workersAt(DEED().most),
+    ...upTo(() => DEED().workersAt(DEED().most), (g) => g.creatures.workers().length),
   },
   {
     id: 'trade50',

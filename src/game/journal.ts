@@ -14,6 +14,7 @@ import { capital, fill, listed } from './words';
 import { REACH_FORCE } from './wind';
 import { FIRST_WILDERMON, STANDING_A, WILDERMON_A } from './journal-a';
 import { CRAFTS_B, LAND_B, WATER_B } from './journal-b';
+import { eachOf, eachTest, type Parts, upTo } from './journal-parts';
 
 /**
  * A journal of goals. There is a great deal to do on this island and nothing
@@ -38,6 +39,8 @@ export interface Goal {
    */
   how?: string;
   met: (g: Game) => boolean;
+  /** For a goal of several parts: how many are done, of how many (`journal-parts.ts`). */
+  parts?: Parts;
 }
 
 export interface Chapter {
@@ -175,7 +178,7 @@ export const JOURNAL: Chapter[] = [
       { id: 'oil', text: 'Press olive oil', met: did('made:olive_oil') },
       { id: 'brew', text: 'Start a brew in a barrel', met: did('brew') },
       // Wine of cherries or of grapes: reported as grape wine brewed and the goal unticked.
-      { id: 'fourbrews', text: 'Brew ale, cider, mead and wine', met: (g) => [['ale'], ['cider'], ['mead'], ['wine', 'grape_wine']].every((bs) => bs.some((b) => (g.tally[`brew:${b}`] ?? 0) > 0)) },
+      { id: 'fourbrews', text: 'Brew ale, cider, mead and wine', ...eachOf(['brew:ale', 'brew:cider', 'brew:mead', ['brew:wine', 'brew:grape_wine']]) },
       ...LAND_B,
     ],
   },
@@ -186,7 +189,7 @@ export const JOURNAL: Chapter[] = [
       { id: 'perch', text: 'Catch a perch', met: did('fish:perch') },
       // A boat built counts whether it is launched or still in the pack: reported as a sailing boat built and carried, goal unticked.
       { id: 'boat', text: 'Build a boat', met: (g) => built(g, (d) => !!d.boat) },
-      { id: 'allfish', text: 'Catch every kind of fish', hint: FISH.map((f) => f.name.toLowerCase()).join(', '), met: (g) => FISH.every((f) => (g.tally[`fish:${f.id}`] ?? 0) > 0) },
+      { id: 'allfish', text: 'Catch every kind of fish', hint: FISH.map((f) => f.name.toLowerCase()).join(', '), ...eachOf(FISH.map((f) => `fish:${f.id}`)) },
       // Any boat of yours with a sail: a caravel is one too.
       { id: 'sail', text: 'Build a sailing boat', met: (g) => built(g, (d) => !!d.boat?.sail) },
       ...WATER_B,
@@ -197,7 +200,7 @@ export const JOURNAL: Chapter[] = [
     name: 'The wildermon',
     goals: [
       { id: 'work', text: 'Set a wildermon to work on your settlement', met: (g) => g.creatures.working().filter((c) => c.mine !== false).length > 0 },
-      { id: 'five', text: 'Keep five species of wildermon at once', met: (g) => kept(g) >= 5 },
+      { id: 'five', text: 'Keep five species of wildermon at once', ...upTo(5, kept) },
       { id: 'ride', text: 'Saddle a wildermon and ride it', met: did('mounted') },
       // A whole team in its yokes, as the island counts it: the wagon's was read off the creatures in view, and a yoke of anything ticked the cart.
       { id: 'cart', text: 'Hitch a team to a large cart', met: did('team:large_cart') },
@@ -238,7 +241,7 @@ export const JOURNAL: Chapter[] = [
       { id: 'ogre', text: 'Kill an ogre', met: did('slew:ogre') },
       { id: 'dragon', text: 'Kill a dragon', hint: 'Only one on the island', met: did('slew:dragon') },
       { id: 'hoard', text: 'Open a hoard', hint: 'Dig with a treasure map, or butcher a dragon', met: did('hoard') },
-      { id: 'scaled', text: 'Wear a full suit of dragon scale armour', met: (g) => ['head', 'chest', 'shawl', 'legs', 'feet'].every((sl) => g.worn(sl as never)?.id.startsWith('scale_')) },
+      { id: 'scaled', text: 'Wear a full suit of dragon scale armour', ...eachTest(['head', 'chest', 'shawl', 'legs', 'feet'], (g, sl) => !!g.worn(sl as never)?.id.startsWith('scale_')) },
       { id: 'composite', text: 'Make a composite bow', hint: 'Tusk and sinew: orc or ogre', met: did('made:composite_bow') },
       { id: 'bridged', text: 'Build a bridge', hint: 'Plan from one bank to the other', met: did('bridged') },
       { id: 'reach', text: 'Sail a beam reach in a fresh wind', hint: `Wind from the side, force ${REACH_FORCE} or more`, met: did('reach') },
@@ -268,7 +271,7 @@ export const JOURNAL: Chapter[] = [
        * every building in view, which keeps no builder, so a neighbour's
        * house finished yours; and a storey was only planned, not built.
        */
-      { id: 'house', text: 'Finish four walls of a building', met: did('walled', 4) },
+      { id: 'house', text: 'Finish four walls of a building', ...upTo(4, (g) => g.tally.walled ?? 0) },
       { id: 'storey', text: 'Build a second storey', met: did('storey') },
       // A settlement you founded: a citizen of somebody else's was handed both of these, and the stake.
       { id: 'deed3', text: 'Raise your settlement to level 3', met: (g) => founded(g) && g.deedLevel >= 3 },
@@ -286,7 +289,7 @@ export const JOURNAL: Chapter[] = [
     goals: [
       { id: 'fifty', text: 'Reach 50 in any skill', met: (g) => g.skills.values.size > 0 && [...g.skills.values.values()].some((v) => v >= 50) },
       { id: 'ninety', text: 'Reach 90 in any skill', met: (g) => [...g.skills.values.values()].some((v) => v >= 90) },
-      { id: 'fivetrades', text: 'Reach 30 in five skills', met: (g) => [...g.skills.values.values()].filter((v) => v >= 30).length >= 5 },
+      { id: 'fivetrades', text: 'Reach 30 in five skills', ...upTo(5, (g) => [...g.skills.values.values()].filter((v) => v >= 30).length) },
       { id: 'fantastic', text: 'Make a fantastic item', hint: `Chance per item: ${+(rarityChance(3) * 100).toFixed(2)}%`, met: did('fantastic') },
       { id: 'hundred', text: `Reach ${LEGEND_AT} in any skill`, met: (g) => [...g.skills.values.values()].some((v) => v >= LEGEND_AT) },
       { id: 'dressed', text: 'Dress a wound with cloth', met: did('dressed') },
@@ -299,7 +302,7 @@ export const JOURNAL: Chapter[] = [
       { id: 'title', text: 'Earn a title', hint: `Reach ${TITLE_STEPS[0]} in a skill that has titles`, met: (g) => g.player.titles.length > 0 },
       { id: 'master', text: 'Earn a master title', hint: `Reach ${MASTER_AT} in a skill that has titles`, met: (g) => g.player.titles.some((t) => TITLE_STEPS.some((at) => at >= MASTER_AT && t.endsWith(`:${at}`))) },
       { id: 'knack', text: 'Gain a knack', hint: `Chance per action: ${+(100 / KNACK_ODDS).toFixed(2)}%, in any skill`, met: did('knack') },
-      { id: 'knack5', text: `Gain ${KNACK_CAP} knacks in one skill`, met: (g) => Object.values(g.player.knacks).some((n) => n >= KNACK_CAP) },
+      { id: 'knack5', text: `Gain ${KNACK_CAP} knacks in one skill`, ...upTo(KNACK_CAP, (g) => Math.max(0, ...Object.values(g.player.knacks))) },
     ],
   },
 ];

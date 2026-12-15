@@ -451,6 +451,15 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // A goal of several parts says each part done (`Goal.parts`, `Game.tellParts`).
+  {
+    n: 758,
+    day: '2026-12-15',
+    lines: () => [
+      `New: goals of several parts (${ALL_GOALS.filter((g) => g.parts).length} of them) say each part done in the chat: "Journal: <goal>: 3 of 4."`,
+      'Goals page: those goals show their count done, e.g. 3/4.',
+    ],
+  },
   // Grape wine counts for the four brews goal (src/game/journal.ts).
   {
     n: 757,

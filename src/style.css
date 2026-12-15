@@ -1157,6 +1157,10 @@ button.goal-row:focus-visible {
   margin-right: 4px;
 }
 
+.goal-parts:empty {
+  display: none;
+}
+
 /* A chevron that turns as the how-to opens. */
 .goal-fold {
   width: 10px;

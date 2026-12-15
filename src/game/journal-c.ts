@@ -1,5 +1,6 @@
 import type { Game } from './game';
 import type { Goal } from './journal';
+import { eachOf, upTo } from './journal-parts';
 import { RELICS } from './archaeology';
 import { SCHOOLS } from './arcane';
 import { CLASS_TIER_AT } from './classes';
@@ -27,8 +28,6 @@ import { metres, WEAR_FALL, WEAR_TRAIL } from '../world/tiles';
  */
 
 const did = (key: string, n = 1) => (g: Game): boolean => (g.tally[key] ?? 0) >= n;
-/** Whether every key is counted. */
-const all = (keys: readonly string[]) => (g: Game): boolean => keys.every((k) => (g.tally[k] ?? 0) > 0);
 
 /** Every metal that comes out of the ground as ore, by its ore. */
 const ORES = METALS.filter((m) => m.ore !== null);
@@ -64,7 +63,7 @@ export const ISLAND_GOALS: Goal[] = [
     id: 'runestones', text: `Stand beside all ${RUNESTONES.length} Runestones`,
     hint: `${listed(RUNESTONES.map((s) => s.name))}; within ${STONE_VISIT} tiles of a stone's centre`,
     how: `Walk, ride or travel by Telestone to each stone on the Crescent's inner bay and stand on dry ground within ${STONE_VISIT} tiles of its centre tile. Each stone counts once; the order does not matter.`,
-    met: all(RUNESTONES.map((s) => `stone:${s.id}`)),
+    ...eachOf(RUNESTONES.map((s) => `stone:${s.id}`)),
   },
   {
     id: 'telestone', text: 'Travel by Telestone',
@@ -80,13 +79,13 @@ export const ISLAND_GOALS: Goal[] = [
     id: 'allrelics', text: `Restore all ${RELICS.length} relics`,
     hint: listed(RELICS.map((r) => r.name)),
     how: 'Each relic once: dig its fragments with "Investigate", and with every piece in your pack right-click one and choose "Restore", with a brush in your pack. Deeper relics turn up only at higher archaeology. A failed go damages the pieces and does not count.',
-    met: all(RELICS.map((r) => `restored:${r.result}`)),
+    ...eachOf(RELICS.map((r) => `restored:${r.result}`)),
   },
   {
     id: 'regions', text: 'Set foot in every region',
     hint: listed(REGIONS.map((r) => r.name)),
     how: 'Stand on dry ground in each region of the island; the islands beyond the Crescent are reached by boat. On the water, in a boat or swimming, it does not count.',
-    met: all(REGIONS.map((_, i) => `region:${i}`)),
+    ...eachOf(REGIONS.map((_, i) => `region:${i}`)),
   },
   {
     id: 'snowline', text: `Stand above the snow line: height ${metres(BANDS.snow)} m`,
@@ -97,7 +96,7 @@ export const ISLAND_GOALS: Goal[] = [
     id: 'allore', text: 'Mine every kind of ore',
     hint: listed(ORES.map((m) => m.name.toLowerCase())),
     how: 'Right-click a seam and choose "Mine" (or "Chip corner"), or dig a cellar under a building on a seam. Each metal needs a mining level; the refusal names it. "Prospect" finds seams. Some ores lie on one island only.',
-    met: all(ORES.map((m) => `ore:${m.ore}`)),
+    ...eachOf(ORES.map((m) => `ore:${m.ore}`)),
   },
   {
     id: 'arcstone', text: `Mine a ${listedOr(ARCANE.map(gemName))}`,
@@ -135,7 +134,7 @@ export const WILDERMON_GOALS_C: Goal[] = [
     id: 'classcast', text: `Cast ${TRADE_SPELLS} different spells of one fighting trade`,
     hint: 'A spell, not the passive, at every class tier',
     how: `Trades window (F): at each of the ${CLASS_TIER_AT.length} class tiers take a spell rather than the passive. Put them on the spell bar and cast each at least once (Shift + slot number).`,
-    met: (g) => tradeSpellsCast(g) >= TRADE_SPELLS,
+    ...upTo(TRADE_SPELLS, tradeSpellsCast),
   },
   {
     id: 'kills', text: `Kill ${KILLS} wild creatures`,

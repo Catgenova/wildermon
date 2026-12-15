@@ -63,7 +63,7 @@ import { asleepIn, SLEEP_BONUS_MULT, SLEEP_FOOD, SLEEP_HEAL, SLEEP_WATER } from 
 import { boonTime, BOON_BONUS, clockLeft, knacksOf, knackSays, type Boon } from './boons';
 import { cleanSaid } from './chat';
 import { cleanText, nameRefusal, NAMES_ASKED } from './playertext';
-import { ALL_GOALS } from './journal';
+import { ALL_GOALS, type Goal } from './journal';
 import { journalRulesA } from './journal-a';
 import * as creatureRules from './creatures';
 import * as guideRules from './guide';
@@ -463,6 +463,8 @@ export { DAMAGE_MAX };
 export { wearPerUse };
 /** No team takes a vehicle faster than this, whatever is in the traces. */
 export const MAX_VEHICLE_SPEED = 4;
+/** Seconds after the journal is first read when its parts are counted but not told (`Game.tellParts`). */
+const JOURNAL_SETTLE = 15;
 /** How far ahead of the shafts a hitched team walks. */
 /** How long a block of the day's lava is believed before it is asked of the ground again, in ms (`Game.lavaBlockAt`). */
 const LAVA_MEMO_MS = 5000;
@@ -879,6 +881,14 @@ export class Game {
   journalReady = true;
   private journalAt = -1e9;
   /**
+   * The most parts seen done of each goal that has parts, and when the journal
+   * was first read. For `JOURNAL_SETTLE` seconds after that the counts are
+   * only taken, not told: a creature list, a skill sheet or a worn suit can
+   * land a beat after the book, and none of it is news.
+   */
+  private partsSeen = new Map<string, number>();
+  private partsFrom: number | undefined;
+  /**
    * Whether the counts the journal reads are the island's, which keeps one for each person.
    *
    * Reported: "often receiving completions when another online player
@@ -1021,7 +1031,10 @@ export class Game {
       } catch {
         met = false;
       }
-      if (!met) continue;
+      if (!met) {
+        this.tellParts(goal);
+        continue;
+      }
       this.ticked.add(goal.id);
       // And the island keeps the record of it, so that done stays done through
       // a refresh. An island session never saves — `main.ts` starts the save
@@ -1032,6 +1045,26 @@ export class Game {
       this.events.emit('journal');
     }
     this.pathTick?.();
+  }
+
+  /** Say a part of a goal done, the first time that many are. */
+  private tellParts(goal: Goal): void {
+    if (!goal.parts) return;
+    let done: number;
+    let of: number;
+    try {
+      [done, of] = goal.parts(this);
+    } catch {
+      return;
+    }
+    this.partsFrom ??= this.time;
+    const seen = this.partsSeen.get(goal.id);
+    if (seen !== undefined && done <= seen) return;
+    this.partsSeen.set(goal.id, done);
+    if (seen === undefined || this.time - this.partsFrom < JOURNAL_SETTLE) return;
+    if (done <= 0 || done >= of) return;
+    this.logMsg(`Journal: ${goal.text.toLowerCase()}: ${done} of ${of}.`, 'skill');
+    this.events.emit('goals');
   }
 
   /**
