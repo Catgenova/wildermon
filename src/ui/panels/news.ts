@@ -451,6 +451,14 @@ const ANCIENT_FINDS = ['ancient_comb', 'ancient_file', 'ancient_lamp', 'ancient_
   'ancient_brace', 'ancient_whetstone', 'ancient_seed_jar', STAMP, 'bronze_mirror', TABLET];
 
 export const NEWS: News[] = [
+  // Grape wine counts for the four brews goal (src/game/journal.ts).
+  {
+    n: 757,
+    day: '2026-12-15',
+    lines: () => [
+      'Fixed: goal "Brew ale, cider, mead and wine": grape wine counts as the wine.',
+    ],
+  },
   // A boat keeps the room its helm made of its hold (`keptCargo`; 20261214120000_boat_keeps_its_hold.sql).
   {
     n: 756,

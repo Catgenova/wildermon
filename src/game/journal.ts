@@ -174,7 +174,8 @@ export const JOURNAL: Chapter[] = [
       { id: 'pie', text: 'Bake an apple pie', met: did('made:apple_pie') },
       { id: 'oil', text: 'Press olive oil', met: did('made:olive_oil') },
       { id: 'brew', text: 'Start a brew in a barrel', met: did('brew') },
-      { id: 'fourbrews', text: 'Brew ale, cider, mead and wine', met: (g) => ['ale', 'cider', 'mead', 'wine'].every((b) => (g.tally[`brew:${b}`] ?? 0) > 0) },
+      // Wine of cherries or of grapes: reported as grape wine brewed and the goal unticked.
+      { id: 'fourbrews', text: 'Brew ale, cider, mead and wine', met: (g) => [['ale'], ['cider'], ['mead'], ['wine', 'grape_wine']].every((bs) => bs.some((b) => (g.tally[`brew:${b}`] ?? 0) > 0)) },
       ...LAND_B,
     ],
   },

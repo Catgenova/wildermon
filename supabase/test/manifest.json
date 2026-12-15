@@ -3052,6 +3052,15 @@
     "why": "Reported: \"build a sailing boat didnt complete\", with a sailing boat built and carried. Build a boat and Build a sailing boat asked only for one standing; they now tick on one made (the island's made: count) or one of yours standing: a rowing boat made ticks only the first, a sailing boat or a caravel both, somebody else's standing neither."
   },
   {
+    "file": "supabase/test/brewgoal.ts",
+    "title": "The four brews goal ticks on either wine",
+    "shard": 6,
+    "external": [
+      "typescript"
+    ],
+    "why": "Reported: the goal did not tick when wine was made. Grape wine counts as brew:grape_wine and the goal asked only for brew:wine (cherries); either counts now, and three brews do not."
+  },
+  {
     "file": "supabase/test/goals-c.ts",
     "title": "The island's goals, fighting and faith, people and trade",
     "shard": 6,
